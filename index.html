@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كوبالت | متجر الخدمات الرقمية وتصميم الهويات والبروفايل</title>
+  <meta name="description" content="المتجر الإلكتروني المباشر لخدمات كوبالت الرقمية: تصميم بروفايل الشركات، الشعارات والهويات البصرية، منشورات السوشيال ميديا، المطبوعات، وتصميم المواقع الإلكترونية مع حاسبة تكلفة وسلة شراء سريعة.">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Animated Glowing Ambient Orbs for Futuristic Atmosphere -->
+  <div class="ambient-glow-orb orb-1"></div>
+  <div class="ambient-glow-orb orb-2"></div>
+  <div class="ambient-glow-orb orb-3"></div>
+
+  <!-- Slim Promo Top Bar -->
+  <div class="top-bar">
+    <span class="top-bar-badge">عرض حصري</span>
+    <span>🎁 كود الخصم: <strong style="color:var(--gold-accent);">COBALT20</strong> يمنحك 20% خصم فوري عند الشراء!</span>
+  </div>
+
+  <!-- Unified Ultra-Clean Glassmorphic Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        
+        <!-- Official Cobalt Brand Logo Image -->
+        <a href="index.html" class="brand-logo">
+          <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+        </a>
+
+        <!-- Center Navigation Links -->
+        <ul class="header-nav-links">
+          <li><a href="index.html" class="header-nav-link active">الرئيسية</a></li>
+          <li><a href="#catalogSection" class="header-nav-link">الخدمات</a></li>
+          <li><a href="#calculatorSection" class="header-nav-link">حاسبة الأسعار</a></li>
+          <li><a href="#bundlesSection" class="header-nav-link">الباقات</a></li>
+          <li><a href="#portfolioSection" class="header-nav-link">معرض الأعمال</a></li>
+          <li><a href="#reviewsSection" class="header-nav-link">الآراء والتقييمات</a></li>
+        </ul>
+
+        <!-- Minimal Header Actions -->
+        <div class="header-actions">
+          
+          <!-- Mobile Hamburger Toggle Button -->
+          <button class="mobile-menu-btn" onclick="toggleMobileNavMenu()" title="القائمة">
+            ☰
+          </button>
+          
+          <!-- Search Overlay Button -->
+          <button class="header-search-btn" onclick="openSearchModal()" title="بحث في الخدمات">
+            🔍
+          </button>
+
+          <!-- Currency Selector -->
+          <div class="currency-selector" style="position:relative;">
+            <button id="currencyBtn" class="currency-btn" onclick="toggleCurrencyDropdown()">
+              🌐 <span id="currentCurrencyLabel">SAR (ر.س)</span> ▾
+            </button>
+            <div id="currencyDropdown" class="currency-dropdown">
+              <div class="currency-option" onclick="setCurrency('SAR')">🇸🇦 ريال سعودي (SAR)</div>
+              <div class="currency-option" onclick="setCurrency('USD')">🇺🇸 دولار أمريكي (USD)</div>
+              <div class="currency-option" onclick="setCurrency('AED')">🇦🇪 درهم إماراتي (AED)</div>
+              <div class="currency-option" onclick="setCurrency('EGP')">🇪🇬 جنيه مصري (EGP)</div>
+            </div>
+          </div>
+
+          <!-- Cart Trigger -->
+          <button class="cart-trigger-btn" onclick="openCartDrawer()">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">السلة</span>
+            <span id="cartBadgeCount" class="cart-badge" style="display:none;">0</span>
+          </button>
+
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Modal Overlay -->
+  <div id="searchModal" class="search-modal-overlay">
+    <div class="search-modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <span style="color:#FFF; font-weight:800; font-size:1.1rem;">🔍 ابحث في متجر كوبالت الرقمي</span>
+        <button onclick="closeSearchModal()" style="color:var(--text-muted); font-size:1.4rem;">✕</button>
+      </div>
+      <input type="text" id="searchInput" class="search-modal-input" placeholder="اكتب اسم الخدمة (بروفايل، هوية، موقع، كروت)...">
+      <div id="searchResultsPopup" class="search-results-popup" style="position:relative; top:10px;"></div>
+    </div>
+  </div>
+
+  <!-- Section 1: 3D Hero Showcase -->
+  <section class="store-hero reveal-fade-up">
+    <div class="container">
+      <div class="hero-slider-box">
+        
+        <div class="hero-content-side">
+          <div id="heroSlideTag" class="hero-tag">🔥 الأكثر طلباً لتأسيس الشركات</div>
+          <h1 id="heroSlideTitle" class="hero-title">
+            تصميم الملفات التعريفية الشاملة للشركات
+          </h1>
+          <p id="heroSlideSub" class="hero-subtitle">
+            ابرز هويتك وإنجازاتك أمام المستثمرين بخدمة كتابة وتصميم بروفايل الشركات بلمسة زجاجية راقية وتنفيذ عاجل.
+          </p>
+
+          <div class="hero-cta-group">
+            <button id="heroCtaBtn" class="btn-primary">
+              🛍️ اطلب الخدمة وتخصصها الآن
+            </button>
+            <a href="#catalogSection" class="btn-outline">
+              📜 تصفح الكتالوج الكامل
+            </a>
+          </div>
+
+          <div id="heroSliderDots" class="slider-dots"></div>
+        </div>
+
+        <div class="hero-visual-side">
+          <img id="heroSlideImg" src="assets/cobalt_profile_cover_1787772900482.jpg" alt="3D Visual Cover" class="hero-3d-poster">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Trust Stats Bar -->
+  <div class="container reveal-scale" style="margin-bottom: 40px;">
+    <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 24px 35px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center;">
+      <div>
+        <div class="hero-stat-value" style="font-size: 1.8rem; font-weight: 900; color: var(--cyan-accent);">+500</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 700;">شركة ومؤسسة تم تجهيزها</div>
+      </div>
+      <div>
+        <div class="hero-stat-value" style="font-size: 1.8rem; font-weight: 900; color: var(--gold-accent);">4.9</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 700;">تقييم حقيقي من المشترين (★)</div>
+      </div>
+      <div>
+        <div class="hero-stat-value" style="font-size: 1.8rem; font-weight: 900; color: var(--emerald-accent);">100%</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 700;">التزام بمواعيد التسليم</div>
+      </div>
+      <div>
+        <div class="hero-stat-value" style="font-size: 1.8rem; font-weight: 900; color: var(--cyan-accent);">24/7</div>
+        <div style="font-size: 0.85rem; color: var(--text-muted); font-weight: 700;">دعم استشاري عبر الواتساب</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 3: Value Proposition -->
+  <section class="section-padding">
+    <div class="container">
+      
+      <div class="section-header-center reveal-fade-up">
+        <span class="section-subtitle-tag">💎 الجودة والموثوقية العالية</span>
+        <h2 class="section-main-title">لماذا يختار أصحاب الشركات متجر كوبالت؟</h2>
+        <p class="section-main-desc">نحن ندمج بين سرعة الشراء المباشر أونلاين وجودة العمل المصمم خصيصاً لهوية مشروعك بدون تعقيدات.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal-on-scroll">
+          <div class="feature-icon-wrapper">🛡️</div>
+          <h3 class="feature-title">ضمان رضا 100%</h3>
+          <p class="feature-desc">تعديلات مفتوحة ومتابعة دقيقة حتى نصل للنتيجة التي تبهرك وتناسب طموحاتك.</p>
+        </div>
+
+        <div class="feature-card reveal-on-scroll">
+          <div class="feature-icon-wrapper">⚡</div>
+          <h3 class="feature-title">تسليم عاجل ودقيق</h3>
+          <p class="feature-desc">جدول زمني واضح للتسليم مع خيار التسليم الفوري السريع خلال 24 إلى 48 ساعة.</p>
+        </div>
+
+        <div class="feature-card reveal-on-scroll">
+          <div class="feature-icon-wrapper">📁</div>
+          <h3 class="feature-title">ملفات المصدر بالكامل</h3>
+          <p class="feature-desc">تسليم جميع الملفات الجاهزة للطباعة والتعديل المستقبلي بجميع الصيغ (AI, PSD, PDF, SVG).</p>
+        </div>
+
+        <div class="feature-card reveal-on-scroll">
+          <div class="feature-icon-wrapper">💬</div>
+          <h3 class="feature-title">مدير حساب مخصص</h3>
+          <p class="feature-desc">تواصل مباشر وسهل عبر الواتساب فور إتمام الطلب لمراجعة كافة المرفقات والملاحظات.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Section 4: Main E-Commerce Catalog Grid -->
+  <main id="catalogSection" class="section-padding">
+    <div class="container">
+      
+      <div class="catalog-header">
+        <h2 class="section-title">كتالوج جميع الخدمات الرقمية (6)</h2>
+        
+        <div class="catalog-sort">
+          <span class="catalog-sort-label">⚡ ترتيب حسب:</span>
+          <select id="sortSelect" class="sort-select" onchange="renderServicesCatalog()">
+            <option value="popular">🔥 الأكثر طلباً وشعبية</option>
+            <option value="price-low">💰 السعر: من الأقل للأعلى</option>
+            <option value="price-high">💎 السعر: من الأعلى للأقل</option>
+            <option value="rating">⭐ الأعلى تقييماً</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Centered Luxury Segmented Control Bar -->
+      <div style="display: flex; justify-content: center; margin: 20px 0 35px 0;">
+        <div class="catalog-category-bar">
+          <button class="category-tab active" onclick="filterCategory('all', this)">الكل (6)</button>
+          <button class="category-tab" onclick="filterCategory('profile', this)">بروفايل الشركات</button>
+          <button class="category-tab" onclick="filterCategory('branding', this)">الهويات البصرية</button>
+          <button class="category-tab" onclick="filterCategory('social', this)">السوشيال ميديا</button>
+          <button class="category-tab" onclick="filterCategory('cards', this)">الكروت والمطبوعات</button>
+          <button class="category-tab" onclick="filterCategory('web', this)">المواقع والمتاجر</button>
+          <button class="category-tab" onclick="filterCategory('marketing', this)">الموشن جرافيك</button>
+        </div>
+      </div>
+
+      <div id="servicesGrid" class="services-grid"></div>
+
+    </div>
+  </main>
+
+  <div class="section-divider"></div>
+
+  <!-- Section 5: Interactive Calculator Widget -->
+  <section id="calculatorSection" class="section-padding">
+    <div class="container">
+      <div class="calculator-widget reveal-scale">
+        
+        <div class="section-header-center" style="margin-bottom: 25px;">
+          <span class="section-subtitle-tag">🧮 حاسبة ميزانية المشروعات</span>
+          <h2 class="section-main-title">احسب تكلفة مشروعك الرقمي فوراً</h2>
+          <p class="section-main-desc">اختر نوع الخدمة وسرعة التسليم لحساب التكلفة التقديرية بدقة وإضافتها للسلة بنقرة واحدة.</p>
+        </div>
+
+        <div class="calc-form-grid">
+          <div>
+            <label class="detail-section-label" for="calcServiceSelect" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">اختر نوع الخدمة المطلوب:</label>
+            <select id="calcServiceSelect" class="form-control" onchange="calculateEstimatedPrice()">
+              <option value="company-profile">الملفات التعريفية للشركات (250 ر.س)</option>
+              <option value="branding-identity">الشعارات والهويات البصرية (399 ر.س)</option>
+              <option value="social-media-posts">منشورات السوشيال ميديا (199 ر.س)</option>
+              <option value="business-cards-stationery">الكروت التعريفية والمطبوعات (150 ر.س)</option>
+              <option value="website-ecommerce-design">تصميم المواقع والمتاجر (1,499 ر.س)</option>
+              <option value="digital-marketing-motion">التسويق والموشن جرافيك (850 ر.س)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="detail-section-label" for="calcSpeedSelect" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">حدد سرعة التنفيذ والتسليم:</label>
+            <select id="calcSpeedSelect" class="form-control" onchange="calculateEstimatedPrice()">
+              <option value="normal">تسليم قياسي مريح (خلال 3 - 5 أيام)</option>
+              <option value="express">تسليم عاجل (+ 150 ر.س)</option>
+              <option value="vip">تسليم فوري VIP خلال 24 ساعة (+ 250 ر.س)</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">خيار اللغة الإضافي:</label>
+            <label class="addon-checkbox" style="height: 48px;">
+              <div style="display:flex; align-items:center; gap:8px;">
+                <input type="checkbox" id="calcLangCheck" onchange="calculateEstimatedPrice()">
+                <span style="font-size:0.88rem; font-weight:700;">إضافة اللغة الإنجليزية للملف/الموقع</span>
+              </div>
+              <span style="font-size:0.85rem; color:var(--cyan-accent); font-weight:800;">+ 200 ر.س</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="calc-result-box">
+          <div>
+            <div style="font-size:0.85rem; color:var(--text-muted);">التكلفة التقديرية النهائية:</div>
+            <div id="calcResultPrice" style="font-size:1.8rem; font-weight:900; color:var(--cyan-accent);">250 ر.س</div>
+          </div>
+          <button class="btn-primary" onclick="orderFromCalculator()">
+            🛍️ اطلب وتخصص هذه الخدمة الآن
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: How It Works -->
+  <section class="section-padding">
+    <div class="container">
+      
+      <div class="section-header-center reveal-fade-up">
+        <span class="section-subtitle-tag">🚀 خطوات بسيطة ومباشرة</span>
+        <h2 class="section-main-title">كيف تطلب خدمتك الرقمية عبر المتجر؟</h2>
+        <p class="section-main-desc">عملية طلب وإنجاز الخدمة في متجرنا مصممة لتكون أسهل وأسرع تجربة شراء رقمية.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card reveal-on-scroll">
+          <div class="step-number">1</div>
+          <div class="step-icon">🛒</div>
+          <h3 class="step-title">اختر الخدمة والباقة</h3>
+          <p class="step-desc">تصفح الكتالوج واختر نوع الخدمة والباقة أو الإضافات المناسبة لمشروعك.</p>
+        </div>
+
+        <div class="step-card reveal-on-scroll">
+          <div class="step-number">2</div>
+          <div class="step-icon">📁</div>
+          <h3 class="step-title">أرفق متطلباتك</h3>
+          <p class="step-desc">ارفع الشعار، معلومات المحتوى، واكتب ملاحظاتك ورؤيتك عبر شاشة التخصيص.</p>
+        </div>
+
+        <div class="step-card reveal-on-scroll">
+          <div class="step-number">3</div>
+          <div class="step-icon">💳</div>
+          <h3 class="step-title">أكمل الدفع الآمن</h3>
+          <p class="step-desc">استخدم طريقة الدفع المفضلة لديك (مدى، Apple Pay، فيزا) بأمان تام.</p>
+        </div>
+
+        <div class="step-card reveal-on-scroll">
+          <div class="step-number">4</div>
+          <div class="step-icon">✨</div>
+          <h3 class="step-title">استلم عملك الاحترافي</h3>
+          <p class="step-desc">يباشر الفريق العمل فوراً ونسلمك النتيجة في الموعد المحدد مع المتابعة.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Section 7: Foundation Bundles -->
+  <section id="bundlesSection" class="section-padding">
+    <div class="container">
+      
+      <div class="section-header-center reveal-fade-up">
+        <span class="section-subtitle-tag">🔥 باقات التوفير المدمجة</span>
+        <h2 class="section-main-title">باقات التأسيس الكاملة للشركات</h2>
+        <p class="section-main-desc">تجمعات خدمات مدمجة مخصصة للمؤسسات الجديدة توفر لك حتى 35% من التكلفة الإجمالية.</p>
+      </div>
+
+      <div class="bundles-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
+        
+        <div class="bundle-card reveal-on-scroll" style="background: var(--bg-card); border: 1px dashed var(--cyan-accent); border-radius: var(--radius-md); padding: 32px; display: flex; flex-direction: column;">
+          <span style="background: var(--emerald-accent); color: #fff; font-size: 0.78rem; font-weight: 800; padding: 4px 12px; border-radius: var(--radius-full); width: fit-content; margin-bottom: 12px;">🔥 باقة الانطلاق المكتملة</span>
+          <h3 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 10px; color:#FFF;">بروفايل شركة + شعار هوية + كروت عمل</h3>
+          <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 24px; line-height: 1.6;">
+            تتضمن صياغة وتصميم الملف التعريفي 12 صفحة، تصميم اللوجو بـ 3 نماذج مبتكرة، وتصميم كروت العمل والمطبوعات المباشرة.
+          </p>
+          <div class="bundle-card-footer" style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 18px;">
+            <div>
+              <span style="font-size: 1.5rem; font-weight: 900; color: var(--cyan-accent);">699 ر.س</span>
+              <span style="font-size: 0.88rem; color: var(--text-muted); text-decoration: line-through; margin-right: 8px;">1,100 ر.س</span>
+            </div>
+            <a href="company-profile.html" class="btn-primary">🛒 اطلب الباقة</a>
+          </div>
+        </div>
+
+        <div class="bundle-card reveal-on-scroll" style="background: var(--bg-card); border: 1px dashed var(--gold-accent); border-radius: var(--radius-md); padding: 32px; display: flex; flex-direction: column;">
+          <span style="background: var(--gold-accent); color: #FFF; font-size: 0.78rem; font-weight: 800; padding: 4px 12px; border-radius: var(--radius-full); width: fit-content; margin-bottom: 12px;">⭐ باقة التواجد الرقمي 360</span>
+          <h3 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 10px; color:#FFF;">موقع إلكتروني + 12 بوست سوشيال ميديا</h3>
+          <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 24px; line-height: 1.6;">
+            تضمن لك حضوراً قوياً وموثوقاً عبر الإنترنت من خلال موقع متكامل سريع وخطة نشر وتصاميم ممتازة على شبكات التواصل.
+          </p>
+          <div class="bundle-card-footer" style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 18px;">
+            <div>
+              <span style="font-size: 1.5rem; font-weight: 900; color: var(--cyan-accent);">1,799 ر.س</span>
+              <span style="font-size: 0.88rem; color: var(--text-muted); text-decoration: line-through; margin-right: 8px;">2,750 ر.س</span>
+            </div>
+            <a href="website-ecommerce-design.html" class="btn-primary">🛒 اطلب الباقة</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section 8: Portfolio Showcase Gallery with Interactive Detail Modals -->
+  <section id="portfolioSection" class="section-padding">
+    <div class="container">
+      <div class="section-header-center reveal-fade-up">
+        <span class="section-subtitle-tag">🖼️ معرض النماذج والأعمال</span>
+        <h2 class="section-main-title">نماذج رقمية نفخر بإنجازها</h2>
+        <p class="section-main-desc">انقر على أي نموذج لمشاهدة تفاصيل المشروع الكاملة ونوع الباقة المنفذة.</p>
+      </div>
+
+      <div class="portfolio-filters reveal-fade-up">
+        <button class="portfolio-filter-btn active" onclick="filterPortfolio('all', this)">الكل</button>
+        <button class="portfolio-filter-btn" onclick="filterPortfolio('profile', this)">الملفات التعريفية</button>
+        <button class="portfolio-filter-btn" onclick="filterPortfolio('branding', this)">الهويات البصرية</button>
+        <button class="portfolio-filter-btn" onclick="filterPortfolio('web', this)">المواقع الإلكترونية</button>
+        <button class="portfolio-filter-btn" onclick="filterPortfolio('social', this)">السوشيال ميديا</button>
+      </div>
+
+      <div id="portfolioGridContainer" class="portfolio-grid"></div>
+    </div>
+  </section>
+
+  <!-- Portfolio Project Detail Showcase Modal -->
+  <div id="portfolioModal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 840px;">
+      <button onclick="closeModal('portfolioModal')" class="modal-close-btn">✕</button>
+      <div class="modal-body" style="padding: 35px;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center;">
+          <div>
+            <img id="portModalImg" src="" alt="Project Showcase" style="width: 100%; height: 340px; object-fit: cover; border-radius: var(--radius-md); border: 2px solid var(--border-active); box-shadow: var(--shadow-lg);">
+          </div>
+          <div>
+            <span id="portModalTag" class="section-subtitle-tag"></span>
+            <h3 id="portModalTitle" style="font-size: 1.4rem; font-weight: 900; color: #FFF; margin: 10px 0;"></h3>
+            
+            <div style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 16px; display: flex; flex-direction: column; gap: 6px; background: rgba(14, 31, 71, 0.6); padding: 12px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+              <div>🏢 <strong>جهة المشروع / العميل:</strong> <span id="portModalClient" style="color:#FFF;"></span></div>
+              <div>⏱️ <strong>مدة التنفيذ:</strong> <span id="portModalDuration" style="color:var(--cyan-accent); font-weight:800;"></span></div>
+            </div>
+
+            <p id="portModalDesc" style="font-size: 0.92rem; color: var(--text-light); line-height: 1.7; margin-bottom: 24px;"></p>
+
+            <a id="portModalActionBtn" href="#" class="btn-primary" style="width: 100%; justify-content: center;">
+              🛒 اطلب نفس الباقة لهذا المشروع
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- Section 8.5: How Digital Service Purchasing & Delivery Works -->
+  <section id="processSection" class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">⚙️ آلية الشراء والتسليم</span>
+        <h2 class="section-main-title">كيف تعمل منصة كوبالت في 3 خطوات؟</h2>
+        <p class="section-main-desc">تجربة شراء مباشرة وفائقة السلاسة لتنفيذ خدماتك الرقمية واستلام ملفاتك بدون تعقيدات.</p>
+      </div>
+
+      <div class="process-steps-grid">
+        <div class="process-step-card reveal-on-scroll">
+          <div class="step-num-badge">01</div>
+          <div class="step-icon-wrap">🛍️</div>
+          <h3 class="step-card-title">تحديد الخدمة والتخصيص</h3>
+          <p class="step-card-desc">اختر الخدمة أو البروفايل المطلوبة، حدد الخيارات الإضافية، وارفع ملفات ومعلومات مشروعك مباشرة.</p>
+        </div>
+
+        <div class="process-step-card reveal-on-scroll">
+          <div class="step-num-badge">02</div>
+          <div class="step-icon-wrap">💳</div>
+          <h3 class="step-card-title">الدفع الفوري وحجز الفريق</h3>
+          <p class="step-card-desc">أتمم الطلب وسدد فوراً عبر السلة الآمنة ليتم حجز فريق العمل المخصص لمشروعك خلال دقائق.</p>
+        </div>
+
+        <div class="process-step-card reveal-on-scroll">
+          <div class="step-num-badge">03</div>
+          <div class="step-icon-wrap">📁</div>
+          <h3 class="step-card-title">الاستلام والملكية الكاملة</h3>
+          <p class="step-card-desc">استلم ملفات مشروعك المفتوحة (AI, PSD, Figma) بالكامل مع دعم التعديلات المجانية حتى الاعتماد النهائي.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Section 8.6: Service Guarantees & SLA -->
+  <section id="guaranteesSection" class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">🛡️ ضمانات الموثوقية</span>
+        <h2 class="section-main-title">ضمانات كوبالت لخدمات الشركات والأعمال</h2>
+        <p class="section-main-desc">نحن لا نقدم مجرد خدمات بصرية، بل نضمن لك أقصى درجات الحماية والالتزام والاحترافية.</p>
+      </div>
+
+      <div class="guarantees-cards-grid">
+        <div class="guarantee-card reveal-on-scroll">
+          <div class="guarantee-icon">📁</div>
+          <h3 class="guarantee-title">ملكية كاملة 100% للملفات</h3>
+          <p class="guarantee-desc">تنتقل كافة حقوق الملكية الفكرية والملفات المصدرية المفتوحة (AI, PSD, Figma) إليك مباشرة فور الاعتماد.</p>
+        </div>
+
+        <div class="guarantee-card reveal-on-scroll">
+          <div class="guarantee-icon">⏱️</div>
+          <h3 class="guarantee-title">الالتزام التام بجدول التسليم</h3>
+          <p class="guarantee-desc">نلتزم بالموعد الزمني المحدد للتسليم بدقة متناهية، وفي حال التأخير نتحمل كامل المسئولية الاستردادية.</p>
+        </div>
+
+        <div class="guarantee-card reveal-on-scroll">
+          <div class="guarantee-icon">🔄</div>
+          <h3 class="guarantee-title">تعديلات شاملة حتى الرضا التام</h3>
+          <p class="guarantee-desc">نضمن لك تطبيق كافة التعديلات والتوجيهات على تصاميمك حتى نصل للنتيجة المطابقة لتطلعاتك تماماً.</p>
+        </div>
+
+        <div class="guarantee-card reveal-on-scroll">
+          <div class="guarantee-icon">💬</div>
+          <h3 class="guarantee-title">مدير حساب ومستشار مخصص</h3>
+          <p class="guarantee-desc">يتم تعيين مدير حساب واستشاري متابع لمشروعك عبر الواتساب والمكالمات لضمان التواصل المستمر.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Section 8.7: Direct Service Store Comparison Matrix (Modern Executive Cards) -->
+  <section id="comparisonSection" class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">📊 المقارنة المباشرة</span>
+        <h2 class="section-main-title">لماذا الشراء المباشر من كوبالت هو الخيار الأفضل؟</h2>
+        <p class="section-main-desc">اكتشف كيف توفر كوبالت وقتك ومالك بأسلوب شراء مباشر وموثوق مقارنة بالحلول التقليدية.</p>
+      </div>
+
+      <div class="comparison-cards-container">
+        
+        <!-- Side Card 1: Traditional Agencies -->
+        <div class="comparison-card side-card reveal-on-scroll">
+          <div class="comp-card-header">
+            <div class="comp-card-icon">🏢</div>
+            <h3 class="comp-card-title">الوكالات الإعلانية التقليدية</h3>
+            <span class="comp-card-sub">الأسلوب القديم والبطيء</span>
+          </div>
+          <ul class="comp-features-list">
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>زمن التسليم:</strong> أسابيع طويلة من الاجتماعات والمقابلات المعقدة</span>
+            </li>
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>التكلفة:</strong> ميزانيات مفتوحة ومصاريف إدارية خفية وعالية</span>
+            </li>
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>الملكية الفكرية:</strong> رسوم إضافية وشروط معقدة لاستلام الملفات</span>
+            </li>
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>الضمان والجودة:</strong> عقود معقدة وشروط تعديل محدودة للغاية</span>
+            </li>
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>التواصل:</strong> متابعة بطيئة عبر البريد والرد خلال أيام</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- CENTER FEATURED CARD: COBALT DIGITAL STORE (HIGHLY HIGHLIGHTED & ELEVATED) -->
+        <div class="comparison-card featured-card reveal-on-scroll">
+          <div class="featured-glow-badge">✨ الخيار الأكثر نمواً وموثوقية</div>
+          <div class="comp-card-header">
+            <div class="comp-card-icon featured-icon">⚡</div>
+            <h3 class="comp-card-title featured-title">متجر كوبالت للخدمات الرقمية</h3>
+            <span class="comp-card-sub featured-sub">شراء مباشر • تسليم فوري • ملكية كاملة</span>
+          </div>
+          <ul class="comp-features-list">
+            <li class="comp-item positive">
+              <span class="item-icon">✔</span>
+              <span><strong>تسليم فوري قياسي:</strong> تنفيذ وتسليم خلال 24 - 48 ساعة فقط</span>
+            </li>
+            <li class="comp-item positive">
+              <span class="item-icon">✔</span>
+              <span><strong>أسعار مقطوعة وشفافة:</strong> محددة بالسلة بدون أي مصاريف خفية</span>
+            </li>
+            <li class="comp-item positive">
+              <span class="item-icon">✔</span>
+              <span><strong>ملكية كاملة للملفات:</strong> تسليم الملفات المفتوحة 100% (AI, PSD, Figma)</span>
+            </li>
+            <li class="comp-item positive">
+              <span class="item-icon">✔</span>
+              <span><strong>ضمان مؤسسي شامل:</strong> تعديلات مجانية متواصلة حتى الرضا التام</span>
+            </li>
+            <li class="comp-item positive">
+              <span class="item-icon">✔</span>
+              <span><strong>دعم ومتابعة مباشرة:</strong> مدير حساب واستشاري مخصص عبر الواتساب 24/7</span>
+            </li>
+          </ul>
+          <div style="margin-top: 28px; text-align: center;">
+            <a href="#catalogSection" class="btn-primary" style="width: 100%; justify-content: center;">
+              🛍️ ابدأ طلبك المباشر مع كوبالت الآن
+            </a>
+          </div>
+        </div>
+
+        <!-- Side Card 2: Traditional Hiring / Freelancers -->
+        <div class="comparison-card side-card reveal-on-scroll">
+          <div class="comp-card-header">
+            <div class="comp-card-icon">👤</div>
+            <h3 class="comp-card-title">التوظيف والمنصات الفردية</h3>
+            <span class="comp-card-sub">مخاطرة الفرد الواحد</span>
+          </div>
+          <ul class="comp-features-list">
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>زمن التسليم:</strong> مخاطرة تأخير ومواعيد غير مضمونة للتسليم</span>
+            </li>
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>التكلفة:</strong> تكاليف متغيرة وحساب بالساعات أو المشروع</span>
+            </li>
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>الملكية الفكرية:</strong> تفاوت كبير في الالتزام بتسليم الملفات المفتوحة</span>
+            </li>
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>الضمان والجودة:</strong> تباين المستوى وانعدام الضمان بعد التسليم</span>
+            </li>
+            <li class="comp-item negative">
+              <span class="item-icon">✕</span>
+              <span><strong>التواصل:</strong> ضعف المتابعة أو احتمال الانقطاع المفاجئ</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- Section 9: Reviews -->
+  <section id="reviewsSection" class="section-padding">
+    <div class="container">
+      <div class="section-header-center reveal-fade-up">
+        <span class="section-subtitle-tag">💬 آراء وتقييمات العملاء</span>
+        <h2 class="section-main-title">ماذا يقول عملاؤنا عن تجربة الشراء؟</h2>
+        <p class="section-main-desc">تقييمات حقيقية من أصحاب شركات ومتاجر أتموا طلباتهم عبر متجر كوبالت.</p>
+      </div>
+
+      <div class="reviews-grid">
+        
+        <div class="review-card reveal-on-scroll">
+          <div class="quote-mark">“</div>
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" class="review-avatar" alt="سارة">
+            <div class="review-user-info">
+              <h4 class="review-author">سارة الشمري</h4>
+              <span class="review-company">شركة أفق للتطوير - الرياض</span>
+              <span class="verified-badge">✔ مشتري موثق</span>
+            </div>
+          </div>
+
+          <div class="review-stars">★★★★★</div>
+          
+          <p class="review-text">
+            "تجربة اقتياد الخدمة وتحديد المرفقات والملاحظات ممتازة جداً وواضحة! استلمت بروفايل الشركة قبل موعده بدقة عالية وبملفات طباعة جاهزة."
+          </p>
+
+          <div class="review-purchased-tag">📦 الخدمة المشترات: <strong>بروفايل الشركة الفاخر</strong></div>
+        </div>
+
+        <div class="review-card">
+          <div class="quote-mark">“</div>
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" class="review-avatar" alt="خالد">
+            <div class="review-user-info">
+              <h4 class="review-author">م. خالد الغامدي</h4>
+              <span class="review-company">متجر سدير ستايل - جدة</span>
+              <span class="verified-badge">✔ مشتري موثق</span>
+            </div>
+          </div>
+
+          <div class="review-stars">★★★★★</div>
+          
+          <p class="review-text">
+            "الموقع فائق السلاسة والتصميم والأسعار في المتجر واضحة جداً. طلبت تصميم الهوية والموقع والنتيجة كانت خيالية وتجاوزت توقعاتي."
+          </p>
+
+          <div class="review-purchased-tag">📦 الخدمة المشترات: <strong>الهوية البصرية والموقع</strong></div>
+        </div>
+
+        <div class="review-card">
+          <div class="quote-mark">“</div>
+          <div class="review-header">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80" class="review-avatar" alt="ريم">
+            <div class="review-user-info">
+              <h4 class="review-author">د. ريم منصور</h4>
+              <span class="review-company">عيادات ريم - دبي</span>
+              <span class="verified-badge">✔ مشتري موثق</span>
+            </div>
+          </div>
+
+          <div class="review-stars">★★★★★</div>
+          
+          <p class="review-text">
+            "تصاميم السوشيال ميديا وفيديوهات الموشن جرافيك التي نفذوها لحساباتنا زادت التفاعل والمبيعات لدينا بصورة ملحوظة جداً!"
+          </p>
+
+          <div class="review-purchased-tag">📦 الخدمة المشترات: <strong>الموشن جرافيك والسوشيال</strong></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 10: FAQ Accordion -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">❓ الأسئلة الشائعة</span>
+        <h2 class="section-main-title">كل ما تحتاج معرفته قبل الشراء</h2>
+        <p class="section-main-desc">إجابات شفافة ومباشرة على استفسارات العملاء بخصوص التنفيذ والتسليم.</p>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item active">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>هل تضمنون تعديل التصميم حتى يناسب رغبتي؟</span>
+            <span>▾</span>
+          </button>
+          <div class="faq-answer">
+            نعم بالتأكيد! نحن نقدم ضمان تعديلات مفتوحة على جميع الخدمات حتى نصل للنتيجة المطابقة لرؤيتك وتطلعاتك بنسبة 100%.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>كيف يتم تزويدكم بالملفات والمعلومات الخاصة بمشروعي؟</span>
+            <span>▾</span>
+          </button>
+          <div class="faq-answer">
+            عند النقر على الخدمة المطلوبة، يمكنك رفع ملفاتك وشعارك وإضافة ملاحظاتك مباشرة عبر شاشة التخصيص، كما يمكنك إرسالها لمدير حسابك عبر الواتساب فور الشراء.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 11: Ultra-Sleek Luxury CTA Banner -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="cta-banner-card">
+        <div class="cta-badge">✨ عرض حصري لعملاء اليوم</div>
+        <h2 class="cta-banner-title">جاهز لنقل مشروعك إلى مستوى أعلى؟</h2>
+        <p class="cta-banner-desc">
+          اختر الخدمة البصرية أو البروفايل الذي يحتاجه مشروعك الآن واحصل على <strong>خصم 20% بليوم!</strong>
+        </p>
+        <div class="cta-buttons-group">
+          <a href="#catalogSection" class="btn-cta-primary">
+            🛍️ اطلب خدمتك الرقمية الآن
+          </a>
+          <a href="https://wa.me/966500000000" target="_blank" class="btn-cta-whatsapp">
+            💬 استشارة مباشرة عبر الواتساب
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>🛒 سلة الخدمات الرقمية</h3>
+      <button onclick="closeCartDrawer()" style="color: var(--text-muted); font-size: 1.4rem;">✕</button>
+    </div>
+
+    <div id="cartItemsContainer" class="cart-items-container"></div>
+
+    <div id="cartFooter" class="cart-footer" style="display:none;">
+      <div class="promo-code-box">
+        <input type="text" id="promoInput" class="promo-input" placeholder="كود الخصم؟ (جرّب COBALT20)">
+        <button class="btn-apply-promo" onclick="applyPromoCode(document.getElementById('promoInput').value)">تطبيق</button>
+      </div>
+
+      <div class="cart-summary-line">
+        <span>المجموع الفرعي:</span>
+        <span id="cartSubtotalValue">0 ر.س</span>
+      </div>
+
+      <div id="cartDiscountRow" class="cart-summary-line" style="color: var(--emerald-accent); display:none;">
+        <span>خصم الكود (20%):</span>
+        <span id="cartDiscountValue">0 ر.س</span>
+      </div>
+
+      <div class="cart-summary-line">
+        <span>ضريبة القيمة المضافة (15%):</span>
+        <span id="cartVatValue">0 ر.س</span>
+      </div>
+
+      <div class="cart-total-line">
+        <span>الإجمالي النهائي:</span>
+        <span id="cartTotalValue" style="color: var(--cyan-accent);">0 ر.س</span>
+      </div>
+
+      <button onclick="openCheckoutModal()" class="btn-checkout">
+        🔒 متابعة الشراء وإتمام الطلب
+      </button>
+    </div>
+  </div>
+
+  <!-- Ultra-Modern Checkout Modal -->
+  <div id="checkoutModal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 660px;">
+      <button onclick="closeModal('checkoutModal')" class="modal-close-btn">✕</button>
+      <div class="modal-body" style="padding: 38px 40px;">
+        
+        <div style="text-align: center; margin-bottom: 24px;">
+          <span class="section-subtitle-tag">🔒 دفع إلكتروني آمن 100%</span>
+          <h2 style="font-size: 1.5rem; font-weight: 900; color: #FFF; margin-top: 6px;">إتمام الطلب وتأكيد الدفع</h2>
+          <p style="font-size: 0.88rem; color: var(--text-muted);">أدخل بيانات التواصل واختر وسيلة الدفع المفضلة لإتمام طلبك.</p>
+        </div>
+
+        <!-- Order Summary Card -->
+        <div style="background: rgba(14, 31, 71, 0.7); border: 1px solid var(--cyan-accent); border-radius: var(--radius-md); padding: 18px 24px; display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; box-shadow: var(--shadow-sm);">
+          <div>
+            <div style="font-size: 0.8rem; color: var(--text-muted);">المبلغ الإجمالي المطلـوب:</div>
+            <div id="checkoutTotalDisplay" style="font-size: 1.6rem; font-weight: 900; color: var(--cyan-accent);">0 ر.س</div>
+          </div>
+          <div style="text-align: left;">
+            <span style="background: rgba(16, 185, 129, 0.15); border: 1px solid var(--emerald-accent); color: var(--emerald-accent); padding: 4px 12px; border-radius: var(--radius-full); font-size: 0.76rem; font-weight: 800;">
+              ✓ شامل ضريبة 15%
+            </span>
+          </div>
+        </div>
+
+        <!-- Payment Method Selection Grid -->
+        <div style="margin-bottom: 24px;">
+          <label style="font-size: 0.85rem; color: var(--text-muted); font-weight: 700; margin-bottom: 10px; display: block;">حدد طريقة الدفع المفضلة:</label>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 10px;">
+            <div class="payment-method-card active" onclick="selectPaymentMethod(this)">
+              <span style="font-size: 1.3rem;">🇸🇦</span>
+              <span>مدى (Mada)</span>
+            </div>
+            <div class="payment-method-card" onclick="selectPaymentMethod(this)">
+              <span style="font-size: 1.3rem;">🍏</span>
+              <span>Apple Pay</span>
+            </div>
+            <div class="payment-method-card" onclick="selectPaymentMethod(this)">
+              <span style="font-size: 1.3rem;">💳</span>
+              <span>بطاقة ائتمان</span>
+            </div>
+            <div class="payment-method-card" onclick="selectPaymentMethod(this)">
+              <span style="font-size: 1.3rem;">🏦</span>
+              <span>تحويل بنكي</span>
+            </div>
+          </div>
+        </div>
+
+        <form onsubmit="submitOrder(event)">
+          <div class="form-group" style="margin-bottom: 16px;">
+            <label class="form-label" for="clientName" style="font-size:0.85rem; color:var(--text-light); font-weight:700; margin-bottom:6px; display:block;">الاسم الكامل *</label>
+            <input type="text" id="clientName" class="form-control" placeholder="مثال: عبد الله أحمد" required>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px;">
+            <div class="form-group">
+              <label class="form-label" for="clientPhone" style="font-size:0.85rem; color:var(--text-light); font-weight:700; margin-bottom:6px; display:block;">رقم الجوال (واتساب) *</label>
+              <input type="tel" id="clientPhone" class="form-control" placeholder="05xxxxxxxx" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="clientEmail" style="font-size:0.85rem; color:var(--text-light); font-weight:700; margin-bottom:6px; display:block;">البريد الإلكتروني</label>
+              <input type="email" id="clientEmail" class="form-control" placeholder="name@company.com">
+            </div>
+          </div>
+
+          <button type="submit" class="btn-checkout" style="margin-top: 0;">
+            ✓ تأكيد الدفع والبدء في التنفيذ
+          </button>
+
+          <div style="display:flex; justify-content:center; align-items:center; gap:14px; font-size:0.78rem; color:var(--text-muted); margin-top:16px;">
+            <span>🔒 تشفير آمن 256-bit</span>
+            <span>•</span>
+            <span>⚡ تواصل فوري عبر الواتساب</span>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Order Success Modal -->
+  <div id="orderSuccessModal" class="modal-overlay">
+    <div class="modal-container" style="max-width: 580px;">
+      <button onclick="closeModal('orderSuccessModal')" class="modal-close-btn">✕</button>
+      <div class="modal-body order-success-box">
+        <div class="success-check-icon">✓</div>
+        <h2>شكراً لك! تم تسجيل طلبك بنجاح</h2>
+        <p style="color:var(--text-light); margin-top:8px;">رقم الطلب: <strong id="orderIdDisplay" style="color:var(--cyan-accent);"></strong></p>
+        <button onclick="closeModal('orderSuccessModal')" class="btn-primary" style="width: 100%; justify-content: center; margin-top:20px;">العودة للمتجر</button>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/966500000000" target="_blank" class="floating-chat-btn" title="تحدث مع الواتساب">💬</a>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:18px;">
+            <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+          </a>
+          <p style="font-size: 0.9rem; line-height: 1.7;">
+            وجهتك الأولى لتسوق وطلب الخدمات الرقمية، الهويات البصرية، البروفايلات، والمواقف الإلكترونية مباشرة أونلاين.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 style="color:#FFF; font-weight:800; margin-bottom:16px;">الخدمات الرقمية</h4>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:8px;">
+            <li><a href="company-profile.html">تصميم الملفات التعريفية</a></li>
+            <li><a href="branding-identity.html">تصميم الهويات البصرية</a></li>
+            <li><a href="social-media-posts.html">منشورات السوشيال ميديا</a></li>
+            <li><a href="business-cards-stationery.html">تصميم الكروت والمطبوعات</a></li>
+            <li><a href="website-ecommerce-design.html">تصميم المواقع والمتاجر</a></li>
+            <li><a href="digital-marketing-motion.html">التسويق والموشن جرافيك</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 style="color:#FFF; font-weight:800; margin-bottom:16px;">مساعدة المتجر</h4>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:8px;">
+            <li><a href="#">طريقة الشراء المباشر</a></li>
+            <li><a href="#">ضمان استرجاع الأموال</a></li>
+            <li><a href="#">الأسئلة الشائعة</a></li>
+            <li><a href="#">تواصل مع خدمة العملاء</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 style="color:#FFF; font-weight:800; margin-bottom:16px;">وسائل الدفع</h4>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <span style="background:rgba(255,255,255,0.08); padding:6px 12px; border-radius:var(--radius-sm); font-size:0.78rem; color:#FFF;">مدى (Mada)</span>
+            <span style="background:rgba(255,255,255,0.08); padding:6px 12px; border-radius:var(--radius-sm); font-size:0.78rem; color:#FFF;">Apple Pay</span>
+            <span style="background:rgba(255,255,255,0.08); padding:6px 12px; border-radius:var(--radius-sm); font-size:0.78rem; color:#FFF;">Visa / MasterCard</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); font-size:0.82rem; text-align:center;">
+        جميع الحقوق محفوظة © 2026 لمجموعة كوبالت للخدمات الرقمية (COBALT STORE)
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    function openSearchModal() {
+      document.getElementById('searchModal').classList.add('active');
+      document.getElementById('searchInput').focus();
+    }
+    function closeSearchModal() {
+      document.getElementById('searchModal').classList.remove('active');
+    }
+  </script>
+</body>
+</html>

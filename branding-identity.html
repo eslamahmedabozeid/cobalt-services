@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تصميم الشعارات والهويات البصرية | متجر كوبالت</title>
+  <meta name="description" content="خدمة تصميم الهويات البصرية والشعارات التجارية المتكاملة ودليل الهوية عبر متجر كوبالت.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Animated Glowing Ambient Orbs for Futuristic Atmosphere -->
+  <div class="ambient-glow-orb orb-1"></div>
+  <div class="ambient-glow-orb orb-2"></div>
+  <div class="ambient-glow-orb orb-3"></div>
+
+  <div class="top-bar">
+    <span class="top-bar-badge">عرض اليوم</span>
+    <span>🎁 كود الخصم: <strong style="color:var(--gold-accent);">COBALT20</strong> خصم 20% فوري عند إتمام الطلب!</span>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+        </a>
+
+        <ul class="header-nav-links">
+          <li><a href="index.html" class="header-nav-link">الرئيسية</a></li>
+          <li><a href="index.html#catalogSection" class="header-nav-link active">الخدمات</a></li>
+          <li><a href="index.html#calculatorSection" class="header-nav-link">حاسبة الأسعار</a></li>
+          <li><a href="index.html#bundlesSection" class="header-nav-link">الباقات</a></li>
+          <li><a href="index.html#portfolioSection" class="header-nav-link">معرض الأعمال</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button class="header-search-btn" onclick="openSearchModal()" title="بحث في الخدمات">🔍</button>
+
+          <div class="currency-selector" style="position:relative;">
+            <button id="currencyBtn" class="currency-btn" onclick="toggleCurrencyDropdown()">
+              🌐 <span id="currentCurrencyLabel">SAR (ر.س)</span> ▾
+            </button>
+            <div id="currencyDropdown" class="currency-dropdown">
+              <div class="currency-option" onclick="setCurrency('SAR')">🇸🇦 ريال سعودي (SAR)</div>
+              <div class="currency-option" onclick="setCurrency('USD')">🇺🇸 دولار أمريكي (USD)</div>
+              <div class="currency-option" onclick="setCurrency('AED')">🇦🇪 درهم إماراتي (AED)</div>
+              <div class="currency-option" onclick="setCurrency('EGP')">🇪🇬 جنيه مصري (EGP)</div>
+            </div>
+          </div>
+
+          <button class="cart-trigger-btn" onclick="openCartDrawer()">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">السلة</span>
+            <span id="cartBadgeCount" class="cart-badge" style="display:none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-padding reveal-fade-up" style="padding-top: 40px;">
+    <div class="container">
+      <div class="detail-breadcrumb" style="margin-bottom: 24px;">
+        <a href="index.html">الرئيسية</a> > <a href="index.html#catalogSection">الخدمات الرقمية</a> > <span style="color: var(--cyan-accent);">تصميم الهويات البصرية (Branding Identity)</span>
+      </div>
+
+      <div class="service-page-grid">
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-active); border-radius: var(--radius-lg); padding: 36px; box-shadow: var(--shadow-lg);">
+          <span class="section-subtitle-tag">💎 باقة التميز التجاري</span>
+          <h1 style="font-size: 2.2rem; font-weight: 900; margin: 12px 0; color:#FFF;">تصميم الشعارات والهويات البصرية المتكاملة</h1>
+          
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+            <div style="color:var(--gold-accent); font-size:1.1rem;">★★★★★</div>
+            <span style="font-size:0.88rem; color:var(--text-muted); font-weight:700;">5.0 (78 تقييم مشتري موثق)</span>
+          </div>
+
+          <p style="font-size: 0.96rem; color: var(--text-light); line-height: 1.7; margin-bottom: 24px;">
+            نصمم لك هوية تجارية فريدة وشعار مبتكر يعكس قيمة مشروعك ويرسخ في أذهان العملاء مع دليل استخدام شامل وأوراق رسمية.
+          </p>
+
+          <div class="visual-chip-group" style="margin-bottom: 24px;">
+            <span class="visual-chip">🎨 3 نماذج لوجو أصلية</span>
+            <span class="visual-chip">⚡ تسليم في 4-6 أيام</span>
+            <span class="visual-chip">📘 دليل هوية 12 صفحة</span>
+            <span class="visual-chip">📁 ملفات Vector مفتوحة المصدر</span>
+          </div>
+
+          <div style="background:rgba(14, 31, 71, 0.6); padding:16px 20px; border-radius:var(--radius-sm); border:1px solid var(--border-color); display:flex; align-items:baseline; gap:12px; margin-bottom:28px;">
+            <span style="font-size:0.85rem; color:var(--text-muted);">تبدأ من:</span>
+            <span id="pagePriceDisplay" style="font-size:1.8rem; font-weight:900; color:var(--cyan-accent);">399 ر.س</span>
+            <span style="font-size:0.92rem; color:var(--text-muted); text-decoration:line-through;">650 ر.س</span>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 28px;">
+            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">📌 اختر باقة الهوية المطلوبة:</label>
+            <div class="package-options-row">
+              <button class="package-option-btn" onclick="selectPageOption('logo_only', 220, this)">
+                <span style="font-weight:800;">شعار فقط</span>
+                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">220 ر.س</span>
+              </button>
+              <button class="package-option-btn" onclick="selectPageOption('stationery_only', 180, this)">
+                <span style="font-weight:800;">مطبوعات فقط</span>
+                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">180 ر.س</span>
+              </button>
+              <button class="package-option-btn active" onclick="selectPageOption('full_identity', 399, this)">
+                <span style="font-weight:800;">هوية كاملة</span>
+                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">399 ر.س (الأكثر طلباً)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 24px;">
+            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">📝 يرجى كتابة اسم النشاط التجاري والرمز المطلوب الشعار له:</label>
+            <textarea id="pageVisionNotes" class="form-control" rows="3" placeholder="أكتب هنا الاسم بالعربي والانجليزي، والنشاط التجاري..."></textarea>
+          </div>
+
+          <div class="detail-total-bar">
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted);">السعر الإجمالي النهائي:</div>
+              <div id="pageTotalDisplay" style="font-size:1.7rem; font-weight:900; color:var(--cyan-accent);">399 ر.س</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="stepper-box">
+                <button onclick="changePageQty(-1)">-</button>
+                <span id="pageQtyDisplay">1</span>
+                <button onclick="changePageQty(1)">+</button>
+              </div>
+
+              <button class="btn-checkout" onclick="confirmPageCart()" style="margin:0; padding:14px 28px;">
+                🛒 إضافة إلى السلة
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="service-page-poster-box">
+            <img src="assets/cobalt_branding_cover_1787772916470.jpg" alt="Branding Identity Poster" class="service-page-poster-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>🛒 سلة الخدمات الرقمية</h3>
+      <button onclick="closeCartDrawer()" style="color: var(--text-muted); font-size: 1.4rem;">✕</button>
+    </div>
+    <div id="cartItemsContainer" class="cart-items-container"></div>
+    <div id="cartFooter" class="cart-footer" style="display:none;">
+      <div class="cart-total-line">
+        <span>الإجمالي النهائي:</span>
+        <span id="cartTotalValue" style="color: var(--cyan-accent);">0 ر.س</span>
+      </div>
+      <button onclick="openCheckoutModal()" class="btn-checkout">🔒 متابعة الشراء وإتمام الطلب</button>
+    </div>
+  </div>
+
+  <!-- Guarantees Section -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">🛡️ ضمانات الموثوقية</span>
+        <h2 class="section-main-title">ضمانات كوبالت لخدمات الهوية والشعارات</h2>
+      </div>
+      <div class="guarantees-cards-grid">
+        <div class="guarantee-card">
+          <div class="guarantee-icon">📁</div>
+          <h3 class="guarantee-title">ملكية كاملة 100% للملفات</h3>
+          <p class="guarantee-desc">تستلم كافة ملفات الشعارات والهوية المصدرية المفتوحة (AI, PSD, EPS) فور الاعتماد.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">⏱️</div>
+          <h3 class="guarantee-title">تسليم فوري في الموعد</h3>
+          <p class="guarantee-desc">التزام تام بالموعد الموعود لتسليم نماذج ودليل هوية شركتك.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🔄</div>
+          <h3 class="guarantee-title">تعديلات مفتوحة حتى الرضا</h3>
+          <p class="guarantee-desc">تعديلات مجانية متواصلة حتى الوصول للشعار والهوية المطابقة لرؤيتك.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Luxury CTA Banner -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="cta-banner-card">
+        <div class="cta-badge">✨ عرض حصري لعملاء اليوم</div>
+        <h2 class="cta-banner-title">جاهز لتصميم هوية بصرية فاخرة لمشروعك؟</h2>
+        <p class="cta-banner-desc">اختر الخيارات والخيارات الإضافية واطلب الخدمة أونلاين بخطوات فائقة السلاسة.</p>
+        <div class="cta-buttons-group">
+          <button onclick="confirmPageCart()" class="btn-cta-primary">
+            🛍️ أضف خدمة الهوية للسلة الآن
+          </button>
+          <a href="https://wa.me/966500000000" target="_blank" class="btn-cta-whatsapp">
+            💬 استشارة مباشرة عبر الواتساب
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:18px;">
+            <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+          </a>
+          <p style="font-size: 0.9rem; line-height: 1.7;">
+            وجهتك الأولى لتسوق وطلب الخدمات الرقمية، الهويات البصرية، البروفايلات، والمواقف الإلكترونية مباشرة أونلاين.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 style="color:#FFF; font-weight:800; margin-bottom:16px;">الخدمات الرقمية</h4>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:8px;">
+            <li><a href="company-profile.html">تصميم الملفات التعريفية</a></li>
+            <li><a href="branding-identity.html">تصميم الهويات البصرية</a></li>
+            <li><a href="social-media-posts.html">منشورات السوشيال ميديا</a></li>
+            <li><a href="business-cards-stationery.html">تصميم الكروت والمطبوعات</a></li>
+            <li><a href="website-ecommerce-design.html">تصميم المواقع والمتاجر</a></li>
+            <li><a href="digital-marketing-motion.html">التسويق والموشن جرافيك</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    let selectedOptionBasePrice = 399;
+    let selectedOptionName = 'هوية كاملة';
+    let pageQty = 1;
+    function selectPageOption(typeId, basePrice, btn) {
+      document.querySelectorAll('.package-option-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      selectedOptionBasePrice = basePrice;
+      recalculatePageTotal();
+    }
+    function changePageQty(delta) {
+      pageQty = Math.max(1, pageQty + delta);
+      document.getElementById('pageQtyDisplay').innerText = pageQty;
+      recalculatePageTotal();
+    }
+    function recalculatePageTotal() {
+      document.getElementById('pageTotalDisplay').innerText = formatPrice(selectedOptionBasePrice * pageQty);
+    }
+    function confirmPageCart() {
+      const notes = document.getElementById('pageVisionNotes').value;
+      addToCart('branding-identity', selectedOptionName, [], pageQty, notes, [], selectedOptionBasePrice);
+    }
+    function openSearchModal() { document.getElementById('searchModal').classList.add('active'); }
+    function closeSearchModal() { document.getElementById('searchModal').classList.remove('active'); }
+  </script>
+</body>
+</html>

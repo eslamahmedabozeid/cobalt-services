@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تصميم الملفات التعريفية والبروفايل للشركات | متجر كوبالت</title>
+  <meta name="description" content="اطلب تصميم كتابة وتنسيق ملف تعريفي (Company Profile) لشركتك بأسلوب زجاجي راقي مع خيارات متعددة وأسعار شجافة عبر متجر كوبالت.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Animated Glowing Ambient Orbs for Futuristic Atmosphere -->
+  <div class="ambient-glow-orb orb-1"></div>
+  <div class="ambient-glow-orb orb-2"></div>
+  <div class="ambient-glow-orb orb-3"></div>
+
+  <div class="top-bar">
+    <span class="top-bar-badge">عرض اليوم</span>
+    <span>🎁 كود الخصم: <strong style="color:var(--gold-accent);">COBALT20</strong> خصم 20% فوري عند إتمام الطلب!</span>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+        </a>
+
+        <ul class="header-nav-links">
+          <li><a href="index.html" class="header-nav-link">الرئيسية</a></li>
+          <li><a href="index.html#catalogSection" class="header-nav-link active">الخدمات</a></li>
+          <li><a href="index.html#calculatorSection" class="header-nav-link">حاسبة الأسعار</a></li>
+          <li><a href="index.html#bundlesSection" class="header-nav-link">الباقات</a></li>
+          <li><a href="index.html#portfolioSection" class="header-nav-link">معرض الأعمال</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button class="mobile-menu-btn" onclick="toggleMobileNavMenu()" title="القائمة">☰</button>
+          <button class="header-search-btn" onclick="openSearchModal()" title="بحث في الخدمات">🔍</button>
+
+          <div class="currency-selector" style="position:relative;">
+            <button id="currencyBtn" class="currency-btn" onclick="toggleCurrencyDropdown()">
+              🌐 <span id="currentCurrencyLabel">SAR (ر.س)</span> ▾
+            </button>
+            <div id="currencyDropdown" class="currency-dropdown">
+              <div class="currency-option" onclick="setCurrency('SAR')">🇸🇦 ريال سعودي (SAR)</div>
+              <div class="currency-option" onclick="setCurrency('USD')">🇺🇸 دولار أمريكي (USD)</div>
+              <div class="currency-option" onclick="setCurrency('AED')">🇦🇪 درهم إماراتي (AED)</div>
+              <div class="currency-option" onclick="setCurrency('EGP')">🇪🇬 جنيه مصري (EGP)</div>
+            </div>
+          </div>
+
+          <button class="cart-trigger-btn" onclick="openCartDrawer()">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">السلة</span>
+            <span id="cartBadgeCount" class="cart-badge" style="display:none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Modal Overlay -->
+  <div id="searchModal" class="search-modal-overlay">
+    <div class="search-modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <span style="color:#FFF; font-weight:800; font-size:1.1rem;">🔍 ابحث في متجر كوبالت الرقمي</span>
+        <button onclick="closeSearchModal()" style="color:var(--text-muted); font-size:1.4rem;">✕</button>
+      </div>
+      <input type="text" id="searchInput" class="search-modal-input" placeholder="اكتب اسم الخدمة (بروفايل، هوية، موقع، كروت)...">
+      <div id="searchResultsPopup" class="search-results-popup" style="position:relative; top:10px;"></div>
+    </div>
+  </div>
+
+  <section class="section-padding reveal-fade-up" style="padding-top: 40px;">
+    <div class="container">
+      <div class="detail-breadcrumb" style="margin-bottom: 24px;">
+        <a href="index.html">الرئيسية</a> > <a href="index.html#catalogSection">الخدمات الرقمية</a> > <span style="color: var(--cyan-accent);">تصميم الملفات التعريفية (Company Profile)</span>
+      </div>
+
+      <div class="service-page-grid">
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-active); border-radius: var(--radius-lg); padding: 36px; box-shadow: var(--shadow-lg);">
+          <span class="section-subtitle-tag">🔥 الأكثر طلباً لتأسيس الشركات</span>
+          <h1 style="font-size: 2.2rem; font-weight: 900; margin: 12px 0; color:#FFF;">تصميم الملفات التعريفية والبروفايل للشركات</h1>
+          
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+            <div style="color:var(--gold-accent); font-size:1.1rem;">★★★★★</div>
+            <span style="font-size:0.88rem; color:var(--text-muted); font-weight:700;">4.9 (52 تقييم حقيقي من مشترين موثقين)</span>
+          </div>
+
+          <p style="font-size: 0.96rem; color: var(--text-light); line-height: 1.7; margin-bottom: 24px;">
+            ملف تعريفي متكامل يعبر عن هوية شركتك ورؤيتها وأهم خدماتها بصياغة تسويقية وتصميم فاخر يترك انطباعاً رسمياً لدى المستثمرين والعملاء.
+          </p>
+
+          <div class="visual-chip-group" style="margin-bottom: 24px;">
+            <span class="visual-chip">📄 10 - 15 صفحة تفاعلية</span>
+            <span class="visual-chip">⚡ تسليم في 3 أيام</span>
+            <span class="visual-chip">🛡️ ضمان تعديلات مفتوحة</span>
+            <span class="visual-chip">📁 ملفات المصدر (PDF + AI)</span>
+          </div>
+
+          <div style="background:rgba(14, 31, 71, 0.6); padding:16px 20px; border-radius:var(--radius-sm); border:1px solid var(--border-color); display:flex; align-items:baseline; gap:12px; margin-bottom:28px;">
+            <span style="font-size:0.85rem; color:var(--text-muted);">تبدأ من:</span>
+            <span id="pagePriceDisplay" style="font-size:1.8rem; font-weight:900; color:var(--cyan-accent);">250 ر.س</span>
+            <span style="font-size:0.92rem; color:var(--text-muted); text-decoration:line-through;">400 ر.س</span>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 28px;">
+            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">📌 اختر خيار المحتوى والتصميم المطلـوب:</label>
+            <div class="package-options-row">
+              <button class="package-option-btn" onclick="selectPageOption('design_only', 150, this)">
+                <span style="font-weight:800;">تصميم فقط</span>
+                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">150 ر.س</span>
+              </button>
+              <button class="package-option-btn" onclick="selectPageOption('content_only', 120, this)">
+                <span style="font-weight:800;">محتوى فقط</span>
+                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">120 ر.س</span>
+              </button>
+              <button class="package-option-btn active" onclick="selectPageOption('full_package', 250, this)">
+                <span style="font-weight:800;">تصميم ومحتوى</span>
+                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">250 ر.س (الأوفر)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 24px;">
+            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">📁 يرجى رفع معلومات المحتوى المراد كتابته هنا:</label>
+            <div class="upload-dropzone" onclick="document.getElementById('pageContentInput').click()">
+              <div style="font-size:2.2rem; margin-bottom:6px;">☁️</div>
+              <div style="font-weight:700; font-size:0.9rem;">اسحب ملفاتك هنا أو <span style="color:var(--cyan-accent); text-decoration:underline;">تصفح من جهازك</span></div>
+              <input type="file" id="pageContentInput" style="display:none;" multiple onchange="handlePageFileUpload(this, 'content')">
+              <div id="pageContentFiles"></div>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 24px;">
+            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">🎨 يرجى رفع شعار المؤسسة والملفات المرفقة إن وجدت:</label>
+            <div class="upload-dropzone" onclick="document.getElementById('pageLogoInput').click()">
+              <div style="font-size:2.2rem; margin-bottom:6px;">🖼️</div>
+              <div style="font-weight:700; font-size:0.9rem;">اسحب صور الشعار هنا أو <span style="color:var(--cyan-accent); text-decoration:underline;">تصفح من جهازك</span></div>
+              <input type="file" id="pageLogoInput" style="display:none;" multiple onchange="handlePageFileUpload(this, 'logo')">
+              <div id="pageLogoFiles"></div>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 24px;">
+            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">📝 يرجى كتابة تطلعات ورؤية مشروعك:</label>
+            <textarea id="pageVisionNotes" class="form-control" rows="3" placeholder="أكتب هنا أهداف ورؤية مشروعك..."></textarea>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 24px;">
+            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">🔗 يرجى كتابة روابط المنافسين أو أعمال تعجبك:</label>
+            <textarea id="pageCompetitorLinks" class="form-control" rows="2" placeholder="ضع روابط مواقع أو تصاميم ترغب بالمحاكاة..."></textarea>
+          </div>
+
+          <div class="detail-total-bar">
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted);">السعر الإجمالي النهائي:</div>
+              <div id="pageTotalDisplay" style="font-size:1.7rem; font-weight:900; color:var(--cyan-accent);">250 ر.س</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="stepper-box">
+                <button onclick="changePageQty(-1)">-</button>
+                <span id="pageQtyDisplay">1</span>
+                <button onclick="changePageQty(1)">+</button>
+              </div>
+
+              <button class="btn-checkout" onclick="confirmPageCart()" style="margin:0; padding:14px 28px;">
+                🛒 إضافة إلى السلة
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="service-page-poster-box reveal-scale">
+            <img src="assets/cobalt_profile_cover_1787772900482.jpg" alt="Company Profile Poster" class="service-page-poster-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>🛒 سلة الخدمات الرقمية</h3>
+      <button onclick="closeCartDrawer()" style="color: var(--text-muted); font-size: 1.4rem;">✕</button>
+    </div>
+
+    <div id="cartItemsContainer" class="cart-items-container"></div>
+
+    <div id="cartFooter" class="cart-footer" style="display:none;">
+      <div class="promo-code-box">
+        <input type="text" id="promoInput" class="promo-input" placeholder="كود الخصم؟ (جرّب COBALT20)">
+        <button class="btn-apply-promo" onclick="applyPromoCode(document.getElementById('promoInput').value)">تطبيق</button>
+      </div>
+
+      <div class="cart-summary-line">
+        <span>المجموع الفرعي:</span>
+        <span id="cartSubtotalValue">0 ر.س</span>
+      </div>
+
+      <div id="cartDiscountRow" class="cart-summary-line" style="color: var(--emerald-accent); display:none;">
+        <span>خصم الكود (20%):</span>
+        <span id="cartDiscountValue">0 ر.س</span>
+      </div>
+
+      <div class="cart-summary-line">
+        <span>ضريبة القيمة المضافة (15%):</span>
+        <span id="cartVatValue">0 ر.س</span>
+      </div>
+
+      <div class="cart-total-line">
+        <span>الإجمالي النهائي:</span>
+        <span id="cartTotalValue" style="color: var(--cyan-accent);">0 ر.س</span>
+      </div>
+
+      <button onclick="openCheckoutModal()" class="btn-checkout">
+        🔒 متابعة الشراء وإتمام الطلب
+      </button>
+    </div>
+  </div>
+
+  <!-- Guarantees Section -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">🛡️ ضمانات الموثوقية</span>
+        <h2 class="section-main-title">ضمانات كوبالت لخدمة البروفايل للشركات</h2>
+      </div>
+      <div class="guarantees-cards-grid">
+        <div class="guarantee-card">
+          <div class="guarantee-icon">📁</div>
+          <h3 class="guarantee-title">ملكية كاملة 100% للملفات</h3>
+          <p class="guarantee-desc">تستلم الملفات المصدرية والجاهزة للطباعة (AI, PSD, PDF) بالكامل فور اعتمادك.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">⏱️</div>
+          <h3 class="guarantee-title">تسليم دقيق في الموعد</h3>
+          <p class="guarantee-desc">التزام تام بالجدول الزمني لتسليم ملف شركتك الجاهز للعرض والطباعة.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🔄</div>
+          <h3 class="guarantee-title">تعديلات شاملة حتى الرضا</h3>
+          <p class="guarantee-desc">نستمر معك بالتعديلات المفتوحة حتى تحصل على البروفايل المثالي لشركتك.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Luxury CTA Banner -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="cta-banner-card">
+        <div class="cta-badge">✨ عرض حصري لعملاء اليوم</div>
+        <h2 class="cta-banner-title">جاهز لتصميم ملف تعريفي فاخر لشركتك؟</h2>
+        <p class="cta-banner-desc">اختر الخيارات المناسبة واطلب الخدمة الآن مباشرة عبر السلة بخطوات فائقة السلاسة.</p>
+        <div class="cta-buttons-group">
+          <button onclick="confirmPageCart()" class="btn-cta-primary">
+            🛍️ أضف خدمة البروفايل للسلة الآن
+          </button>
+          <a href="https://wa.me/966500000000" target="_blank" class="btn-cta-whatsapp">
+            💬 استشارة مباشرة عبر الواتساب
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:18px;">
+            <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+          </a>
+          <p style="font-size: 0.9rem; line-height: 1.7;">
+            وجهتك الأولى لتسوق وطلب الخدمات الرقمية، الهويات البصرية، البروفايلات، والمواقف الإلكترونية مباشرة أونلاين.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 style="color:#FFF; font-weight:800; margin-bottom:16px;">الخدمات الرقمية</h4>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:8px;">
+            <li><a href="company-profile.html">تصميم الملفات التعريفية</a></li>
+            <li><a href="branding-identity.html">تصميم الهويات البصرية</a></li>
+            <li><a href="social-media-posts.html">منشورات السوشيال ميديا</a></li>
+            <li><a href="business-cards-stationery.html">تصميم الكروت والمطبوعات</a></li>
+            <li><a href="website-ecommerce-design.html">تصميم المواقع والمتاجر</a></li>
+            <li><a href="digital-marketing-motion.html">التسويق والموشن جرافيك</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    let selectedOptionBasePrice = 250;
+    let selectedOptionName = 'تصميم ومحتوى';
+    let pageQty = 1;
+    let pageUploadedFiles = [];
+
+    function selectPageOption(typeId, basePrice, btn) {
+      document.querySelectorAll('.package-option-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      selectedOptionBasePrice = basePrice;
+      if (typeId === 'design_only') selectedOptionName = 'تصميم فقط';
+      else if (typeId === 'content_only') selectedOptionName = 'محتوى فقط';
+      else selectedOptionName = 'تصميم ومحتوى';
+      recalculatePageTotal();
+    }
+
+    function changePageQty(delta) {
+      pageQty = Math.max(1, pageQty + delta);
+      document.getElementById('pageQtyDisplay').innerText = pageQty;
+      recalculatePageTotal();
+    }
+
+    function handlePageFileUpload(input, type) {
+      if (input.files) {
+        for (let file of input.files) pageUploadedFiles.push(file.name);
+        showToast(`تم رفع ${input.files.length} ملف بنجاح!`);
+      }
+    }
+
+    function recalculatePageTotal() {
+      const grandTotal = selectedOptionBasePrice * pageQty;
+      document.getElementById('pageTotalDisplay').innerText = formatPrice(grandTotal);
+    }
+
+    function confirmPageCart() {
+      const notes = document.getElementById('pageVisionNotes')?.value || '';
+      addToCart('company-profile', selectedOptionName, [], pageQty, notes, pageUploadedFiles, selectedOptionBasePrice);
+    }
+
+    function openSearchModal() { document.getElementById('searchModal').classList.add('active'); }
+    function closeSearchModal() { document.getElementById('searchModal').classList.remove('active'); }
+  </script>
+</body>
+</html>
