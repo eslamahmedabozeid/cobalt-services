@@ -227,32 +227,21 @@ function initHeroSlider() {
 function renderHeroSlide(index) {
   currentHeroSlide = index;
   const slide = HERO_SLIDES_DATA[index];
-
-  const heroTag = document.getElementById('heroSlideTag');
-  const heroTitle = document.getElementById('heroSlideTitle');
-  const heroSub = document.getElementById('heroSlideSub');
   const heroImg = document.getElementById('heroSlideImg');
   const dotsContainer = document.getElementById('heroSliderDots');
-  const ctaBtn = document.getElementById('heroCtaBtn');
 
-  if (heroTag) heroTag.innerText = slide.tag;
-  if (heroTitle) heroTitle.innerHTML = slide.title;
-  if (heroSub) heroSub.innerText = slide.subtitle;
-  if (heroImg) {
+  if (heroImg && slide) {
     heroImg.style.opacity = 0;
     setTimeout(() => {
       heroImg.src = slide.image;
       heroImg.style.opacity = 1;
     }, 200);
   }
-  if (ctaBtn) {
-    ctaBtn.onclick = () => { window.location.href = slide.pageUrl; };
-  }
 
   if (dotsContainer) {
     let dotsHTML = '';
     HERO_SLIDES_DATA.forEach((_, i) => {
-      dotsHTML += `<button class="slider-dot ${i === index ? 'active' : ''}" onclick="renderHeroSlide(${i})"></button>`;
+      dotsHTML += `<button class="slider-dot ${i === index ? 'active' : ''}" onclick="renderHeroSlide(${i})" title="${HERO_SLIDES_DATA[i].title}"></button>`;
     });
     dotsContainer.innerHTML = dotsHTML;
   }
