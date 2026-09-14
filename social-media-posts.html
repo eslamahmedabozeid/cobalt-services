@@ -80,73 +80,352 @@
   <section class="section-padding reveal-fade-up" style="padding-top: 40px;">
     <div class="container">
       <div class="detail-breadcrumb" style="margin-bottom: 24px;">
-        <a href="index.html">الرئيسية</a> > <a href="index.html#catalogSection">الخدمات الرقمية</a> > <span style="color: var(--cyan-accent);">تصميم منشورات السوشيال ميديا (Social Media Posts)</span>
+        <a href="index.html">الرئيسية</a> > <a href="index.html#catalogSection">الخدمات الرقمية</a> > <span style="color: var(--cyan-accent);">السوشيال ميديا (Social Media Management & Design)</span>
       </div>
 
       <div class="service-page-grid">
-        <div style="background: var(--bg-surface); border: 1px solid var(--border-active); border-radius: var(--radius-lg); padding: 36px; box-shadow: var(--shadow-lg);">
-          <span class="section-subtitle-tag">📲 باقة زيادة التفاعل والمبيعات</span>
-          <h1 style="font-size: 2.2rem; font-weight: 900; margin: 12px 0; color:#FFF;">تصميم منشورات وإعلانات السوشيال ميديا</h1>
-          
-          <div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
-            <div style="color:var(--gold-accent); font-size:1.1rem;">★★★★★</div>
-            <span style="font-size:0.88rem; color:var(--text-muted); font-weight:700;">4.8 (64 تقييم مشتري موثق)</span>
+        <div class="questionnaire-card">
+          <div class="questionnaire-header">
+            <span class="section-subtitle-tag">📲 باقة إدارة وتصاميم السوشيال ميديا</span>
+            <h1 style="font-size: 2.1rem; font-weight: 900; margin: 10px 0; color:#FFF;">السوشيال ميديا (تصميم وإدارة محتوى)</h1>
+            
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <div style="color:var(--gold-accent); font-size:1.1rem;">★★★★★</div>
+              <span style="font-size:0.88rem; color:var(--text-muted); font-weight:700;">4.95 (64 تقييم حقيقي موثق)</span>
+            </div>
+
+            <p style="font-size: 0.94rem; color: var(--text-light); line-height: 1.7; margin: 0;">
+              قم بتخصيص خطتك وتزويدنا بكافة متطلبات منشورات وإعلانات منصات التواصل الاجتماعي الخاصة بنشاطك بدقة وسرعة عبر الاستبيان التفاعلي أدناه:
+            </p>
           </div>
 
-          <p style="font-size: 0.96rem; color: var(--text-light); line-height: 1.7; margin-bottom: 24px;">
-            تصاميم احترافية تناسب شبكات التواصل الاجتماعي (انستقرام، تويتر، سناب شات، تيك توك) تعزز حضور علاماتك التجارية وتزيد من تفاعل عملائك.
-          </p>
+          <!-- Section 1: المنصات ونوع الخدمة -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🌐</span> 1. المنصات المطلوبة ونوع الخدمة
+            </h3>
 
-          <div class="visual-chip-group" style="margin-bottom: 24px;">
-            <span class="visual-chip">📱 مقاسات مخصصة لجميع المنصات</span>
-            <span class="visual-chip">⚡ تسليم خلال 48 ساعة</span>
-            <span class="visual-chip">📁 ملفات عالية الجودة (PNG + PSD)</span>
-          </div>
+            <!-- Field 1: المنصات المطلوبة (Multi Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📱 المنصات المطلوبة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="socialPlatforms" value='["انستقرام Instagram"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn active" data-value="انستقرام Instagram" onclick="toggleMultiChip(this, 'socialPlatforms')">
+                  <span class="chip-check-icon">✓</span> انستقرام (Instagram)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="سناب شات Snapchat" onclick="toggleMultiChip(this, 'socialPlatforms')">
+                  <span class="chip-check-icon">✓</span> سناب شات (Snapchat)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="تيك توك TikTok" onclick="toggleMultiChip(this, 'socialPlatforms')">
+                  <span class="chip-check-icon">✓</span> تيك توك (TikTok)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="إكس / تويتر X" onclick="toggleMultiChip(this, 'socialPlatforms')">
+                  <span class="chip-check-icon">✓</span> إكس (Twitter / X)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="لينكد إن LinkedIn" onclick="toggleMultiChip(this, 'socialPlatforms')">
+                  <span class="chip-check-icon">✓</span> لينكد إن (LinkedIn)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="فيسبوك Facebook" onclick="toggleMultiChip(this, 'socialPlatforms')">
+                  <span class="chip-check-icon">✓</span> فيسبوك (Facebook)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="يوتيوب YouTube" onclick="toggleMultiChip(this, 'socialPlatforms')">
+                  <span class="chip-check-icon">✓</span> يوتيوب (YouTube)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="بينترست Pinterest" onclick="toggleMultiChip(this, 'socialPlatforms')">
+                  <span class="chip-check-icon">✓</span> بينترست (Pinterest)
+                </button>
+              </div>
+            </div>
 
-          <div style="background:rgba(14, 31, 71, 0.6); padding:16px 20px; border-radius:var(--radius-sm); border:1px solid var(--border-color); display:flex; align-items:baseline; gap:12px; margin-bottom:28px;">
-            <span style="font-size:0.85rem; color:var(--text-muted);">تبدأ من:</span>
-            <span id="pagePriceDisplay" style="font-size:1.8rem; font-weight:900; color:var(--cyan-accent);">199 ر.س</span>
-            <span style="font-size:0.92rem; color:var(--text-muted); text-decoration:line-through;">320 ر.س</span>
-          </div>
-
-          <div class="form-group" style="margin-bottom: 28px;">
-            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">📌 اختر عدد التصاميم المطلوبة:</label>
-            <div class="package-options-row">
-              <button class="package-option-btn active" onclick="selectPageOption('pack_4', 199, this)">
-                <span style="font-weight:800;">4 تصاميم</span>
-                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">199 ر.س</span>
+            <!-- Field 2: روابط الحسابات الحالية (Multiple URL - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🔗 روابط الحسابات الحالية</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div id="currentAccountsContainer" class="url-repeater-container">
+                <div class="url-repeater-row">
+                  <input type="url" class="form-control dynamic-url-input" placeholder="https://instagram.com/youraccount">
+                  <button type="button" class="btn-remove-url" onclick="this.parentElement.remove()" title="حذف الرابط">✕</button>
+                </div>
+              </div>
+              <button type="button" class="btn-add-url" onclick="addUrlRow('currentAccountsContainer', 'https://...')">
+                ➕ إضافة رابط حساب آخر
               </button>
-              <button class="package-option-btn" onclick="selectPageOption('pack_8', 349, this)">
-                <span style="font-weight:800;">8 تصاميم</span>
-                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">349 ر.س</span>
-              </button>
-              <button class="package-option-btn" onclick="selectPageOption('pack_12', 480, this)">
-                <span style="font-weight:800;">12 تصميم</span>
-                <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">480 ر.س (الأوفر)</span>
+            </div>
+
+            <!-- Field 5: نوع الخدمة (Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🛠️ نوع الخدمة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <select id="serviceTypeSelect" class="form-control" onchange="handleServiceTypeChange(this)">
+                <option value="تصميم فقط">تصميم فقط (Graphic Design Only)</option>
+                <option value="محتوى + تصميم" selected>محتوى + تصميم (Content Writing + Design)</option>
+                <option value="إدارة كاملة">إدارة كاملة (Full Management + Posting + Interaction)</option>
+              </select>
+            </div>
+
+            <!-- Field 7: عدد المنشورات (Package / Number - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📊 عدد المنشورات المطلوبة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div class="package-options-row">
+                <button type="button" class="package-option-btn active" onclick="selectPostPackage('pack_4', 199, '4 منشورات', this)">
+                  <span style="font-weight:800;">4 منشورات</span>
+                  <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">199 ر.س</span>
+                </button>
+                <button type="button" class="package-option-btn" onclick="selectPostPackage('pack_8', 349, '8 منشورات', this)">
+                  <span style="font-weight:800;">8 منشورات</span>
+                  <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">349 ر.س</span>
+                </button>
+                <button type="button" class="package-option-btn" onclick="selectPostPackage('pack_12', 480, '12 منشور', this)">
+                  <span style="font-weight:800;">12 منشور</span>
+                  <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">480 ر.س (الأوفر)</span>
+                </button>
+                <button type="button" class="package-option-btn" onclick="selectPostPackage('pack_24', 890, '24 منشور شهري', this)">
+                  <span style="font-weight:800;">24 منشور</span>
+                  <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">890 ر.س</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: النشاط والجمهور والأهداف -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🎯</span> 2. تفاصيل النشاط والجمهور المستهدف
+            </h3>
+
+            <!-- Field 3: مجال النشاط (Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🏢 مجال النشاط <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="text" id="activityFieldInput" class="form-control" placeholder="مثال: متجر عطور فاخرة، شركة عقارية، عيادة أسنان، تطبيق توصيل...">
+            </div>
+
+            <!-- Field 4: الجمهور المستهدف (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">👥 الجمهور المستهدف <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="targetAudienceInput" class="form-control" rows="3" placeholder="حدد فئة عملائك: الفئات العمرية، الاهتمامات، النطاق الجغرافي (رجال/نساء، مهتمين بالتقنية أو الموضة)..."></textarea>
+            </div>
+
+            <!-- Field 6: الهدف الرئيسي (Multi Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🚀 الهدف الرئيسي من الحساب <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="mainGoalsHidden" value='["مبيعات Direct Sales","انتشار Brand Awareness"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn active" data-value="مبيعات Direct Sales" onclick="toggleMultiChip(this, 'mainGoalsHidden')">
+                  <span class="chip-check-icon">✓</span> مبيعات (Sales)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="انتشار Brand Awareness" onclick="toggleMultiChip(this, 'mainGoalsHidden')">
+                  <span class="chip-check-icon">✓</span> انتشار (Awareness)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="تفاعل Engagement" onclick="toggleMultiChip(this, 'mainGoalsHidden')">
+                  <span class="chip-check-icon">✓</span> تفاعل (Engagement)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="جمع بيانات عملاء Leads" onclick="toggleMultiChip(this, 'mainGoalsHidden')">
+                  <span class="chip-check-icon">✓</span> عملاء محتملين (Leads)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="زيارات للموقع / المتجر Traffic" onclick="toggleMultiChip(this, 'mainGoalsHidden')">
+                  <span class="chip-check-icon">✓</span> زيارات (Traffic)
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 8: أهم الخدمات / المنتجات (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">✨ أهم الخدمات / المنتجات المراد التركيز عليها <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="keyProductsInput" class="form-control" rows="3" placeholder="أذكر أبرز 3-5 خدمات أو منتجات تريد التركيز على إبراز مميزاتها في المنشورات..."></textarea>
+            </div>
+          </div>
+
+          <!-- Section 3: العروض، اللغة ونبرة الصوت -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🗣️</span> 3. العروض ونبرة التخاطب واللغة
+            </h3>
+
+            <!-- Field 9 & 10: هل توجد عروض؟ (No/Yes - إجباري) + تفاصيل العروض (شرطي) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🏷️ هل توجد عروض حالية أو خصومات؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="hasOffersHidden" value="no">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="toggleSwitchGroup(this, 'no', 'hasOffersHidden', 'offersDetailsWrapper', 'yes')">لا (No)</button>
+                <button type="button" class="switch-toggle-btn" onclick="toggleSwitchGroup(this, 'yes', 'hasOffersHidden', 'offersDetailsWrapper', 'yes')">نعم (Yes)</button>
+              </div>
+
+              <!-- Field 10: تفاصيل العروض (شرطي) -->
+              <div id="offersDetailsWrapper" class="conditional-field-wrapper">
+                <div class="field-label-row">
+                  <label class="field-title">📝 تفاصيل العروض والخصومات <span style="color:#FBBF24;">*</span></label>
+                  <span class="field-req-badge badge-conditional">شرطي</span>
+                </div>
+                <textarea id="offersDetailsInput" class="form-control" rows="2" placeholder="اكتب تفاصيل الخصم، كود العرض، مدة العرض أو الباقات الترويجية..."></textarea>
+              </div>
+            </div>
+
+            <!-- Field 11: اللغة (Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🌐 لغة المحتوى والتصاميم <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <select id="languageSelect" class="form-control">
+                <option value="العربية (Arabic)" selected>العربية (Arabic)</option>
+                <option value="الإنجليزية (English)">الإنجليزية (English)</option>
+                <option value="ثنائي اللغة (عربي + إنجليزي)">كلاهما (عربي + إنجليزي)</option>
+                <option value="لغة أخرى">لغة أخرى</option>
+              </select>
+            </div>
+
+            <!-- Field 12: Tone of Voice (Select - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎙️ نبرة التخاطب (Tone of Voice)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <select id="toneOfVoiceSelect" class="form-control">
+                <option value="عصري وشبابي">عصري وشبابي وتفاعلي (Modern & Engaging)</option>
+                <option value="رسمي ومؤسسي">رسمي ومؤسسي وقوي (Corporate & Professional)</option>
+                <option value="ودود وقريب للعميل">ودود وقريب وبسيط (Friendly & Warm)</option>
+                <option value="تسويقي ومحفز">تسويقي ومحفز للشراء (Persuasive & Sales-driven)</option>
+                <option value="فاخر وراقي">فاخر وراقي (Luxury & High-end)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Section 4: الملفات والمرفقات والحسابات المرجعية -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>📁</span> 4. الملفات والمرفقات والحسابات المرجعية
+            </h3>
+
+            <!-- Field 13: الشعار (Upload - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🖼️ الشعار (Logo) بدقة عالية <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('socialLogoInput').click()">
+                <div class="upload-icon-circle">📂</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">اسحب ملف الشعار هنا أو <span style="color:var(--cyan-accent); text-decoration:underline;">تصفح من جهازك</span></div>
+                <div style="font-size:0.78rem; color:var(--text-muted); margin-top:4px;">(PNG بخلفية شفافة, AI, EPS, SVG, PDF)</div>
+                <input type="file" id="socialLogoInput" style="display:none;" accept="image/*,.ai,.eps,.pdf,.svg" onchange="handleEnhancedFileUpload(this, 'socialLogoFileList')">
+                <div id="socialLogoFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 14: الهوية (Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎨 دليل الهوية البصرية (Brand Guidelines)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('socialBrandInput').click()">
+                <div class="upload-icon-circle">📑</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع ملف ألوان وخطوط الهوية (PDF / AI)</div>
+                <input type="file" id="socialBrandInput" style="display:none;" accept=".pdf,.ai,.zip,.png,.jpg" onchange="handleEnhancedFileUpload(this, 'socialBrandFileList')">
+                <div id="socialBrandFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 15: صور المنتجات (Multiple Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📸 صور المنتجات والمواد الخام</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('socialProductsImgInput').click()">
+                <div class="upload-icon-circle">🖼️</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع صور المنتجات عالية الجودة (يمكنك تحديد عدة صور)</div>
+                <input type="file" id="socialProductsImgInput" style="display:none;" multiple accept="image/*,.zip" onchange="handleEnhancedFileUpload(this, 'socialProductsImgFileList')">
+                <div id="socialProductsImgFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 16: الفيديوهات (Multiple Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎥 مقاطع الفيديو والمونتاج إن وجدت</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('socialVideosInput').click()">
+                <div class="upload-icon-circle">🎬</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع مقاطع الفيديو (MP4 / MOV / Drive Link)</div>
+                <input type="file" id="socialVideosInput" style="display:none;" multiple accept="video/*,.zip" onchange="handleEnhancedFileUpload(this, 'socialVideosFileList')">
+                <div id="socialVideosFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 17: قائمة الأسعار (Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💰 قائمة الأسعار والمنيو (Price List / Menu)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('socialPriceListInput').click()">
+                <div class="upload-icon-circle">📄</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع ملف الأسعار (PDF / Excel / Images)</div>
+                <input type="file" id="socialPriceListInput" style="display:none;" accept=".pdf,.xls,.xlsx,.csv,image/*" onchange="handleEnhancedFileUpload(this, 'socialPriceListFiles')">
+                <div id="socialPriceListFiles" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 18: حسابات مرجعية (Multiple URL - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💡 حسابات أو تصاميم مرجعية تفضل أسلوبها</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div id="refAccountsContainer" class="url-repeater-container">
+                <div class="url-repeater-row">
+                  <input type="url" class="form-control dynamic-url-input" placeholder="https://instagram.com/inspirational_account">
+                  <button type="button" class="btn-remove-url" onclick="this.parentElement.remove()" title="حذف">✕</button>
+                </div>
+              </div>
+              <button type="button" class="btn-add-url" onclick="addUrlRow('refAccountsContainer', 'https://...')">
+                ➕ إضافة رابط حساب مرجعي آخر
               </button>
             </div>
           </div>
 
-          <div class="form-group" style="margin-bottom: 24px;">
-            <label class="detail-section-label" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">📝 يرجى كتابة تفاصيل العروض والمنشورات المطلوبة:</label>
-            <textarea id="pageVisionNotes" class="form-control" rows="3" placeholder="أكتب عناوين البوستات أو العروض المفضل إبرازها..."></textarea>
-          </div>
-
+          <!-- Total & Add to Cart -->
           <div class="detail-total-bar">
             <div>
-              <div style="font-size:0.8rem; color:var(--text-muted);">السعر الإجمالي النهائي:</div>
+              <div style="font-size:0.8rem; color:var(--text-muted);">السعر الإجمالي للباقة:</div>
               <div id="pageTotalDisplay" style="font-size:1.7rem; font-weight:900; color:var(--cyan-accent);">199 ر.س</div>
             </div>
 
             <div style="display:flex; align-items:center; gap:14px;">
               <div class="stepper-box">
-                <button onclick="changePageQty(-1)">-</button>
+                <button type="button" onclick="changePageQty(-1)">-</button>
                 <span id="pageQtyDisplay">1</span>
-                <button onclick="changePageQty(1)">+</button>
+                <button type="button" onclick="changePageQty(1)">+</button>
               </div>
 
-              <button class="btn-checkout" onclick="confirmPageCart()" style="margin:0; padding:14px 28px;">
-                🛒 إضافة إلى السلة
+              <button class="btn-checkout" onclick="submitSocialMediaOrder()" style="margin:0; padding:14px 28px;">
+                🛒 إضافة إلى السلة وإتمام الطلب
               </button>
             </div>
           </div>
@@ -212,7 +491,7 @@
         <h2 class="cta-banner-title">جاهز لمضاعفة تفاعل وشهرة حساباتك البصرية؟</h2>
         <p class="cta-banner-desc">اختر باقة التصاميم المطلوبة واطلب الخدمة الآن بخطوات أونلاين سريعة.</p>
         <div class="cta-buttons-group">
-          <button onclick="confirmPageCart()" class="btn-cta-primary">
+          <button onclick="submitSocialMediaOrder()" class="btn-cta-primary">
             🛍️ أضف باقة منشورات للسلة الآن
           </button>
           <a href="https://wa.me/966500000000" target="_blank" class="btn-cta-whatsapp">
@@ -227,8 +506,6 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
-        
-        <!-- Column 1: About Cobalt Store -->
         <div class="footer-col footer-col-brand">
           <a href="index.html" class="brand-logo" style="margin-bottom:18px; display:inline-block;">
             <img src="assets/logo-cobalt-Be-YWUxa.png" alt="متجر كوبالت للخدمات الرقمية" class="brand-logo-img">
@@ -237,36 +514,19 @@
           <p class="footer-about-text">
             المنصة الرقمية الأولى لطلب وتخصيص كافة الحلول البصرية، التسويقية، والبرمجية لشركتك بضغطة زر وبأعلى جودة تنفيذ.
           </p>
-          <div class="footer-social-links">
-            <a href="https://twitter.com" target="_blank" class="social-btn" title="إكس (تويتر)" aria-label="X (Twitter)">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <a href="https://instagram.com" target="_blank" class="social-btn" title="إنستغرام" aria-label="Instagram">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            </a>
-            <a href="https://linkedin.com" target="_blank" class="social-btn" title="لينكد إن" aria-label="LinkedIn">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-            </a>
-            <a href="https://behance.net" target="_blank" class="social-btn" title="بيهانس (Behance)" aria-label="Behance">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-4.049 0-5.811-2.909-5.811-5.753 0-3.238 2.052-5.747 5.708-5.747 3.518 0 5.478 2.378 5.478 5.752 0 .438-.047.886-.079 1.054h-8.067c.071 1.637 1.229 2.793 2.923 2.793 1.542 0 2.385-.758 2.784-1.464l2.165.365zm-7.854-3.771h5.05c-.085-1.442-1.042-2.311-2.459-2.311-1.503 0-2.433.916-2.591 2.311zm-11.872 6.771h-4v-14h4.757c3.344 0 5.243 1.674 5.243 4.298 0 1.657-.862 2.94-2.203 3.659 1.727.674 2.628 2.193 2.628 4.095 0 2.933-2.28 4.948-6.425 4.948zm.973-8.232c1.392 0 2.188-.707 2.188-1.921 0-1.127-.796-1.782-2.188-1.782h-2.161v3.703h2.161zm.344 6.167c1.554 0 2.502-.857 2.502-2.198 0-1.432-.948-2.289-2.502-2.289h-2.505v4.487h2.505z"/></svg>
-            </a>
-          </div>
         </div>
 
-        <!-- Column 2: Single Services (خدماتنا المنفردة) -->
         <div class="footer-col">
-          <h4 class="footer-col-title">خدماتنا المنفردة</h4>
+          <h4 class="footer-col-title">خدماتنا الرقمية (5)</h4>
           <ul class="footer-links-list">
-            <li><a href="company-profile.html">البروفايلات والملفات التعريفية</a></li>
-            <li><a href="branding-identity.html">الهويات البصرية والشعارات</a></li>
-            <li><a href="social-media-posts.html">إدارة وتصاميم السوشيال ميديا</a></li>
-            <li><a href="digital-marketing-motion.html">حملات التسويق الرقمي والإعلانات</a></li>
-            <li><a href="website-ecommerce-design.html">تصميم المواقع والمتاجر الإلكترونية</a></li>
-            <li><a href="digital-marketing-motion.html">الموشن جرافيك وإنتاج الفيديو</a></li>
+            <li><a href="social-media-posts.html">السوشيال ميديا</a></li>
+            <li><a href="website-design.html">تصميم موقع إلكتروني</a></li>
+            <li><a href="ecommerce-store.html">المتجر الإلكتروني</a></li>
+            <li><a href="motion-graphics.html">موشن جرافيك / فيديو</a></li>
+            <li><a href="digital-marketing.html">التسويق والإعلانات</a></li>
           </ul>
         </div>
 
-        <!-- Column 3: Quick Links (روابط سريعة) -->
         <div class="footer-col">
           <h4 class="footer-col-title">روابط سريعة</h4>
           <ul class="footer-links-list">
@@ -278,7 +538,6 @@
           </ul>
         </div>
 
-        <!-- Column 4: Support & Guarantees (الدعم والضمانات) -->
         <div class="footer-col">
           <h4 class="footer-col-title">الدعم والضمانات</h4>
           <ul class="footer-links-list">
@@ -292,10 +551,8 @@
             <span class="pay-badge">Visa / MasterCard</span>
           </div>
         </div>
-
       </div>
 
-      <!-- Bottom Footer -->
       <div class="footer-bottom">
         جميع الحقوق محفوظة لـ متجر كوبالت للخدمات الرقمية والتسويقية © 2026
       </div>
@@ -305,31 +562,115 @@
   <script src="app.js"></script>
   <script>
     let selectedOptionBasePrice = 199;
-    let selectedOptionName = '4 تصاميم';
+    let selectedOptionName = '4 منشورات';
     let pageQty = 1;
-    function selectPageOption(typeId, basePrice, btn) {
+
+    function selectPostPackage(typeId, basePrice, name, btn) {
       document.querySelectorAll('.package-option-btn').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       selectedOptionBasePrice = basePrice;
-      if (typeId === 'pack_4') selectedOptionName = '4 تصاميم';
-      else if (typeId === 'pack_8') selectedOptionName = '8 تصاميم';
-      else selectedOptionName = '12 تصميم';
+      selectedOptionName = name;
       recalculatePageTotal();
     }
+
+    function handleServiceTypeChange(selectElem) {
+      // Optional extra dynamic notes
+    }
+
     function changePageQty(delta) {
       pageQty = Math.max(1, pageQty + delta);
       document.getElementById('pageQtyDisplay').innerText = pageQty;
       recalculatePageTotal();
     }
+
     function recalculatePageTotal() {
       document.getElementById('pageTotalDisplay').innerText = formatPrice(selectedOptionBasePrice * pageQty);
     }
-    function confirmPageCart() {
-      const notes = document.getElementById('pageVisionNotes').value;
-      addToCart('social-media-posts', selectedOptionName, [], pageQty, notes, [], selectedOptionBasePrice);
+
+    function submitSocialMediaOrder() {
+      // Collect questionnaire data
+      const platforms = JSON.parse(document.getElementById('socialPlatforms').value || '[]');
+      const currentUrls = getRepeaterUrls('currentAccountsContainer');
+      const activityField = document.getElementById('activityFieldInput').value.trim();
+      const targetAudience = document.getElementById('targetAudienceInput').value.trim();
+      const serviceType = document.getElementById('serviceTypeSelect').value;
+      const mainGoals = JSON.parse(document.getElementById('mainGoalsHidden').value || '[]');
+      const keyProducts = document.getElementById('keyProductsInput').value.trim();
+      const hasOffers = document.getElementById('hasOffersHidden').value;
+      const offersDetails = document.getElementById('offersDetailsInput')?.value.trim() || '';
+      const language = document.getElementById('languageSelect').value;
+      const toneOfVoice = document.getElementById('toneOfVoiceSelect').value;
+      
+      const logoFiles = getUploadedFileNames('socialLogoFileList');
+      const brandFiles = getUploadedFileNames('socialBrandFileList');
+      const productFiles = getUploadedFileNames('socialProductsImgFileList');
+      const videoFiles = getUploadedFileNames('socialVideosFileList');
+      const priceFiles = getUploadedFileNames('socialPriceListFiles');
+      const refUrls = getRepeaterUrls('refAccountsContainer');
+
+      // Validation
+      if (!platforms.length) {
+        showToast('⚠️ يرجى تحديد منصة واحدة على الأقل من المنصات المطلوبة', 'danger');
+        return;
+      }
+      if (!activityField) {
+        showToast('⚠️ يرجى إدخال مجال النشاط', 'danger');
+        document.getElementById('activityFieldInput').focus();
+        return;
+      }
+      if (!targetAudience) {
+        showToast('⚠️ يرجى تحديد الجمهور المستهدف', 'danger');
+        document.getElementById('targetAudienceInput').focus();
+        return;
+      }
+      if (!mainGoals.length) {
+        showToast('⚠️ يرجى تحديد الهدف الرئيسي من الحساب', 'danger');
+        return;
+      }
+      if (!keyProducts) {
+        showToast('⚠️ يرجى كتابة أهم المنتجات / الخدمات', 'danger');
+        document.getElementById('keyProductsInput').focus();
+        return;
+      }
+      if (hasOffers === 'yes' && !offersDetails) {
+        showToast('⚠️ يرجى كتابة تفاصيل العروض والخصومات', 'danger');
+        document.getElementById('offersDetailsInput').focus();
+        return;
+      }
+
+      const allUploadedFiles = [...logoFiles, ...brandFiles, ...productFiles, ...videoFiles, ...priceFiles];
+
+      const customDetails = {
+        'الخدمة': 'السوشيال ميديا (تصميم وإدارة محتوى)',
+        'المنصات المطلوبة': platforms.join(', '),
+        'روابط الحسابات الحالية': currentUrls.join(' | ') || 'غير مدخل',
+        'مجال النشاط': activityField,
+        'الجمهور المستهدف': targetAudience,
+        'نوع الخدمة': serviceType,
+        'الهدف الرئيسي': mainGoals.join(', '),
+        'عدد المنشورات': selectedOptionName,
+        'أهم الخدمات والمنتجات': keyProducts,
+        'هل توجد عروض؟': hasOffers === 'yes' ? `نعم - (${offersDetails})` : 'لا توجد عروض',
+        'اللغة': language,
+        'Tone of Voice': toneOfVoice,
+        'الشعار المرفوع': logoFiles.join(', ') || 'سيتم إرساله لاحقاً',
+        'ملفات الهوية والمرفقات': allUploadedFiles.join(', ') || 'لا يوجد',
+        'الحسابات المرجعية': refUrls.join(' | ') || 'لا يوجد'
+      };
+
+      const customNotes = `مجال: ${activityField} | المنصات: ${platforms.join(', ')} | الهدف: ${mainGoals.join(', ')}`;
+
+      addToCart(
+        'social-media-posts',
+        selectedOptionName,
+        [],
+        pageQty,
+        customNotes,
+        allUploadedFiles,
+        selectedOptionBasePrice,
+        customDetails
+      );
     }
-    function openSearchModal() { document.getElementById('searchModal').classList.add('active'); }
-    function closeSearchModal() { document.getElementById('searchModal').classList.remove('active'); }
   </script>
 </body>
 </html>

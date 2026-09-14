@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>كوبالت | متجر الخدمات الرقمية وتصميم الهويات والبروفايل</title>
-  <meta name="description" content="المتجر الإلكتروني المباشر لخدمات كوبالت الرقمية: تصميم بروفايل الشركات، الشعارات والهويات البصرية، منشورات السوشيال ميديا، المطبوعات، وتصميم المواقع الإلكترونية مع حاسبة تكلفة وسلة شراء سريعة.">
+  <title>كوبالت | متجر الخدمات الرقمية والتسويقية والمواقع</title>
+  <meta name="description" content="المتجر الإلكتروني المباشر لخدمات كوبالت الرقمية: السوشيال ميديا، تصميم موقع إلكتروني، المتجر الإلكتروني، موشن جرافيك وفيديو، والتسويق والإعلانات مع حاسبة تكلفة وسلة شراء سريعة.">
   <!-- Favicons & App Icons -->
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
@@ -94,7 +94,7 @@
         <span style="color:#FFF; font-weight:800; font-size:1.1rem;">🔍 ابحث في متجر كوبالت الرقمي</span>
         <button onclick="closeSearchModal()" style="color:var(--text-muted); font-size:1.4rem;">✕</button>
       </div>
-      <input type="text" id="searchInput" class="search-modal-input" placeholder="اكتب اسم الخدمة (بروفايل، هوية، موقع، كروت)...">
+      <input type="text" id="searchInput" class="search-modal-input" placeholder="اكتب اسم الخدمة (سوشيال ميديا، موقع، متجر، موشن، تسويق)...">
       <div id="searchResultsPopup" class="search-results-popup" style="position:relative; top:10px;"></div>
     </div>
   </div>
@@ -244,7 +244,7 @@
     <div class="container">
       
       <div class="catalog-header">
-        <h2 class="section-title">كتالوج جميع الخدمات الرقمية (6)</h2>
+        <h2 class="section-title">كتالوج الخدمات الرقمية والتسويقية (5)</h2>
         
         <div class="catalog-sort">
           <span class="catalog-sort-label">⚡ ترتيب حسب:</span>
@@ -260,13 +260,12 @@
       <!-- Centered Luxury Segmented Control Bar -->
       <div style="display: flex; justify-content: center; margin: 20px 0 35px 0;">
         <div class="catalog-category-bar">
-          <button class="category-tab active" onclick="filterCategory('all', this)">الكل (6)</button>
-          <button class="category-tab" onclick="filterCategory('profile', this)">بروفايل الشركات</button>
-          <button class="category-tab" onclick="filterCategory('branding', this)">الهويات البصرية</button>
+          <button class="category-tab active" onclick="filterCategory('all', this)">الكل (5)</button>
           <button class="category-tab" onclick="filterCategory('social', this)">السوشيال ميديا</button>
-          <button class="category-tab" onclick="filterCategory('cards', this)">الكروت والمطبوعات</button>
-          <button class="category-tab" onclick="filterCategory('web', this)">المواقع والمتاجر</button>
-          <button class="category-tab" onclick="filterCategory('marketing', this)">الموشن جرافيك</button>
+          <button class="category-tab" onclick="filterCategory('web', this)">تصميم موقع إلكتروني</button>
+          <button class="category-tab" onclick="filterCategory('store', this)">المتجر الإلكتروني</button>
+          <button class="category-tab" onclick="filterCategory('motion', this)">موشن جرافيك / فيديو</button>
+          <button class="category-tab" onclick="filterCategory('marketing', this)">التسويق والإعلانات</button>
         </div>
       </div>
 
@@ -292,12 +291,11 @@
           <div>
             <label class="detail-section-label" for="calcServiceSelect" style="font-size:0.88rem; color:var(--text-muted); font-weight:700; margin-bottom:8px; display:block;">اختر نوع الخدمة المطلوب:</label>
             <select id="calcServiceSelect" class="form-control" onchange="calculateEstimatedPrice()">
-              <option value="company-profile">الملفات التعريفية للشركات (250 ر.س)</option>
-              <option value="branding-identity">الشعارات والهويات البصرية (399 ر.س)</option>
-              <option value="social-media-posts">منشورات السوشيال ميديا (199 ر.س)</option>
-              <option value="business-cards-stationery">الكروت التعريفية والمطبوعات (150 ر.س)</option>
-              <option value="website-ecommerce-design">تصميم المواقع والمتاجر (1,499 ر.س)</option>
-              <option value="digital-marketing-motion">التسويق والموشن جرافيك (850 ر.س)</option>
+              <option value="social-media-posts">السوشيال ميديا (199 ر.س)</option>
+              <option value="website-design">تصميم موقع إلكتروني (1,499 ر.س)</option>
+              <option value="ecommerce-store">المتجر الإلكتروني المتكامل (1,999 ر.س)</option>
+              <option value="motion-graphics">موشن جرافيك / فيديو (850 ر.س)</option>
+              <option value="digital-marketing">التسويق والإعلانات (750 ر.س)</option>
             </select>
           </div>
 
@@ -325,7 +323,7 @@
         <div class="calc-result-box">
           <div>
             <div style="font-size:0.85rem; color:var(--text-muted);">التكلفة التقديرية النهائية:</div>
-            <div id="calcResultPrice" style="font-size:1.8rem; font-weight:900; color:var(--cyan-accent);">250 ر.س</div>
+            <div id="calcResultPrice" style="font-size:1.8rem; font-weight:900; color:var(--cyan-accent);">199 ر.س</div>
           </div>
           <button class="btn-primary" onclick="orderFromCalculator()">
             🛍️ اطلب وتخصص هذه الخدمة الآن
@@ -387,39 +385,39 @@
       
       <div class="section-header-center reveal-fade-up">
         <span class="section-subtitle-tag">🔥 باقات التوفير المدمجة</span>
-        <h2 class="section-main-title">باقات التأسيس الكاملة للشركات</h2>
-        <p class="section-main-desc">تجمعات خدمات مدمجة مخصصة للمؤسسات الجديدة توفر لك حتى 35% من التكلفة الإجمالية.</p>
+        <h2 class="section-main-title">باقات النمو الرقمي الشاملة</h2>
+        <p class="section-main-desc">تجمعات خدمات متكاملة توفر لك حضوراً تسويقياً ورقماً متكاملاً وتوفر حتى 35% من التكلفة.</p>
       </div>
 
       <div class="bundles-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px;">
         
         <div class="bundle-card reveal-on-scroll" style="background: var(--bg-card); border: 1px dashed var(--cyan-accent); border-radius: var(--radius-md); padding: 32px; display: flex; flex-direction: column;">
-          <span style="background: var(--emerald-accent); color: #fff; font-size: 0.78rem; font-weight: 800; padding: 4px 12px; border-radius: var(--radius-full); width: fit-content; margin-bottom: 12px;">🔥 باقة الانطلاق المكتملة</span>
-          <h3 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 10px; color:#FFF;">بروفايل شركة + شعار هوية + كروت عمل</h3>
-          <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 24px; line-height: 1.6;">
-            تتضمن صياغة وتصميم الملف التعريفي 12 صفحة، تصميم اللوجو بـ 3 نماذج مبتكرة، وتصميم كروت العمل والمطبوعات المباشرة.
-          </p>
-          <div class="bundle-card-footer" style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 18px;">
-            <div>
-              <span style="font-size: 1.5rem; font-weight: 900; color: var(--cyan-accent);">699 ر.س</span>
-              <span style="font-size: 0.88rem; color: var(--text-muted); text-decoration: line-through; margin-right: 8px;">1,100 ر.س</span>
-            </div>
-            <a href="company-profile.html" class="btn-primary">🛒 اطلب الباقة</a>
-          </div>
-        </div>
-
-        <div class="bundle-card reveal-on-scroll" style="background: var(--bg-card); border: 1px dashed var(--gold-accent); border-radius: var(--radius-md); padding: 32px; display: flex; flex-direction: column;">
-          <span style="background: var(--gold-accent); color: #FFF; font-size: 0.78rem; font-weight: 800; padding: 4px 12px; border-radius: var(--radius-full); width: fit-content; margin-bottom: 12px;">⭐ باقة التواجد الرقمي 360</span>
+          <span style="background: var(--emerald-accent); color: #fff; font-size: 0.78rem; font-weight: 800; padding: 4px 12px; border-radius: var(--radius-full); width: fit-content; margin-bottom: 12px;">🔥 باقة التواجد الرقمي 360</span>
           <h3 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 10px; color:#FFF;">موقع إلكتروني + 12 بوست سوشيال ميديا</h3>
           <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 24px; line-height: 1.6;">
             تضمن لك حضوراً قوياً وموثوقاً عبر الإنترنت من خلال موقع متكامل سريع وخطة نشر وتصاميم ممتازة على شبكات التواصل.
           </p>
           <div class="bundle-card-footer" style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 18px;">
             <div>
-              <span style="font-size: 1.5rem; font-weight: 900; color: var(--cyan-accent);">1,799 ر.س</span>
-              <span style="font-size: 0.88rem; color: var(--text-muted); text-decoration: line-through; margin-right: 8px;">2,750 ر.س</span>
+              <span style="font-size: 1.5rem; font-weight: 900; color: var(--cyan-accent);">1,699 ر.س</span>
+              <span style="font-size: 0.88rem; color: var(--text-muted); text-decoration: line-through; margin-right: 8px;">2,500 ر.س</span>
             </div>
-            <a href="website-ecommerce-design.html" class="btn-primary">🛒 اطلب الباقة</a>
+            <a href="website-design.html" class="btn-primary">🛒 اطلب الباقة</a>
+          </div>
+        </div>
+
+        <div class="bundle-card reveal-on-scroll" style="background: var(--bg-card); border: 1px dashed var(--gold-accent); border-radius: var(--radius-md); padding: 32px; display: flex; flex-direction: column;">
+          <span style="background: var(--gold-accent); color: #FFF; font-size: 0.78rem; font-weight: 800; padding: 4px 12px; border-radius: var(--radius-full); width: fit-content; margin-bottom: 12px;">⭐ باقة المبيعات والميديا المتكاملة</span>
+          <h3 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 10px; color:#FFF;">متجر إلكتروني + موشن جرافيك + إدارة إعلانات</h3>
+          <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 24px; line-height: 1.6;">
+            باقة إطلاق المبيعات الكاملة: متجر إلكتروني متكامل + فيديو إعلاني موشن جرافيك احترافي + إدارة حملة إعلانية ممولة للوصول لآلاف المشترين.
+          </p>
+          <div class="bundle-card-footer" style="margin-top: auto; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border-color); padding-top: 18px;">
+            <div>
+              <span style="font-size: 1.5rem; font-weight: 900; color: var(--cyan-accent);">3,200 ر.س</span>
+              <span style="font-size: 0.88rem; color: var(--text-muted); text-decoration: line-through; margin-right: 8px;">4,800 ر.س</span>
+            </div>
+            <a href="ecommerce-store.html" class="btn-primary">🛒 اطلب الباقة</a>
           </div>
         </div>
 
@@ -439,10 +437,11 @@
 
       <div class="portfolio-filters reveal-fade-up">
         <button class="portfolio-filter-btn active" onclick="filterPortfolio('all', this)">الكل</button>
-        <button class="portfolio-filter-btn" onclick="filterPortfolio('profile', this)">الملفات التعريفية</button>
-        <button class="portfolio-filter-btn" onclick="filterPortfolio('branding', this)">الهويات البصرية</button>
-        <button class="portfolio-filter-btn" onclick="filterPortfolio('web', this)">المواقع الإلكترونية</button>
+        <button class="portfolio-filter-btn" onclick="filterPortfolio('web', this)">تصميم موقع إلكتروني</button>
+        <button class="portfolio-filter-btn" onclick="filterPortfolio('store', this)">المتجر الإلكتروني</button>
         <button class="portfolio-filter-btn" onclick="filterPortfolio('social', this)">السوشيال ميديا</button>
+        <button class="portfolio-filter-btn" onclick="filterPortfolio('motion', this)">موشن جرافيك</button>
+        <button class="portfolio-filter-btn" onclick="filterPortfolio('marketing', this)">التسويق والإعلانات</button>
       </div>
 
       <div id="portfolioGridContainer" class="portfolio-grid"></div>
@@ -1015,16 +1014,15 @@
           </div>
         </div>
 
-        <!-- Column 2: Single Services (خدماتنا المنفردة) -->
+        <!-- Column 2: Single Services (خدماتنا الرقمية) -->
         <div class="footer-col">
-          <h4 class="footer-col-title">خدماتنا المنفردة</h4>
+          <h4 class="footer-col-title">خدماتنا الرقمية (5)</h4>
           <ul class="footer-links-list">
-            <li><a href="company-profile.html">البروفايلات والملفات التعريفية</a></li>
-            <li><a href="branding-identity.html">الهويات البصرية والشعارات</a></li>
-            <li><a href="social-media-posts.html">إدارة وتصاميم السوشيال ميديا</a></li>
-            <li><a href="digital-marketing-motion.html">حملات التسويق الرقمي والإعلانات</a></li>
-            <li><a href="website-ecommerce-design.html">تصميم المواقع والمتاجر الإلكترونية</a></li>
-            <li><a href="digital-marketing-motion.html">الموشن جرافيك وإنتاج الفيديو</a></li>
+            <li><a href="social-media-posts.html">السوشيال ميديا</a></li>
+            <li><a href="website-design.html">تصميم موقع إلكتروني</a></li>
+            <li><a href="ecommerce-store.html">المتجر الإلكتروني</a></li>
+            <li><a href="motion-graphics.html">موشن جرافيك / فيديو</a></li>
+            <li><a href="digital-marketing.html">التسويق والإعلانات</a></li>
           </ul>
         </div>
 

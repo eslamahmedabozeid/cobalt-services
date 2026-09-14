@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تصميم وتجهيز المتجر الإلكتروني | متجر كوبالت</title>
+  <!-- Favicons & App Icons -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0052cc">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Glowing Orbs -->
+  <div class="ambient-glow-orb orb-1"></div>
+  <div class="ambient-glow-orb orb-2"></div>
+  <div class="ambient-glow-orb orb-3"></div>
+
+  <div class="top-bar">
+    <span class="top-bar-badge">عرض اليوم</span>
+    <span>🎁 كود الخصم: <strong style="color:var(--gold-accent);">COBALT20</strong> خصم 20% فوري عند إتمام الطلب!</span>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+        </a>
+
+        <ul class="header-nav-links">
+          <li><a href="index.html" class="header-nav-link">الرئيسية</a></li>
+          <li><a href="index.html#catalogSection" class="header-nav-link active">الخدمات</a></li>
+          <li><a href="index.html#calculatorSection" class="header-nav-link">حاسبة الأسعار</a></li>
+          <li><a href="index.html#bundlesSection" class="header-nav-link">الباقات</a></li>
+          <li><a href="index.html#portfolioSection" class="header-nav-link">معرض الأعمال</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button class="header-search-btn" onclick="openSearchModal()" title="بحث في الخدمات">🔍</button>
+
+          <div class="currency-selector" style="position:relative;">
+            <button id="currencyBtn" class="currency-btn" onclick="toggleCurrencyDropdown()">
+              🌐 <span id="currentCurrencyLabel">SAR (ر.س)</span> ▾
+            </button>
+            <div id="currencyDropdown" class="currency-dropdown">
+              <div class="currency-option" onclick="setCurrency('SAR')">🇸🇦 ريال سعودي (SAR)</div>
+              <div class="currency-option" onclick="setCurrency('USD')">🇺🇸 دولار أمريكي (USD)</div>
+              <div class="currency-option" onclick="setCurrency('AED')">🇦🇪 درهم إماراتي (AED)</div>
+              <div class="currency-option" onclick="setCurrency('EGP')">🇪🇬 جنيه مصري (EGP)</div>
+            </div>
+          </div>
+
+          <button class="cart-trigger-btn" onclick="openCartDrawer()">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">السلة</span>
+            <span id="cartBadgeCount" class="cart-badge" style="display:none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="search-modal-overlay">
+    <div class="search-modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <span style="color:#FFF; font-weight:800; font-size:1.1rem;">🔍 ابحث في متجر كوبالت الرقمي</span>
+        <button onclick="closeSearchModal()" style="color:var(--text-muted); font-size:1.4rem;">✕</button>
+      </div>
+      <input type="text" id="searchInput" class="search-modal-input" placeholder="اكتب اسم الخدمة (متجر، موقع، إعلانات)...">
+      <div id="searchResultsPopup" class="search-results-popup" style="position:relative; top:10px;"></div>
+    </div>
+  </div>
+
+  <section class="section-padding reveal-fade-up" style="padding-top: 40px;">
+    <div class="container">
+      <div class="detail-breadcrumb" style="margin-bottom: 24px;">
+        <a href="index.html">الرئيسية</a> > <a href="index.html#catalogSection">الخدمات الرقمية</a> > <span style="color: var(--cyan-accent);">المتجر الإلكتروني (E-Commerce Store Setup)</span>
+      </div>
+
+      <div class="service-page-grid">
+        <div class="questionnaire-card">
+          <div class="questionnaire-header">
+            <span class="section-subtitle-tag">🛍️ تجارة إلكترونية متكاملة ومبيعات</span>
+            <h1 style="font-size: 2.1rem; font-weight: 900; margin: 10px 0; color:#FFF;">المتجر الإلكتروني (تصميم وتجهيز كامل)</h1>
+            
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <div style="color:var(--gold-accent); font-size:1.1rem;">★★★★★</div>
+              <span style="font-size:0.88rem; color:var(--text-muted); font-weight:700;">4.98 (68 تقييم مشتري موثق)</span>
+            </div>
+
+            <p style="font-size: 0.94rem; color: var(--text-light); line-height: 1.7; margin: 0;">
+              متجر إلكتروني احترافي متكامل جاهز للبيع المباشر: ربط بوابات الدفع (مدى، فيزا، Apple Pay، تابي، تمارا)، شركات الشحن، إعداد المنتجات، وحساب الضريبة التلقائي.
+            </p>
+          </div>
+
+          <!-- Section 1: المنتجات والبيانات والأسعار -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>📦</span> 1. المنتجات، التصنيفات وملفات الأسعار
+            </h3>
+
+            <!-- Field 1: عدد المنتجات التقريبي (Number - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🔢 عدد المنتجات التقريبي <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="number" id="productsCountInput" class="form-control" min="1" max="10000" placeholder="مثال: 50 منتج" value="30">
+            </div>
+
+            <!-- Field 2: تصنيفات المنتجات (File / Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📂 تصنيفات وأقسام المنتجات (Categories) <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="categoriesTextInput" class="form-control" rows="3" placeholder="أدخل أسماء الأقسام الرئيسية والفرعية (مثال: عطور رجالية، عطور نسائية، بخور، هدايا)..."></textarea>
+            </div>
+
+            <!-- Field 3: ملف المنتجات (CSV Upload / Excel - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📊 ملف المنتجات والتفاصيل (CSV / Excel) <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('productsCsvInput').click()">
+                <div class="upload-icon-circle">📑</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">اسحب ملف الإكسيل / CSV هنا أو <span style="color:var(--cyan-accent); text-decoration:underline;">تصفح من جهازك</span></div>
+                <div style="font-size:0.78rem; color:var(--text-muted); margin-top:4px;">(CSV, XLSX, XLS - يحتوي على أسماء المنتجات والأوصاف والأسعار)</div>
+                <input type="file" id="productsCsvInput" style="display:none;" accept=".csv,.xlsx,.xls" onchange="handleEnhancedFileUpload(this, 'productsCsvFileList')">
+                <div id="productsCsvFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 4: صور المنتجات (Multiple Upload - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📸 صور المنتجات عالية الدقة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('productPhotosInput').click()">
+                <div class="upload-icon-circle">🖼️</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع صور المنتجات (يمكنك تحديد عدة صور أو ملف ZIP)</div>
+                <input type="file" id="productPhotosInput" style="display:none;" multiple accept="image/*,.zip" onchange="handleEnhancedFileUpload(this, 'productPhotosFileList')">
+                <div id="productPhotosFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 5: الأسعار (Product File / File - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💰 قائمة الأسعار والعروض الترويجية <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('priceSheetInput').click()">
+                <div class="upload-icon-circle">💵</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع ملف الأسعار أو قائمة الخصومات</div>
+                <input type="file" id="priceSheetInput" style="display:none;" accept=".csv,.xlsx,.xls,.pdf,image/*" onchange="handleEnhancedFileUpload(this, 'priceSheetFileList')">
+                <div id="priceSheetFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 6: المخزون (Integration / File - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📦 إدارة المخزون (Stock & Inventory)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <select id="inventoryIntegrationSelect" class="form-control" style="margin-bottom:10px;">
+                <option value="متجر سلة (Salla)">منصة سلة (Salla Platform)</option>
+                <option value="منصة زد (Zid)">منصة زد (Zid Platform)</option>
+                <option value="شوبيفاي (Shopify)">منصة شوبيفاي (Shopify)</option>
+                <option value="ووكومرس (WooCommerce)">ووكومرس مخصص (WooCommerce)</option>
+                <option value="ربط عبر نظام ERP / API">ربط نظام محاسبي ERP / API</option>
+                <option value="ملف إكسيل منفصل">ملف مخزون يدوي</option>
+              </select>
+              <div class="upload-box-enhanced" onclick="document.getElementById('inventoryFileInput').click()">
+                <div style="font-size:0.85rem; font-weight:700; color:var(--text-light);">ارفع ملف جرد المخزون إن وجد (Excel / CSV)</div>
+                <input type="file" id="inventoryFileInput" style="display:none;" accept=".csv,.xlsx,.xls" onchange="handleEnhancedFileUpload(this, 'inventoryFileList')">
+                <div id="inventoryFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: الدفع والعملة والدول والشحن -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>💳</span> 2. بوابات الدفع، الشحن والضرائب
+            </h3>
+
+            <!-- Field 7: طرق الدفع المطلوبة (Multi Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💳 طرق وبوابات الدفع المطلوبة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="paymentMethodsHidden" value='["مدى (Mada)","Apple Pay","فيزا وماستركارد (Visa/MasterCard)","تمارا (Tamara)","تابي (Tabby)"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn active" data-value="مدى (Mada)" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> مدى (Mada)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="Apple Pay" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> Apple Pay
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="فيزا وماستركارد (Visa/MasterCard)" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> Visa / MasterCard
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="تمارا (Tamara)" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> تمارا (Tamara)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="تابي (Tabby)" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> تابي (Tabby)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="الدفع عند الاستلام (COD)" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> الدفع عند الاستلام (COD)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="STC Pay" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> STC Pay
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="تحويل بنكي مباشر" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> تحويل بنكي
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="باي بال (PayPal)" onclick="toggleMultiChip(this, 'paymentMethodsHidden')">
+                  <span class="chip-check-icon">✓</span> PayPal
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 8: الدول المستهدفة (Multi Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🌍 الدول المستهدفة للبيع <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="targetCountriesHidden" value='["المملكة العربية السعودية","الإمارات العربية المتحدة","الكويت"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn active" data-value="المملكة العربية السعودية" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇸🇦 السعودية
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="الإمارات العربية المتحدة" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇦🇪 الإمارات
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="الكويت" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇰🇼 الكويت
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="قطر" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇶🇦 قطر
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="البحرين" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇧🇭 البحرين
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="سلطنة عمان" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇴🇲 عمان
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="مصر" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇪🇬 مصر
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="كافة دول الخليج العربي" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> دول الخليج كافة
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="شحن دولي لكافة أنحاء العالم" onclick="toggleMultiChip(this, 'targetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> جميع دول العالم
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 9: مناطق الشحن (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🚚 مناطق وتغطية الشحن والتوصيل <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="shippingZonesInput" class="form-control" rows="2" placeholder="أدخل المدن والمناطق المغطاة (مثال: جميع مدن المملكة والقرى، توصيل سريع بالرياض، وشحن دولي للخليج)..."></textarea>
+            </div>
+
+            <!-- Field 10: شركات الشحن (Text - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🏢 شركات الشحن المفضلة للربط</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <input type="text" id="shippingCompaniesInput" class="form-control" placeholder="مثال: أرامكس (Aramex)، سمسا (SMSA)، DHL، سبل، مندوب خاص...">
+            </div>
+
+            <!-- Field 11: هل توجد ضريبة؟ (No / Yes - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🏛️ هل المتجر خاضع لضريبة القيمة المضافة (VAT)؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="hasVatHidden" value="yes">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="toggleSwitchGroup(this, 'yes', 'hasVatHidden')">نعم (15% ضريبة مضافة)</button>
+                <button type="button" class="switch-toggle-btn" onclick="toggleSwitchGroup(this, 'no', 'hasVatHidden')">لا (غير مسجل ضريبياً)</button>
+              </div>
+            </div>
+
+            <!-- Field 12: العملة (Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💱 العملة الأساسية للمتجر <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <select id="storeCurrencySelect" class="form-control">
+                <option value="SAR (ريال سعودي)" selected>🇸🇦 ريال سعودي (SAR)</option>
+                <option value="AED (درهم إماراتي)">🇦🇪 درهم إماراتي (AED)</option>
+                <option value="USD (دولار أمريكي)">🇺🇸 دولار أمريكي (USD)</option>
+                <option value="KWD (دينار كويتي)">🇰🇼 دينار كويتي (KWD)</option>
+                <option value="QAR (ريال قطري)">🇶🇦 ريال قطري (QAR)</option>
+                <option value="BHD (دينار بحريني)">🇧🇭 دينار بحريني (BHD)</option>
+                <option value="OMR (ريال عماني)">🇴🇲 ريال عماني (OMR)</option>
+                <option value="EGP (جنيه مصري)">🇪🇬 جنيه مصري (EGP)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Section 3: سياسات المتجر والقوانين -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>📜</span> 3. سياسات المتجر (الشحن، الاسترجاع والخصوصية)
+            </h3>
+
+            <!-- Field 13: سياسة الشحن (Upload / Long Text - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📦 سياسة الشحن والتوصيل (Shipping Policy)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <textarea id="shippingPolicyInput" class="form-control" rows="2" placeholder="اكتب شروط وأوقات الشحن والتوصيل، أو اتركها لنقوم بصياغتها باحترافية..."></textarea>
+            </div>
+
+            <!-- Field 14: سياسة الاسترجاع والاستبدال (Upload / Long Text - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🔄 سياسة الاسترجاع والاستبدال (Refund & Return Policy)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <textarea id="returnPolicyInput" class="form-control" rows="2" placeholder="اكتب مدة وشروط الاسترجاع والاستبدال المعتمدة لديك..."></textarea>
+            </div>
+
+            <!-- Field 15: سياسة الخصوصية (Upload / Long Text - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🔒 سياسة الخصوصية وحماية بيانات العملاء (Privacy Policy)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <textarea id="privacyPolicyInput" class="form-control" rows="2" placeholder="اكتب شروط الخصوصية أو سنقوم بتهيئة السياسة المعتمدة لوزارة التجارة..."></textarea>
+            </div>
+          </div>
+
+          <!-- Total Bar -->
+          <div class="detail-total-bar">
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted);">السعر الإجمالي للباقة:</div>
+              <div id="pageTotalDisplay" style="font-size:1.7rem; font-weight:900; color:var(--cyan-accent);">1,999 ر.س</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="stepper-box">
+                <button type="button" onclick="changePageQty(-1)">-</button>
+                <span id="pageQtyDisplay">1</span>
+                <button type="button" onclick="changePageQty(1)">+</button>
+              </div>
+
+              <button class="btn-checkout" onclick="submitEcommerceStoreOrder()" style="margin:0; padding:14px 28px;">
+                🛒 إضافة إلى السلة وإتمام الطلب
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="service-page-poster-box">
+            <img src="assets/cobalt_web_cover_1787772997952.jpg" alt="E-Commerce Store Poster" class="service-page-poster-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>🛒 سلة الخدمات الرقمية</h3>
+      <button onclick="closeCartDrawer()" style="color: var(--text-muted); font-size: 1.4rem;">✕</button>
+    </div>
+    <div id="cartItemsContainer" class="cart-items-container"></div>
+    <div id="cartFooter" class="cart-footer" style="display:none;">
+      <div class="cart-total-line">
+        <span>الإجمالي النهائي:</span>
+        <span id="cartTotalValue" style="color: var(--cyan-accent);">0 ر.س</span>
+      </div>
+      <button onclick="openCheckoutModal()" class="btn-checkout">🔒 متابعة الشراء وإتمام الطلب</button>
+    </div>
+  </div>
+
+  <!-- Guarantees -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">🛡️ ضمانات الموثوقية</span>
+        <h2 class="section-main-title">ضمانات كوبالت لخدمات المتاجر الإلكترونية</h2>
+      </div>
+      <div class="guarantees-cards-grid">
+        <div class="guarantee-card">
+          <div class="guarantee-icon">💳</div>
+          <h3 class="guarantee-title">ربط بوابات الدفع والتحقق 100%</h3>
+          <p class="guarantee-desc">نضمن اختبار عمليات الشراء الحية وربط مدى وApple Pay وتابي وتمارا بنجاح.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">⏱️</div>
+          <h3 class="guarantee-title">جاهزية فورية للمبيعات</h3>
+          <p class="guarantee-desc">تسليم متجر جاهز لإطلاق الحملات الإعلانية واستقبال طلبات الزوار مباشرة.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🔄</div>
+          <h3 class="guarantee-title">دعم فني وتدريب على الإدارة</h3>
+          <p class="guarantee-desc">تدريب كامل لك ولفريقك على كيفية إضافة المنتجات وإدارة الفواتير والطلبات.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <a href="index.html" class="brand-logo" style="margin-bottom:18px; display:inline-block;">
+            <img src="assets/logo-cobalt-Be-YWUxa.png" alt="متجر كوبالت للخدمات الرقمية" class="brand-logo-img">
+          </a>
+          <h4 class="footer-col-title" style="margin-bottom:12px; display:block;">عن متجر كوبالت</h4>
+          <p class="footer-about-text">
+            المنصة الرقمية الأولى لطلب وتخصيص كافة الحلول البصرية، التسويقية، والبرمجية لشركتك بضغطة زر وبأعلى جودة تنفيذ.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">خدماتنا الرقمية (5)</h4>
+          <ul class="footer-links-list">
+            <li><a href="social-media-posts.html">السوشيال ميديا</a></li>
+            <li><a href="website-design.html">تصميم موقع إلكتروني</a></li>
+            <li><a href="ecommerce-store.html">المتجر الإلكتروني</a></li>
+            <li><a href="motion-graphics.html">موشن جرافيك / فيديو</a></li>
+            <li><a href="digital-marketing.html">التسويق والإعلانات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">روابط سريعة</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#catalogSection">كتالوج جميع الخدمات</a></li>
+            <li><a href="index.html#calculatorSection">حاسبة أسعار المشاريع</a></li>
+            <li><a href="index.html#bundlesSection">باقات التأسيس الشاملة</a></li>
+            <li><a href="index.html#portfolioSection">معرض نماذج الأعمال</a></li>
+            <li><a href="index.html#faqSection">الأسئلة الشائعة (FAQ)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">الدعم والضمانات</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#guaranteesSection">سياسة التعديلات والتعويض</a></li>
+            <li><a href="index.html#guaranteesSection">حقوق الملكية الفكرية 100%</a></li>
+            <li><a href="https://wa.me/966500000000" target="_blank">التواصل المباشر عبر الواتساب</a></li>
+          </ul>
+          <div class="footer-payment-methods">
+            <span class="pay-badge">مدى (Mada)</span>
+            <span class="pay-badge">Apple Pay</span>
+            <span class="pay-badge">Visa / MasterCard</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        جميع الحقوق محفوظة لـ متجر كوبالت للخدمات الرقمية والتسويقية © 2026
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    let selectedOptionBasePrice = 1999;
+    let selectedOptionName = 'متجر إلكتروني مبتدئ (حتى 50 منتج)';
+    let pageQty = 1;
+
+    function changePageQty(delta) {
+      pageQty = Math.max(1, pageQty + delta);
+      document.getElementById('pageQtyDisplay').innerText = pageQty;
+      recalculatePageTotal();
+    }
+
+    function recalculatePageTotal() {
+      document.getElementById('pageTotalDisplay').innerText = formatPrice(selectedOptionBasePrice * pageQty);
+    }
+
+    function submitEcommerceStoreOrder() {
+      const productsCount = document.getElementById('productsCountInput').value;
+      const categoriesText = document.getElementById('categoriesTextInput').value.trim();
+      const inventoryType = document.getElementById('inventoryIntegrationSelect').value;
+      const paymentMethods = JSON.parse(document.getElementById('paymentMethodsHidden').value || '[]');
+      const targetCountries = JSON.parse(document.getElementById('targetCountriesHidden').value || '[]');
+      const shippingZones = document.getElementById('shippingZonesInput').value.trim();
+      const shippingCompanies = document.getElementById('shippingCompaniesInput').value.trim();
+      const hasVat = document.getElementById('hasVatHidden').value;
+      const storeCurrency = document.getElementById('storeCurrencySelect').value;
+      const shippingPolicy = document.getElementById('shippingPolicyInput').value.trim();
+      const returnPolicy = document.getElementById('returnPolicyInput').value.trim();
+      const privacyPolicy = document.getElementById('privacyPolicyInput').value.trim();
+
+      const csvFiles = getUploadedFileNames('productsCsvFileList');
+      const photoFiles = getUploadedFileNames('productPhotosFileList');
+      const priceFiles = getUploadedFileNames('priceSheetFileList');
+      const inventoryFiles = getUploadedFileNames('inventoryFileList');
+
+      // Validation
+      if (!productsCount || parseInt(productsCount) < 1) {
+        showToast('⚠️ يرجى إدخال عدد المنتجات التقريبي', 'danger');
+        document.getElementById('productsCountInput').focus();
+        return;
+      }
+      if (!categoriesText) {
+        showToast('⚠️ يرجى إدخال تصنيفات وأقسام المنتجات', 'danger');
+        document.getElementById('categoriesTextInput').focus();
+        return;
+      }
+      if (!paymentMethods.length) {
+        showToast('⚠️ يرجى تحديد طرق الدفع المطلوبة', 'danger');
+        return;
+      }
+      if (!targetCountries.length) {
+        showToast('⚠️ يرجى تحديد الدول المستهدفة للبيع', 'danger');
+        return;
+      }
+      if (!shippingZones) {
+        showToast('⚠️ يرجى إدخال مناطق وتغطية الشحن والتوصيل', 'danger');
+        document.getElementById('shippingZonesInput').focus();
+        return;
+      }
+
+      const allUploadedFiles = [...csvFiles, ...photoFiles, ...priceFiles, ...inventoryFiles];
+
+      const customDetails = {
+        'الخدمة': 'المتجر الإلكتروني',
+        'عدد المنتجات': `${productsCount} منتج تقريباً`,
+        'تصنيفات المنتجات': categoriesText,
+        'ملف المنتجات': csvFiles.join(', ') || 'سيتم إرفاقه',
+        'صور المنتجات': photoFiles.join(', ') || 'سيتم إرفاقها',
+        'ملف الأسعار': priceFiles.join(', ') || 'محدد في ملف المنتجات',
+        'المخزون والمنصة': inventoryType + (inventoryFiles.length ? ` (ملف: ${inventoryFiles.join(', ')})` : ''),
+        'طرق الدفع المطلوبة': paymentMethods.join(', '),
+        'الدول المستهدفة': targetCountries.join(', '),
+        'مناطق الشحن': shippingZones,
+        'شركات الشحن': shippingCompanies || 'حسب الأفضلية',
+        'الضريبة': hasVat === 'yes' ? 'نعم (15% ضريبة مضافة)' : 'لا توجد ضريبة',
+        'العملة الأساسية': storeCurrency,
+        'سياسة الشحن': shippingPolicy || 'صياغة نموذج كوبالت القياسي',
+        'سياسة الاسترجاع': returnPolicy || 'صياغة نموذج كوبالت القياسي',
+        'سياسة الخصوصية': privacyPolicy || 'صياغة نموذج كوبالت القياسي'
+      };
+
+      const customNotes = `المتجر: ${productsCount} منتج | المنصة: ${inventoryType} | الدفع: ${paymentMethods.slice(0, 3).join(', ')}`;
+
+      addToCart(
+        'ecommerce-store',
+        selectedOptionName,
+        [],
+        pageQty,
+        customNotes,
+        allUploadedFiles,
+        selectedOptionBasePrice,
+        customDetails
+      );
+    }
+  </script>
+</body>
+</html>

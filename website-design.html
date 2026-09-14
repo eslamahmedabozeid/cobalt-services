@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تصميم وتطوير المواقع الإلكترونية | متجر كوبالت</title>
+  <!-- Favicons & App Icons -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0052cc">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Glowing Orbs -->
+  <div class="ambient-glow-orb orb-1"></div>
+  <div class="ambient-glow-orb orb-2"></div>
+  <div class="ambient-glow-orb orb-3"></div>
+
+  <div class="top-bar">
+    <span class="top-bar-badge">عرض اليوم</span>
+    <span>🎁 كود الخصم: <strong style="color:var(--gold-accent);">COBALT20</strong> خصم 20% فوري عند إتمام الطلب!</span>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+        </a>
+
+        <ul class="header-nav-links">
+          <li><a href="index.html" class="header-nav-link">الرئيسية</a></li>
+          <li><a href="index.html#catalogSection" class="header-nav-link active">الخدمات</a></li>
+          <li><a href="index.html#calculatorSection" class="header-nav-link">حاسبة الأسعار</a></li>
+          <li><a href="index.html#bundlesSection" class="header-nav-link">الباقات</a></li>
+          <li><a href="index.html#portfolioSection" class="header-nav-link">معرض الأعمال</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button class="header-search-btn" onclick="openSearchModal()" title="بحث في الخدمات">🔍</button>
+
+          <div class="currency-selector" style="position:relative;">
+            <button id="currencyBtn" class="currency-btn" onclick="toggleCurrencyDropdown()">
+              🌐 <span id="currentCurrencyLabel">SAR (ر.س)</span> ▾
+            </button>
+            <div id="currencyDropdown" class="currency-dropdown">
+              <div class="currency-option" onclick="setCurrency('SAR')">🇸🇦 ريال سعودي (SAR)</div>
+              <div class="currency-option" onclick="setCurrency('USD')">🇺🇸 دولار أمريكي (USD)</div>
+              <div class="currency-option" onclick="setCurrency('AED')">🇦🇪 درهم إماراتي (AED)</div>
+              <div class="currency-option" onclick="setCurrency('EGP')">🇪🇬 جنيه مصري (EGP)</div>
+            </div>
+          </div>
+
+          <button class="cart-trigger-btn" onclick="openCartDrawer()">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">السلة</span>
+            <span id="cartBadgeCount" class="cart-badge" style="display:none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="search-modal-overlay">
+    <div class="search-modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <span style="color:#FFF; font-weight:800; font-size:1.1rem;">🔍 ابحث في متجر كوبالت الرقمي</span>
+        <button onclick="closeSearchModal()" style="color:var(--text-muted); font-size:1.4rem;">✕</button>
+      </div>
+      <input type="text" id="searchInput" class="search-modal-input" placeholder="اكتب اسم الخدمة (موقع، متجر، بروفايل)...">
+      <div id="searchResultsPopup" class="search-results-popup" style="position:relative; top:10px;"></div>
+    </div>
+  </div>
+
+  <section class="section-padding reveal-fade-up" style="padding-top: 40px;">
+    <div class="container">
+      <div class="detail-breadcrumb" style="margin-bottom: 24px;">
+        <a href="index.html">الرئيسية</a> > <a href="index.html#catalogSection">الخدمات الرقمية</a> > <span style="color: var(--cyan-accent);">تصميم موقع إلكتروني (Website Design)</span>
+      </div>
+
+      <div class="service-page-grid">
+        <div class="questionnaire-card">
+          <div class="questionnaire-header">
+            <span class="section-subtitle-tag">🌐 التواجد الرقمي الاحترافي</span>
+            <h1 style="font-size: 2.1rem; font-weight: 900; margin: 10px 0; color:#FFF;">تصميم وتطوير موقع إلكتروني</h1>
+            
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <div style="color:var(--gold-accent); font-size:1.1rem;">★★★★★</div>
+              <span style="font-size:0.88rem; color:var(--text-muted); font-weight:700;">4.97 (54 تقييم مشتري موثق)</span>
+            </div>
+
+            <p style="font-size: 0.94rem; color: var(--text-light); line-height: 1.7; margin: 0;">
+              موقع إلكتروني فائق السرعة، متجاوب 100% مع الجوال والشاشات، ومجهز بكافة الوظائف التفاعلية والتكاملية لتعزيز حضور شركتك.
+            </p>
+          </div>
+
+          <!-- Section 1: نوع الموقع وهوية المشروع -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🏢</span> 1. نوع الموقع وهوية المشروع
+            </h3>
+
+            <!-- Field 1: نوع الموقع (Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🌐 نوع الموقع المطلوب <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <select id="siteTypeSelect" class="form-control" onchange="handleSiteTypeChange(this)">
+                <option value="شركة (Corporate Website)" selected>شركة (Corporate Website)</option>
+                <option value="صفحة هبوط (Landing Page)">صفحة هبوط (Landing Page)</option>
+                <option value="معرض أعمال (Portfolio)">معرض أعمال (Portfolio)</option>
+                <option value="موقع خدمات (Services Site)">موقع خدمات (Services Site)</option>
+                <option value="موقع حجوزات ومواعيد (Booking)">موقع حجوزات ومواعيد (Booking)</option>
+                <option value="أخرى (Other)">أخرى</option>
+              </select>
+            </div>
+
+            <!-- Field 2: اسم المشروع (Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🏷️ اسم المشروع / الشركة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="text" id="siteProjectNameInput" class="form-control" placeholder="اكتب الاسم التجاري أو اسم المنشأة...">
+            </div>
+
+            <!-- Field 3: وصف النشاط (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📝 وصف النشاط والخدمات <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="siteActivityDescInput" class="form-control" rows="3" placeholder="نبذة تعريفية عن الشركة، ما تقدمه، ورسالتها الأساسية للزوار..."></textarea>
+            </div>
+
+            <!-- Field 4: الشعار (Upload - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🖼️ الشعار (Logo) <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('siteLogoInput').click()">
+                <div class="upload-icon-circle">📂</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع ملف الشعار (PNG شفاف، AI، SVG، PDF)</div>
+                <input type="file" id="siteLogoInput" style="display:none;" accept="image/*,.ai,.svg,.pdf" onchange="handleEnhancedFileUpload(this, 'siteLogoFileList')">
+                <div id="siteLogoFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 5: الهوية (Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎨 دليل الهوية والألوان (Brand Guidelines)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('siteBrandInput').click()">
+                <div class="upload-icon-circle">📑</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع دليل الألوان والخطوط (PDF / AI)</div>
+                <input type="file" id="siteBrandInput" style="display:none;" accept=".pdf,.ai,.zip,.png,.jpg" onchange="handleEnhancedFileUpload(this, 'siteBrandFileList')">
+                <div id="siteBrandFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 6 & 7: هل يوجد موقع حالي؟ + رابط الموقع الحالي -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🌐 هل يوجد موقع إلكتروني حالي؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="hasCurrentSiteHidden" value="no">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="toggleSwitchGroup(this, 'no', 'hasCurrentSiteHidden', 'currentSiteUrlWrapper', 'yes')">لا (No)</button>
+                <button type="button" class="switch-toggle-btn" onclick="toggleSwitchGroup(this, 'yes', 'hasCurrentSiteHidden', 'currentSiteUrlWrapper', 'yes')">نعم (Yes)</button>
+              </div>
+
+              <!-- Field 7: رابط الموقع الحالي (شرطي) -->
+              <div id="currentSiteUrlWrapper" class="conditional-field-wrapper">
+                <div class="field-label-row">
+                  <label class="field-title">🔗 رابط الموقع الحالي <span style="color:#FBBF24;">*</span></label>
+                  <span class="field-req-badge badge-conditional">شرطي</span>
+                </div>
+                <input type="url" id="currentSiteUrlInput" class="form-control" placeholder="https://your-current-website.com">
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: الصفحات والمحتوى والوسائط -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>📑</span> 2. الصفحات والمحتوى والوسائط
+            </h3>
+
+            <!-- Field 8: الصفحات المطلوبة (Multi Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📄 الصفحات المطلوبة في الموقع <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="sitePagesHidden" value='["الرئيسية (Home)","من نحن (About Us)","الخدمات (Services)","اتصل بنا (Contact Us)"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn active" data-value="الرئيسية (Home)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> الرئيسية (Home)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="من نحن (About Us)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> من نحن (About Us)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="الخدمات (Services)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> الخدمات (Services)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="سابقة الأعمال / المعرض (Portfolio)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> سابقة الأعمال (Portfolio)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="المدونة والمقالات (Blog)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> المدونة (Blog)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="اتصل بنا (Contact Us)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> اتصل بنا (Contact Us)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="الأسئلة الشائعة (FAQ)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> الأسئلة الشائعة (FAQ)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="فريق العمل (Our Team)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> فريق العمل (Our Team)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="حجز موعد / استشارة (Booking)" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> حجز موعد (Booking)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="صفحة أخرى مخصصة" onclick="toggleMultiChip(this, 'sitePagesHidden')">
+                  <span class="chip-check-icon">✓</span> أخرى
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 9 & 10: هل المحتوى جاهز؟ (Select - إجباري) + ملفات المحتوى (شرطي) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">✍️ هل المحتوى النصي جاهز؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <select id="contentReadySelect" class="form-control" onchange="handleContentReadyChange(this)">
+                <option value="نعم">نعم، جاهز بالكامل (Yes, fully ready)</option>
+                <option value="جزئي" selected>جزئي (يحتاج صياغة وتنسيق)</option>
+                <option value="لا">لا (نحتاج كتابة المحتوى من قبلكم)</option>
+              </select>
+
+              <!-- Field 10: ملفات المحتوى (شرطي - يظهر عند نعم أو جزئي) -->
+              <div id="contentFilesWrapper" class="conditional-field-wrapper active">
+                <div class="field-label-row">
+                  <label class="field-title">📁 رفع ملفات المحتوى النصي <span style="color:#FBBF24;">*</span></label>
+                  <span class="field-req-badge badge-conditional">شرطي</span>
+                </div>
+                <div class="upload-box-enhanced" onclick="document.getElementById('siteContentInput').click()">
+                  <div class="upload-icon-circle">📄</div>
+                  <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع ملفات Word، PDF، أو نصوص المحتوى</div>
+                  <input type="file" id="siteContentInput" style="display:none;" multiple accept=".doc,.docx,.pdf,.txt" onchange="handleEnhancedFileUpload(this, 'siteContentFileList')">
+                  <div id="siteContentFileList" class="upload-file-list"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Field 11: الصور (Multiple Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📸 صور المنشأة والمشاريع</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('sitePhotosInput').click()">
+                <div class="upload-icon-circle">🖼️</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع صور عالية الدقة للموقع</div>
+                <input type="file" id="sitePhotosInput" style="display:none;" multiple accept="image/*,.zip" onchange="handleEnhancedFileUpload(this, 'sitePhotosFileList')">
+                <div id="sitePhotosFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 12: الفيديوهات (Multiple Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎥 مقاطع الفيديو للموقع</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('siteVideosInput').click()">
+                <div class="upload-icon-circle">🎬</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع مقاطع الفيديو أو روابط يوتيوب/فيميو</div>
+                <input type="file" id="siteVideosInput" style="display:none;" multiple accept="video/*,.zip" onchange="handleEnhancedFileUpload(this, 'siteVideosFileList')">
+                <div id="siteVideosFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 13: اللغة (Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🌐 لغات الموقع المطلوب <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <select id="siteLangSelect" class="form-control">
+                <option value="العربية (Arabic)" selected>العربية (Arabic)</option>
+                <option value="الإنجليزية (English)">الإنجليزية (English)</option>
+                <option value="ثنائي اللغة (عربي + إنجليزي)">ثنائي اللغة (عربي + إنجليزي)</option>
+                <option value="لغات أخرى">أخرى</option>
+              </select>
+            </div>
+
+            <!-- Field 14: مواقع مرجعية (Multiple URL - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💡 مواقع مرجعية تفضل تصميمها</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div id="siteRefContainer" class="url-repeater-container">
+                <div class="url-repeater-row">
+                  <input type="url" class="form-control dynamic-url-input" placeholder="https://example.com">
+                  <button type="button" class="btn-remove-url" onclick="this.parentElement.remove()" title="حذف">✕</button>
+                </div>
+              </div>
+              <button type="button" class="btn-add-url" onclick="addUrlRow('siteRefContainer', 'https://...')">
+                ➕ إضافة موقع مرجعي آخر
+              </button>
+            </div>
+          </div>
+
+          <!-- Section 3: الوظائف المطلوبة والدومين والاستضافة -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>⚡</span> 3. الوظائف المطلوبة والنطاق والاستضافة
+            </h3>
+
+            <!-- Field 15: الوظائف المطلوبة (Multi Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">⚙️ الوظائف والخصائص المطلوبة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="siteFeaturesHidden" value='["زر واتساب مباشر (WhatsApp)","استمارة تواصل (Contact / Form)","خرائط جوجل (Google Maps)"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn active" data-value="استمارة تواصل (Contact / Form)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> نموذج تواصل (Contact Form)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="زر واتساب مباشر (WhatsApp)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> واتساب مباشر (WhatsApp)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="بوابة دفع إلكتروني (Payment)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> بوابة دفع (Payment)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="نظام حجز ومواعيد (Booking)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> نظام حجوزات (Booking)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="خرائط جوجل (Google Maps)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> خرائط جوجل (Maps)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="مدونة مقالات (Blog)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> مدونة (Blog)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="شات ومحادثة حية (Live Chat)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> محادثة حية (Chat)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="نشرة بريدية (Newsletter)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> نشرة بريدية (Newsletter)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="حسابات وتسجيل أعضاء (User Accounts)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> حسابات مستخدمين (Accounts)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="تعدد اللغات (Multilingual)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> تعدد لغات (Multilingual)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="خصائص برمجية أخرى (Other)" onclick="toggleMultiChip(this, 'siteFeaturesHidden')">
+                  <span class="chip-check-icon">✓</span> وظائف أخرى (Other)
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 16 & 17: هل لديك Domain؟ + اسم الدومين -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🌐 هل لديك اسم نطاق (Domain) محجوز؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="hasDomainHidden" value="no">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="toggleSwitchGroup(this, 'no', 'hasDomainHidden', 'domainNameWrapper', 'yes')">لا (نحتاج حجز دومين جديد)</button>
+                <button type="button" class="switch-toggle-btn" onclick="toggleSwitchGroup(this, 'yes', 'hasDomainHidden', 'domainNameWrapper', 'yes')">نعم (لدي دومين جاهز)</button>
+              </div>
+
+              <!-- Field 17: اسم الدومين (شرطي) -->
+              <div id="domainNameWrapper" class="conditional-field-wrapper">
+                <div class="field-label-row">
+                  <label class="field-title">🔗 اكتب اسم الدومين المحجوز <span style="color:#FBBF24;">*</span></label>
+                  <span class="field-req-badge badge-conditional">شرطي</span>
+                </div>
+                <input type="text" id="domainNameInput" class="form-control" placeholder="example.com أو company.sa">
+              </div>
+            </div>
+
+            <!-- Field 18 & 19: هل لديك Hosting؟ + مزود الاستضافة -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">☁️ هل لديك استضافة وسيرفر (Hosting)؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="hasHostingHidden" value="no">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="toggleSwitchGroup(this, 'no', 'hasHostingHidden', 'hostingProviderWrapper', 'yes')">لا (وفروا الاستضافة السريعة مجاناً)</button>
+                <button type="button" class="switch-toggle-btn" onclick="toggleSwitchGroup(this, 'yes', 'hasHostingHidden', 'hostingProviderWrapper', 'yes')">نعم (لدي استضافة خاصة)</button>
+              </div>
+
+              <!-- Field 19: مزود الاستضافة (شرطي) -->
+              <div id="hostingProviderWrapper" class="conditional-field-wrapper">
+                <div class="field-label-row">
+                  <label class="field-title">🏢 اسم مزود الاستضافة <span style="color:#FBBF24;">*</span></label>
+                  <span class="field-req-badge badge-conditional">شرطي</span>
+                </div>
+                <input type="text" id="hostingProviderInput" class="form-control" placeholder="مثال: Hostinger, Siteground, AWS, Cloudways, cPanel...">
+              </div>
+            </div>
+          </div>
+
+          <!-- Total Bar -->
+          <div class="detail-total-bar">
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted);">السعر الإجمالي للباقة:</div>
+              <div id="pageTotalDisplay" style="font-size:1.7rem; font-weight:900; color:var(--cyan-accent);">1,499 ر.س</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="stepper-box">
+                <button type="button" onclick="changePageQty(-1)">-</button>
+                <span id="pageQtyDisplay">1</span>
+                <button type="button" onclick="changePageQty(1)">+</button>
+              </div>
+
+              <button class="btn-checkout" onclick="submitWebsiteOrder()" style="margin:0; padding:14px 28px;">
+                🛒 إضافة إلى السلة وإتمام الطلب
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="service-page-poster-box">
+            <img src="assets/cobalt_web_cover_1787772997952.jpg" alt="Website Design Poster" class="service-page-poster-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>🛒 سلة الخدمات الرقمية</h3>
+      <button onclick="closeCartDrawer()" style="color: var(--text-muted); font-size: 1.4rem;">✕</button>
+    </div>
+    <div id="cartItemsContainer" class="cart-items-container"></div>
+    <div id="cartFooter" class="cart-footer" style="display:none;">
+      <div class="cart-total-line">
+        <span>الإجمالي النهائي:</span>
+        <span id="cartTotalValue" style="color: var(--cyan-accent);">0 ر.س</span>
+      </div>
+      <button onclick="openCheckoutModal()" class="btn-checkout">🔒 متابعة الشراء وإتمام الطلب</button>
+    </div>
+  </div>
+
+  <!-- Guarantees -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">🛡️ ضمانات الموثوقية</span>
+        <h2 class="section-main-title">ضمانات كوبالت لخدمات تصميم وتطوير المواقع</h2>
+      </div>
+      <div class="guarantees-cards-grid">
+        <div class="guarantee-card">
+          <div class="guarantee-icon">📁</div>
+          <h3 class="guarantee-title">ملكية السورس كود بالكامل</h3>
+          <p class="guarantee-desc">تسليم كافة الملفات المصدرية والأكواد والتصميم (Figma, Source Code) 100%.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">⏱️</div>
+          <h3 class="guarantee-title">سرعة وأداء فائق للموقع</h3>
+          <p class="guarantee-desc">نضمن سرعة تحميل فائقة وتصفح مرن متوافق مع كافة الأجهزة ومحركات البحث SEO.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🔄</div>
+          <h3 class="guarantee-title">دعم فني وصيانة مجانية</h3>
+          <p class="guarantee-desc">دعم فني وضمان استقرار ونسخ احتياطي لمدة شهر كامل بعد إطلاق الموقع مجاناً.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <a href="index.html" class="brand-logo" style="margin-bottom:18px; display:inline-block;">
+            <img src="assets/logo-cobalt-Be-YWUxa.png" alt="متجر كوبالت للخدمات الرقمية" class="brand-logo-img">
+          </a>
+          <h4 class="footer-col-title" style="margin-bottom:12px; display:block;">عن متجر كوبالت</h4>
+          <p class="footer-about-text">
+            المنصة الرقمية الأولى لطلب وتخصيص كافة الحلول البصرية، التسويقية، والبرمجية لشركتك بضغطة زر وبأعلى جودة تنفيذ.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">خدماتنا الرقمية (5)</h4>
+          <ul class="footer-links-list">
+            <li><a href="social-media-posts.html">السوشيال ميديا</a></li>
+            <li><a href="website-design.html">تصميم موقع إلكتروني</a></li>
+            <li><a href="ecommerce-store.html">المتجر الإلكتروني</a></li>
+            <li><a href="motion-graphics.html">موشن جرافيك / فيديو</a></li>
+            <li><a href="digital-marketing.html">التسويق والإعلانات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">روابط سريعة</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#catalogSection">كتالوج جميع الخدمات</a></li>
+            <li><a href="index.html#calculatorSection">حاسبة أسعار المشاريع</a></li>
+            <li><a href="index.html#bundlesSection">باقات التأسيس الشاملة</a></li>
+            <li><a href="index.html#portfolioSection">معرض نماذج الأعمال</a></li>
+            <li><a href="index.html#faqSection">الأسئلة الشائعة (FAQ)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">الدعم والضمانات</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#guaranteesSection">سياسة التعديلات والتعويض</a></li>
+            <li><a href="index.html#guaranteesSection">حقوق الملكية الفكرية 100%</a></li>
+            <li><a href="https://wa.me/966500000000" target="_blank">التواصل المباشر عبر الواتساب</a></li>
+          </ul>
+          <div class="footer-payment-methods">
+            <span class="pay-badge">مدى (Mada)</span>
+            <span class="pay-badge">Apple Pay</span>
+            <span class="pay-badge">Visa / MasterCard</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        جميع الحقوق محفوظة لـ متجر كوبالت للخدمات الرقمية والتسويقية © 2026
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    let selectedOptionBasePrice = 1499;
+    let selectedOptionName = 'موقع شركة متكامل (5-8 صفحات)';
+    let pageQty = 1;
+
+    function handleSiteTypeChange(selectElem) {
+      const val = selectElem.value;
+      if (val.includes('Landing Page')) {
+        selectedOptionBasePrice = 999;
+        selectedOptionName = 'صفحة هبوط Landing Page';
+      } else if (val.includes('Booking') || val.includes('حجوزات')) {
+        selectedOptionBasePrice = 1899;
+        selectedOptionName = 'موقع خدمات وحجوزات متقدم';
+      } else {
+        selectedOptionBasePrice = 1499;
+        selectedOptionName = 'موقع شركة متكامل';
+      }
+      recalculatePageTotal();
+    }
+
+    function handleContentReadyChange(selectElem) {
+      const val = selectElem.value;
+      const wrapper = document.getElementById('contentFilesWrapper');
+      if (wrapper) {
+        if (val === 'نعم' || val === 'جزئي') {
+          wrapper.classList.add('active');
+        } else {
+          wrapper.classList.remove('active');
+        }
+      }
+    }
+
+    function changePageQty(delta) {
+      pageQty = Math.max(1, pageQty + delta);
+      document.getElementById('pageQtyDisplay').innerText = pageQty;
+      recalculatePageTotal();
+    }
+
+    function recalculatePageTotal() {
+      document.getElementById('pageTotalDisplay').innerText = formatPrice(selectedOptionBasePrice * pageQty);
+    }
+
+    function submitWebsiteOrder() {
+      const siteType = document.getElementById('siteTypeSelect').value;
+      const projectName = document.getElementById('siteProjectNameInput').value.trim();
+      const activityDesc = document.getElementById('siteActivityDescInput').value.trim();
+      const hasCurrentSite = document.getElementById('hasCurrentSiteHidden').value;
+      const currentSiteUrl = document.getElementById('currentSiteUrlInput')?.value.trim() || '';
+      const pages = JSON.parse(document.getElementById('sitePagesHidden').value || '[]');
+      const contentReady = document.getElementById('contentReadySelect').value;
+      const language = document.getElementById('siteLangSelect').value;
+      const features = JSON.parse(document.getElementById('siteFeaturesHidden').value || '[]');
+      const hasDomain = document.getElementById('hasDomainHidden').value;
+      const domainName = document.getElementById('domainNameInput')?.value.trim() || '';
+      const hasHosting = document.getElementById('hasHostingHidden').value;
+      const hostingProvider = document.getElementById('hostingProviderInput')?.value.trim() || '';
+
+      const logoFiles = getUploadedFileNames('siteLogoFileList');
+      const brandFiles = getUploadedFileNames('siteBrandFileList');
+      const contentFiles = getUploadedFileNames('siteContentFileList');
+      const photoFiles = getUploadedFileNames('sitePhotosFileList');
+      const videoFiles = getUploadedFileNames('siteVideosFileList');
+      const refUrls = getRepeaterUrls('siteRefContainer');
+
+      // Validation
+      if (!projectName) {
+        showToast('⚠️ يرجى إدخال اسم المشروع / الشركة', 'danger');
+        document.getElementById('siteProjectNameInput').focus();
+        return;
+      }
+      if (!activityDesc) {
+        showToast('⚠️ يرجى كتابة وصف النشاط والخدمات', 'danger');
+        document.getElementById('siteActivityDescInput').focus();
+        return;
+      }
+      if (hasCurrentSite === 'yes' && !currentSiteUrl) {
+        showToast('⚠️ يرجى إدخال رابط الموقع الحالي', 'danger');
+        document.getElementById('currentSiteUrlInput').focus();
+        return;
+      }
+      if (!pages.length) {
+        showToast('⚠️ يرجى تحديد صفحة واحدة على الأقل من الصفحات المطلوبة', 'danger');
+        return;
+      }
+      if (!features.length) {
+        showToast('⚠️ يرجى تحديد الوظائف المطلوبة', 'danger');
+        return;
+      }
+      if (hasDomain === 'yes' && !domainName) {
+        showToast('⚠️ يرجى كتابة اسم الدومين المحجوز', 'danger');
+        document.getElementById('domainNameInput').focus();
+        return;
+      }
+      if (hasHosting === 'yes' && !hostingProvider) {
+        showToast('⚠️ يرجى كتابة اسم مزود الاستضافة', 'danger');
+        document.getElementById('hostingProviderInput').focus();
+        return;
+      }
+
+      const allUploadedFiles = [...logoFiles, ...brandFiles, ...contentFiles, ...photoFiles, ...videoFiles];
+
+      const customDetails = {
+        'الخدمة': 'تصميم موقع إلكتروني',
+        'نوع الموقع': siteType,
+        'اسم المشروع': projectName,
+        'وصف النشاط': activityDesc,
+        'هل يوجد موقع حالي؟': hasCurrentSite === 'yes' ? `نعم (${currentSiteUrl})` : 'لا',
+        'الصفحات المطلوبة': pages.join(', '),
+        'حالة المحتوى': contentReady,
+        'اللغة': language,
+        'الوظائف المطلوبة': features.join(', '),
+        'الدومين': hasDomain === 'yes' ? `نعم (${domainName})` : 'غير محجوز (مطلوب جديد)',
+        'الاستضافة': hasHosting === 'yes' ? `نعم (${hostingProvider})` : 'غير متوفرة (مطلوبة جديدة)',
+        'الشعار والمرفقات': allUploadedFiles.join(', ') || 'لا يوجد',
+        'المواقع المرجعية': refUrls.join(' | ') || 'لا يوجد'
+      };
+
+      const customNotes = `نوع الموقع: ${siteType} | اسم المشروع: ${projectName} | الصفحات: ${pages.length} صفحات`;
+
+      addToCart(
+        'website-design',
+        selectedOptionName,
+        [],
+        pageQty,
+        customNotes,
+        allUploadedFiles,
+        selectedOptionBasePrice,
+        customDetails
+      );
+    }
+  </script>
+</body>
+</html>

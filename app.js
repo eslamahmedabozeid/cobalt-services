@@ -4,160 +4,130 @@
 
 const SERVICES_DATA = [
   {
-    id: 'company-profile',
-    pageUrl: 'company-profile.html',
-    title: 'تصميم الملفات التعريفية والبروفايل للشركات',
-    category: 'profile',
-    categoryName: 'الملفات التعريفية',
-    badge: '🔥 الأكثر طلباً',
-    delivery: '⚡ تسليم في 3 أيام',
-    rating: 4.9,
-    reviewsCount: 52,
-    image: 'assets/cobalt_profile_cover_1787772900482.jpg',
-    priceSAR: 250,
-    oldPriceSAR: 400,
-    shortDesc: 'ملف تعريفي متكامل يعبر عن هوية شركتك برؤية احترافية تجذب عملائك دائماً وتبرز إنجازاتك.',
-    deliverables: [
-      'تصميم 10-15 صفحة تفاعلية جاهزة للطباعة والـ PDF',
-      'نسخة PDF تفاعلية قابلة للنقر مع الروابط',
-      'ترجمة احترافية وتنسيق المحتوى التعريفي',
-      'تسليم كافة ملفات المصدر عالية الجودة'
-    ],
-    packageTypes: [
-      { id: 'design_only', name: 'تصميم فقط', priceSAR: 150 },
-      { id: 'content_only', name: 'محتوى فقط', priceSAR: 120 },
-      { id: 'full_package', name: 'تصميم ومحتوى', priceSAR: 250 }
-    ],
-    addons: [
-      { id: 'express_24h', title: 'تسليم عاجل خلال 24 ساعة', priceSAR: 150 },
-      { id: 'print_files', title: 'تجهيز ملف المطبوعات للمطبعة', priceSAR: 80 }
-    ]
-  },
-  {
-    id: 'branding-identity',
-    pageUrl: 'branding-identity.html',
-    title: 'تصميم الشعارات والهويات البصرية المتكاملة',
-    category: 'branding',
-    categoryName: 'الهويات البصرية',
-    badge: '💎 باقة تميز',
-    delivery: '⚡ تسليم في 4-6 أيام',
-    rating: 5.0,
-    reviewsCount: 78,
-    image: 'assets/cobalt_branding_cover_1787772916470.jpg',
-    priceSAR: 399,
-    oldPriceSAR: 650,
-    shortDesc: 'نصمم لك هوية تجارية فريدة وشعار مبتكر يرسخ علاماتك التجارية في أذهان العملاء.',
-    deliverables: [
-      'تصميم اللوجو الأصلي (3 نماذج احترافية مبتكرة)',
-      'دليل استخدام الهوية والألوان والخطوط (Brand Book)',
-      'تصميم الكروت وبطاقات الأعمال والأوراق الرسمية',
-      'ملفات vector مفتوحة المصدر بالكامل (AI, EPS, SVG)'
-    ],
-    packageTypes: [
-      { id: 'logo_only', name: 'شعار فقط', priceSAR: 220 },
-      { id: 'stationery_only', name: 'مطبوعات فقط', priceSAR: 180 },
-      { id: 'full_identity', name: 'هوية بصرية كاملة', priceSAR: 399 }
-    ],
-    addons: [
-      { id: 'trademark_check', title: 'فحص إمكانية تسجيل الشعار تجارياً', priceSAR: 100 }
-    ]
-  },
-  {
     id: 'social-media-posts',
     pageUrl: 'social-media-posts.html',
-    title: 'تصميم منشورات وإعلانات منصات السوشيال ميديا',
+    title: 'تصميم وإدارة منشورات السوشيال ميديا',
     category: 'social',
-    categoryName: 'منشورات السوشيال',
-    badge: '⭐ مبيعات مرتفعة',
+    categoryName: 'السوشيال ميديا',
+    badge: '⭐ مبيعات وتفاعل',
     delivery: '⚡ تسليم في 48 ساعة',
     rating: 4.95,
     reviewsCount: 64,
     image: 'assets/cobalt_social_cover_1787772934272.jpg',
     priceSAR: 199,
     oldPriceSAR: 350,
-    shortDesc: 'تصاميم جرافيك عصرية مبتكرة تناسب انستغرام، تويتر، سناب شات وتيك توك لتوليد المبيعات.',
+    shortDesc: 'تصاميم جرافيك وإدارة احترافية لكافة منصات التواصل لزيادة المبيعات والوصول للجمهور المستهدف.',
     deliverables: [
-      'تصميم جرافيك عالي الدقة ومناسب لكل منصة',
-      'كتابة الكابشن الإعلاني والهاشتاجات النشطة',
-      'تسليم المقاسات المناسبة (بوست + ستوري)'
+      'تصاميم مقاسات مخصصة (بوستات، ستوريز، ريلز)',
+      'صياغة الكابشن والهاشتاجات النشطة الموجهة',
+      'تسليم ملفات الجرافيك بدقة عالية PNG + قوالب التعديل'
     ],
     packageTypes: [
-      { id: 'posts_5', name: '5 منشورات', priceSAR: 199 },
-      { id: 'posts_12', name: '12 منشور', priceSAR: 399 }
+      { id: 'posts_4', name: '4 منشورات', priceSAR: 199 },
+      { id: 'posts_8', name: '8 منشورات', priceSAR: 349 },
+      { id: 'posts_12', name: '12 منشور', priceSAR: 480 }
     ],
     addons: []
   },
   {
-    id: 'business-cards-stationery',
-    pageUrl: 'business-cards-stationery.html',
-    title: 'تصميم الكروت التعريفية والمطبوعات المباشرة',
-    category: 'cards',
-    categoryName: 'الكروت والمطبوعات',
-    badge: '✨ لمسة فاخرة',
-    delivery: '⚡ تسليم في 24 ساعة',
-    rating: 4.88,
-    reviewsCount: 39,
-    image: 'assets/cobalt_cards_cover_1787772953354.jpg',
-    priceSAR: 150,
-    oldPriceSAR: 250,
-    shortDesc: 'تصميم كروت عمل رقمية ومطبوعة فاخرة تعكس احترافيتك وتترك انطباعاً راقياً لدى عملاءك.',
-    deliverables: [
-      'تصميم وجهين للكارت الشخصي بكافة المقاسات',
-      'تجهيز ملفات المطبوعات بقوالب Spot UV / Foil',
-      'تصميم الكارت الرقمي التفاعلي مع كود QR'
-    ],
-    packageTypes: [
-      { id: 'card_digital', name: 'كارت رقمي QR', priceSAR: 90 },
-      { id: 'card_print', name: 'كارت مطبوع', priceSAR: 150 }
-    ],
-    addons: []
-  },
-  {
-    id: 'website-ecommerce-design',
-    pageUrl: 'website-ecommerce-design.html',
-    title: 'تصميم وتطوير المواقع الإلكترونية والمتاجر',
+    id: 'website-design',
+    pageUrl: 'website-design.html',
+    title: 'تصميم وتطوير المواقع الإلكترونية والشركات',
     category: 'web',
-    categoryName: 'تصميم المواقع',
+    categoryName: 'تصميم موقع إلكتروني',
     badge: '🚀 الأكثر طلباً للشركات',
     delivery: '⚡ تسليم في 5-7 أيام',
-    rating: 4.96,
-    reviewsCount: 45,
+    rating: 4.97,
+    reviewsCount: 54,
     image: 'assets/cobalt_web_cover_1787772997952.jpg',
     priceSAR: 1499,
     oldPriceSAR: 2400,
-    shortDesc: 'نصمم لك موقعاً أو متجراً إلكترونياً فائق السرعة والتجاوب لجذب الزوار وزيادة المبيعات.',
+    shortDesc: 'تصميم مواقع تعريفية وصفحات هبوط عصرية سريعة، متجاوبة 100% مع كافة الجوالات ومجهزة بالكامل.',
     deliverables: [
-      'تصميم متجاوب 100% مع الجوال والشاشات المختلفة',
-      'ربط بوابات الدفع الإلكتروني (مدى، فيزا، Apple Pay)',
-      'استضافة ودومين مجاني للسنة الأولى'
+      'تصميم عصري متجاوب 100% مع الجوال والشاشات المختلفة',
+      'ربط استمارة التواصل والواتساب وخرائط جوجل',
+      'استضافة ودومين مجاني للسنة الأولى مع شهادة SSL'
     ],
     packageTypes: [
-      { id: 'landing_page', name: 'صفحة هبوط', priceSAR: 999 },
-      { id: 'company_site', name: 'موقع شركات (5 صفحات)', priceSAR: 1499 }
+      { id: 'landing_page', name: 'صفحة هبوط Landing Page', priceSAR: 999 },
+      { id: 'company_site', name: 'موقع شركة متكامل (5-8 صفحات)', priceSAR: 1499 },
+      { id: 'booking_services', name: 'موقع خدمات وحجوزات متقدم', priceSAR: 1899 }
     ],
     addons: []
   },
   {
-    id: 'digital-marketing-motion',
-    pageUrl: 'digital-marketing-motion.html',
-    title: 'التسويق الرقمي وفيديوهات الموشن جرافيك',
-    category: 'marketing',
-    categoryName: 'التسويق والموشن',
-    badge: '🎬 فيديو إعلاني',
-    delivery: '⚡ تسليم في 4 أيام',
-    rating: 4.92,
-    reviewsCount: 38,
+    id: 'ecommerce-store',
+    pageUrl: 'ecommerce-store.html',
+    title: 'تصميم وتجهيز المتاجر الإلكترونية المتكاملة',
+    category: 'store',
+    categoryName: 'المتجر الإلكتروني',
+    badge: '🛍️ تجارة إلكترونية متكاملة',
+    delivery: '⚡ تسليم في 5-8 أيام',
+    rating: 4.98,
+    reviewsCount: 68,
+    image: 'assets/cobalt_web_cover_1787772997952.jpg',
+    priceSAR: 1999,
+    oldPriceSAR: 3200,
+    shortDesc: 'متجر إلكتروني احترافي متكامل مهيأ للمبيعات، مربوط ببوابات الدفع (مدى، Apple Pay) وشركات الشحن.',
+    deliverables: [
+      'تجهيز وضبط المنتجات والتصنيفات وسياسات المتجر',
+      'ربط بوابات الدفع الإلكتروني (مدى، فيزا، تابي، تمارا)',
+      'ربط خيارات وشركات الشحن وحساب الضريبة التلقائي'
+    ],
+    packageTypes: [
+      { id: 'store_starter', name: 'متجر مبتدئ (حتى 50 منتج)', priceSAR: 1999 },
+      { id: 'store_pro', name: 'متجر احترافي غير محدود', priceSAR: 2899 }
+    ],
+    addons: []
+  },
+  {
+    id: 'motion-graphics',
+    pageUrl: 'motion-graphics.html',
+    title: 'إنتاج فيديوهات الموشن جرافيك والمونتاج',
+    category: 'motion',
+    categoryName: 'موشن جرافيك / فيديو',
+    badge: '🎬 فيديو إعلاني مبهر',
+    delivery: '⚡ تسليم في 3-5 أيام',
+    rating: 4.94,
+    reviewsCount: 46,
     image: 'assets/cobalt_marketing_cover_1787773021459.jpg',
     priceSAR: 850,
     oldPriceSAR: 1400,
-    shortDesc: 'فيديوهات موشن جرافيك حصرية وحملات إعلانية ممولة تضمن وصول مشروعك للجمهور المستهدف.',
+    shortDesc: 'فيديوهات موشن جرافيك 2D/3D إعلانية جذابة مع كتابة السيناريو الاحترافي والتعليق الصوتي الفاخر.',
     deliverables: [
       'كتابة سيناريو إعلاني جذاب (Scriptwriting)',
-      'تعليق صوتي احترافي بلغة عربية فصحى أو لهجة محلية',
-      'تحريك بصري 2D/3D عالي الجودة'
+      'تعليق صوتي فخم بمختلف اللهجات واللغات',
+      'تحريك ورسوم بصرية عالية الدقة 4K / Full HD'
     ],
     packageTypes: [
-      { id: 'motion_30s', name: 'موشن 30 ثانية', priceSAR: 850 }
+      { id: 'motion_15s', name: 'فيديو 15 ثانية', priceSAR: 550 },
+      { id: 'motion_30s', name: 'فيديو 30 ثانية', priceSAR: 850 },
+      { id: 'motion_60s', name: 'فيديو 60 ثانية', priceSAR: 1450 }
+    ],
+    addons: []
+  },
+  {
+    id: 'digital-marketing',
+    pageUrl: 'digital-marketing.html',
+    title: 'إدارة حملات التسويق الرقمي والإعلانات الممولة',
+    category: 'marketing',
+    categoryName: 'التسويق والإعلانات',
+    badge: '📈 مضاعفة المبيعات',
+    delivery: '⚡ إطلاق فوري خلال 24 ساعة',
+    rating: 4.96,
+    reviewsCount: 59,
+    image: 'assets/cobalt_marketing_cover_1787773021459.jpg',
+    priceSAR: 750,
+    oldPriceSAR: 1200,
+    shortDesc: 'إطلاق وإدارة الحملات الإعلانية على سناب شات، تيك توك، انستقرام، وجوجل لتحقيق أعلى عائد مبيعات.',
+    deliverables: [
+      'تحديد واستهداف الجمهور والشرائح الأكثر شراءً بدقة',
+      'إعداد وتجهيز الإعلانات والتتبع التحليلي المباشر',
+      'تقارير أداء يومية وأسبوعية لتحسين تكلفة النتائج'
+    ],
+    packageTypes: [
+      { id: 'campaign_single', name: 'إدارة حملة منصة واحدة', priceSAR: 750 },
+      { id: 'campaign_multi', name: 'إدارة حملات متكاملة متعددة المنصات', priceSAR: 1400 }
     ],
     addons: []
   }
@@ -194,25 +164,25 @@ function formatPrice(priceSAR) {
 let currentHeroSlide = 0;
 const HERO_SLIDES_DATA = [
   {
-    title: 'تصميم الملفات التعريفية الشاملة للشركات',
-    subtitle: 'ابرز هويتك وإنجازاتك أمام المستثمرين بخدمة كتابة وتصميم بروفايل الشركات بلمسة زجاجية راقية.',
-    tag: '🔥 الأكثر طلباً لتأسيس الشركات',
-    image: 'assets/cobalt_profile_cover_1787772900482.jpg',
-    pageUrl: 'company-profile.html'
-  },
-  {
-    title: 'الشعارات والهويات البصرية التجارية',
-    subtitle: 'نبتكر لك هويات تجارية متكاملة تعيش في أذهان العملاء مع دليل هوية تفصيلي وملفات المطبوعات.',
-    tag: '💎 باقة التميز التجاري',
-    image: 'assets/cobalt_branding_cover_1787772916470.jpg',
-    pageUrl: 'branding-identity.html'
-  },
-  {
-    title: 'تصميم المواقع والمتاجر الإلكترونية الفائقة',
-    subtitle: 'متاجر ومواقع سرعة خيالية مع بوابات دفع آمنة متجاوبة 100% مع كافة الجوالات والشاشات.',
+    title: 'تصميم وتطوير المواقع والمتاجر الإلكترونية الفائقة',
+    subtitle: 'مواقع ومتاجر عصرية فائقة السرعة مربوطة ببوابات الدفع (مدى، Apple Pay) والشحن ومتجاوبة 100% مع الجوال.',
     tag: '💻 الأكثر طلباً للنمو الرقمي',
     image: 'assets/cobalt_web_cover_1787772997952.jpg',
-    pageUrl: 'website-ecommerce-design.html'
+    pageUrl: 'website-design.html'
+  },
+  {
+    title: 'إدارة وتصاميم السوشيال ميديا والحملات الإعلانية',
+    subtitle: 'تصاميم جرافيك مبتكرة وإدارة حملات ممولة موجهة بدقة على سناب شات، تيك توك، وانستقرام لزيادة المبيعات.',
+    tag: '📈 مضاعفة التفاعل والوصول',
+    image: 'assets/cobalt_social_cover_1787772934272.jpg',
+    pageUrl: 'social-media-posts.html'
+  },
+  {
+    title: 'إنتاج فيديوهات الموشن جرافيك والمونتاج الإعلاني',
+    subtitle: 'فيديوهات بصرية مبهرة مع كتابة السيناريو الاحترافي والتعليق الصوتي الفخم لتحويل المشاهدين إلى عملاء.',
+    tag: '🎬 فيديو إعلاني تفاعلي مبهر',
+    image: 'assets/cobalt_marketing_cover_1787773021459.jpg',
+    pageUrl: 'motion-graphics.html'
   }
 ];
 
@@ -282,68 +252,57 @@ function orderFromCalculator() {
 const PORTFOLIO_DATA = [
   {
     id: 'portfolio-1',
-    title: 'تصميم هوية بصريّة كاملة - شركة أفق للتطوير',
-    tag: 'branding',
-    categoryName: 'الهويات البصرية والشعارات',
-    client: 'شركة أفق للتطوير المعماري - الرياض',
-    duration: '5 أيام عمل',
-    serviceUrl: 'branding-identity.html',
-    desc: 'تصميم هوية تجارية متكاملة تشمل ابتكار اللوجو 3D الأصلي، دليل استخدام الهوية والألوان (Brand Book)، وتصميم كافة الأوراق المكتبيّة والتطبيقات التسويقية.',
-    image: 'assets/cobalt_branding_cover_1787772916470.jpg'
-  },
-  {
-    id: 'portfolio-2',
-    title: 'بروفايل إلكتروني 16 صفحة - مجموعة السديري',
-    tag: 'profile',
-    categoryName: 'الملفات التعريفية والبروفايل',
-    client: 'مجموعة السديري القابضة - جدة',
-    duration: '3 أيام عمل',
-    serviceUrl: 'company-profile.html',
-    desc: 'صياغة المحتوى التعريفي ورؤية ورسالة الشركة باللغتين العربية والإنجليزية مع تصميم ملف تعريفي فخم 16 صفحة تفاعلية بصيغة PDF وطباعة عالية الجودة.',
-    image: 'assets/cobalt_profile_cover_1787772900482.jpg'
-  },
-  {
-    id: 'portfolio-3',
-    title: 'تصميم متجر إلكتروني متكامل - متجر سدير ستايل',
+    title: 'تصميم موقع شركة متكامل - نماء للحلول الذكية',
     tag: 'web',
-    categoryName: 'تصميم المواقع والمتاجر',
-    client: 'متجر سدير ستايل للأزياء - الخبر',
-    duration: '6 أيام عمل',
-    serviceUrl: 'website-ecommerce-design.html',
-    desc: 'تصميم متجر إلكتروني فائق السرعة والتجاوب مربوط بجميع بوابات الدفع (مدى، Apple Pay) ومكتمل بالمنتجات مع تهيئة محركات البحث SEO.',
+    categoryName: 'تصميم موقع إلكتروني',
+    client: 'شركة نماء للحلول الذكية - الرياض',
+    duration: '5 أيام عمل',
+    serviceUrl: 'website-design.html',
+    desc: 'تصميم موقع تعريفي متكامل سريع متجاوب مع الجوالات، مربوط باستمارة الحجز والواتساب مع تهيئة محركات البحث SEO وشهادة SSL.',
     image: 'assets/cobalt_web_cover_1787772997952.jpg'
   },
   {
-    id: 'portfolio-4',
-    title: 'تصاميم إعلانات السوشيال ميديا - عيادات دبي الطبية',
+    id: 'portfolio-2',
+    title: 'تصميم متجر إلكتروني متكامل - متجر سدير ستايل',
+    tag: 'store',
+    categoryName: 'المتجر الإلكتروني',
+    client: 'متجر سدير ستايل للأزياء - الخبر',
+    duration: '6 أيام عمل',
+    serviceUrl: 'ecommerce-store.html',
+    desc: 'تصميم متجر إلكتروني فائق السرعة والتجاوب مربوط بجميع بوابات الدفع (مدى، Apple Pay) وشركات الشحن ومكتمل بكافة المنتجات.',
+    image: 'assets/cobalt_web_cover_1787772997952.jpg'
+  },
+  {
+    id: 'portfolio-3',
+    title: 'تصاميم وإدارة السوشيال ميديا - عيادات دبي الطبية',
     tag: 'social',
-    categoryName: 'منشورات السوشيال ميديا',
+    categoryName: 'السوشيال ميديا',
     client: 'مجموعة عيادات ريم الطبية - دبي',
     duration: '48 ساعة',
     serviceUrl: 'social-media-posts.html',
-    desc: 'حزمة منشورات إعلانية مبتكرة للانستغرام والسناب شات أدت إلى زيادة نسبة الحجوزات اليومية في العيادات بمعدل 40%.',
+    desc: 'حزمة منشورات إعلانية مبتكرة للانستغرام والسناب شات مع كتابة المحتوى التسويقي أدت إلى زيادة نسبة الحجوزات بمعدل 40%.',
     image: 'assets/cobalt_social_cover_1787772934272.jpg'
   },
   {
-    id: 'portfolio-5',
-    title: 'كروت عمل رقمية فاخرة بالـ Spot UV - مؤسسة ريادة',
-    tag: 'cards',
-    categoryName: 'الكروت والمطبوعات',
-    client: 'مؤسسة ريادة الأعمال التكنولوجية',
-    duration: '24 ساعة',
-    serviceUrl: 'business-cards-stationery.html',
-    desc: 'تصميم كروت شخصية ومطبوعات فاخرة مع كود QR تفاعلي لسهولة حفظ جهات الاتصال مباشرة على الجوال.',
-    image: 'assets/cobalt_cards_cover_1787772953354.jpg'
-  },
-  {
-    id: 'portfolio-6',
+    id: 'portfolio-4',
     title: 'فيديو موشن جرافيك 60 ثانية - تطبيق وصلني',
-    tag: 'marketing',
-    categoryName: 'التسويق والموشن جرافيك',
+    tag: 'motion',
+    categoryName: 'موشن جرافيك / فيديو',
     client: 'تطبيق وصلني للخدمات اللوجستية',
     duration: '4 أيام عمل',
-    serviceUrl: 'digital-marketing-motion.html',
+    serviceUrl: 'motion-graphics.html',
     desc: 'إنتاج فيديو إعلاني موشن جرافيك 60 ثانية يشمل كتابة السيناريو الإعلاني، والتعليق الصوتي الفخم، والتحريك البصري الـ 2D المبتكر.',
+    image: 'assets/cobalt_marketing_cover_1787773021459.jpg'
+  },
+  {
+    id: 'portfolio-5',
+    title: 'إدارة حملات إعلانية ممولة - براند نايس كير',
+    tag: 'marketing',
+    categoryName: 'التسويق والإعلانات',
+    client: 'براند نايس لمنتجات العناية - جدة',
+    duration: 'إطلاق فوري 24 ساعة',
+    serviceUrl: 'digital-marketing.html',
+    desc: 'إطلاق حملات ممولة موجهة على تيك توك وسناب شات حققت ROAS 4.8x ومضاعفة مبيعات المتجر الإلكتروني 3 أضعاف.',
     image: 'assets/cobalt_marketing_cover_1787773021459.jpg'
   }
 ];
@@ -419,9 +378,90 @@ function updateCartBadge() {
 }
 
 /**
+ * Dynamic Questionnaire Helper Functions
+ */
+window.toggleMultiChip = function(btnElem, hiddenInputId) {
+  btnElem.classList.toggle('active');
+  const parent = btnElem.closest('.multi-select-chip-group');
+  if (!parent) return;
+  const activeChips = Array.from(parent.querySelectorAll('.multi-chip-btn.active')).map(b => b.getAttribute('data-value') || b.innerText.trim());
+  const hiddenInput = document.getElementById(hiddenInputId);
+  if (hiddenInput) hiddenInput.value = JSON.stringify(activeChips);
+};
+
+window.toggleSwitchGroup = function(btnElem, value, targetInputId, conditionalTargetId = null, showOnValue = 'yes') {
+  const group = btnElem.parentElement;
+  group.querySelectorAll('.switch-toggle-btn').forEach(b => b.classList.remove('active'));
+  btnElem.classList.add('active');
+  const hiddenInput = document.getElementById(targetInputId);
+  if (hiddenInput) hiddenInput.value = value;
+  if (conditionalTargetId) {
+    const condElem = document.getElementById(conditionalTargetId);
+    if (condElem) {
+      if (String(value).toLowerCase() === String(showOnValue).toLowerCase()) {
+        condElem.classList.add('active');
+      } else {
+        condElem.classList.remove('active');
+      }
+    }
+  }
+};
+
+window.toggleConditionalField = function(targetId, shouldShow) {
+  const elem = document.getElementById(targetId);
+  if (elem) {
+    if (shouldShow) elem.classList.add('active');
+    else elem.classList.remove('active');
+  }
+};
+
+window.addUrlRow = function(containerId, placeholder = 'https://...') {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+  const row = document.createElement('div');
+  row.className = 'url-repeater-row';
+  row.innerHTML = `
+    <input type="url" class="form-control dynamic-url-input" placeholder="${placeholder}">
+    <button type="button" class="btn-remove-url" onclick="this.parentElement.remove()" title="حذف الرابط">✕</button>
+  `;
+  container.appendChild(row);
+};
+
+window.handleEnhancedFileUpload = function(inputElem, previewContainerId) {
+  const container = document.getElementById(previewContainerId);
+  if (!container || !inputElem.files || !inputElem.files.length) return;
+  
+  for (let i = 0; i < inputElem.files.length; i++) {
+    const file = inputElem.files[i];
+    const tag = document.createElement('div');
+    tag.className = 'upload-file-tag';
+    tag.setAttribute('data-filename', file.name);
+    tag.innerHTML = `
+      <span>📄 ${file.name} (${(file.size / 1024).toFixed(1)} KB)</span>
+      <span class="remove-file-btn" onclick="this.parentElement.remove()" title="إلغاء الملف">✕</span>
+    `;
+    container.appendChild(tag);
+  }
+};
+
+window.getUploadedFileNames = function(previewContainerId) {
+  const container = document.getElementById(previewContainerId);
+  if (!container) return [];
+  const tags = container.querySelectorAll('.upload-file-tag');
+  return Array.from(tags).map(t => t.getAttribute('data-filename') || t.innerText.trim());
+};
+
+window.getRepeaterUrls = function(containerId) {
+  const container = document.getElementById(containerId);
+  if (!container) return [];
+  const inputs = container.querySelectorAll('input[type="url"]');
+  return Array.from(inputs).map(i => i.value.trim()).filter(v => v.length > 0);
+};
+
+/**
  * Universal Robust Add To Cart Engine
  */
-function addToCart(serviceId, selectedTypeId = null, selectedAddonIds = [], qty = 1, customNotes = '', uploadedFileNames = [], customPriceSAR = null) {
+function addToCart(serviceId, selectedTypeId = null, selectedAddonIds = [], qty = 1, customNotes = '', uploadedFileNames = [], customPriceSAR = null, customDetails = null) {
   const service = SERVICES_DATA.find(s => s.id === serviceId);
   if (!service) return;
 
@@ -451,32 +491,26 @@ function addToCart(serviceId, selectedTypeId = null, selectedAddonIds = [], qty 
     });
   }
 
-  const uniqueId = `${serviceId}_${selectedTypeId || 'default'}_${selectedAddonIds.sort().join('-')}`;
-  const existingIndex = cartState.items.findIndex(item => item.uniqueCartId === uniqueId);
+  const uniqueId = `${serviceId}_${selectedTypeId || 'default'}_${selectedAddonIds.sort().join('-')}_${Date.now()}`;
 
-  if (existingIndex > -1) {
-    cartState.items[existingIndex].qty += qty;
-    if (customNotes) cartState.items[existingIndex].notes = customNotes;
-    if (uploadedFileNames && uploadedFileNames.length) cartState.items[existingIndex].files = uploadedFileNames;
-  } else {
-    cartState.items.push({
-      uniqueCartId: uniqueId,
-      serviceId: service.id,
-      serviceTitle: service.title,
-      image: service.image,
-      optionName: optionName,
-      basePriceSAR: itemPriceSAR,
-      addons: addonsList,
-      qty: qty,
-      notes: customNotes || '',
-      files: uploadedFileNames || []
-    });
-  }
+  cartState.items.push({
+    uniqueCartId: uniqueId,
+    serviceId: service.id,
+    serviceTitle: service.title,
+    image: service.image,
+    optionName: optionName,
+    basePriceSAR: itemPriceSAR,
+    addons: addonsList,
+    qty: qty,
+    notes: customNotes || '',
+    files: uploadedFileNames || [],
+    customDetails: customDetails || null
+  });
 
   saveCartState();
   renderCart();
   openCartDrawer();
-  showToast(`✅ تمت إضافة "${service.title}" إلى السلة!`);
+  showToast(`✅ تمت إضافة "${service.title}" ومواصفات الطلب إلى السلة!`);
 }
 
 function removeFromCart(uniqueCartId) {
@@ -542,6 +576,8 @@ function renderCart() {
     const itemTotalFormatted = formatPrice(item.basePriceSAR * item.qty);
     const itemUnitPriceFormatted = formatPrice(item.basePriceSAR);
 
+    const hasCustomData = !!(item.customDetails || (item.files && item.files.length) || item.notes);
+
     html += `
       <div class="cart-item">
         <img src="${item.image}" class="cart-item-img" alt="${item.serviceTitle}">
@@ -549,6 +585,7 @@ function renderCart() {
           <div class="cart-item-title" style="font-weight:800; color:#FFF; font-size:0.95rem; line-height:1.4;">${item.serviceTitle}</div>
           <div class="cart-item-meta" style="font-size:0.8rem; color:var(--cyan-accent); font-weight:700; margin: 4px 0;">الخيار: ${item.optionName}</div>
           <div style="font-size:0.78rem; color:var(--text-muted);">سعر القطعة: ${itemUnitPriceFormatted}</div>
+          ${hasCustomData ? `<div style="margin:4px 0; font-size:0.75rem; color:#38BDF8; background:rgba(56,189,248,0.12); border:1px solid rgba(56,189,248,0.25); padding:3px 8px; border-radius:4px; display:inline-block;">📋 استبيان ومتطلبات الطلب مرفقة</div>` : ''}
           <div class="cart-item-bottom" style="display:flex; align-items:center; justify-content:space-between; margin-top:10px;">
             <div class="cart-item-price" style="font-weight:900; color:#FFF; font-size:1.05rem;">${itemTotalFormatted}</div>
             <div style="display:flex; align-items:center; gap:8px;">

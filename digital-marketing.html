@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التسويق الرقمي وإدارة الحملات الإعلانية | متجر كوبالت</title>
+  <!-- Favicons & App Icons -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0052cc">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Glowing Orbs -->
+  <div class="ambient-glow-orb orb-1"></div>
+  <div class="ambient-glow-orb orb-2"></div>
+  <div class="ambient-glow-orb orb-3"></div>
+
+  <div class="top-bar">
+    <span class="top-bar-badge">عرض اليوم</span>
+    <span>🎁 كود الخصم: <strong style="color:var(--gold-accent);">COBALT20</strong> خصم 20% فوري عند إتمام الطلب!</span>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+        </a>
+
+        <ul class="header-nav-links">
+          <li><a href="index.html" class="header-nav-link">الرئيسية</a></li>
+          <li><a href="index.html#catalogSection" class="header-nav-link active">الخدمات</a></li>
+          <li><a href="index.html#calculatorSection" class="header-nav-link">حاسبة الأسعار</a></li>
+          <li><a href="index.html#bundlesSection" class="header-nav-link">الباقات</a></li>
+          <li><a href="index.html#portfolioSection" class="header-nav-link">معرض الأعمال</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button class="header-search-btn" onclick="openSearchModal()" title="بحث في الخدمات">🔍</button>
+
+          <div class="currency-selector" style="position:relative;">
+            <button id="currencyBtn" class="currency-btn" onclick="toggleCurrencyDropdown()">
+              🌐 <span id="currentCurrencyLabel">SAR (ر.س)</span> ▾
+            </button>
+            <div id="currencyDropdown" class="currency-dropdown">
+              <div class="currency-option" onclick="setCurrency('SAR')">🇸🇦 ريال سعودي (SAR)</div>
+              <div class="currency-option" onclick="setCurrency('USD')">🇺🇸 دولار أمريكي (USD)</div>
+              <div class="currency-option" onclick="setCurrency('AED')">🇦🇪 درهم إماراتي (AED)</div>
+              <div class="currency-option" onclick="setCurrency('EGP')">🇪🇬 جنيه مصري (EGP)</div>
+            </div>
+          </div>
+
+          <button class="cart-trigger-btn" onclick="openCartDrawer()">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">السلة</span>
+            <span id="cartBadgeCount" class="cart-badge" style="display:none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="search-modal-overlay">
+    <div class="search-modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <span style="color:#FFF; font-weight:800; font-size:1.1rem;">🔍 ابحث في متجر كوبالت الرقمي</span>
+        <button onclick="closeSearchModal()" style="color:var(--text-muted); font-size:1.4rem;">✕</button>
+      </div>
+      <input type="text" id="searchInput" class="search-modal-input" placeholder="اكتب اسم الخدمة (إعلانات، تسويق، سناب، تيك توك)...">
+      <div id="searchResultsPopup" class="search-results-popup" style="position:relative; top:10px;"></div>
+    </div>
+  </div>
+
+  <section class="section-padding reveal-fade-up" style="padding-top: 40px;">
+    <div class="container">
+      <div class="detail-breadcrumb" style="margin-bottom: 24px;">
+        <a href="index.html">الرئيسية</a> > <a href="index.html#catalogSection">الخدمات الرقمية</a> > <span style="color: var(--cyan-accent);">التسويق والإعلانات (Digital Marketing & Ads Campaigns)</span>
+      </div>
+
+      <div class="service-page-grid">
+        <div class="questionnaire-card">
+          <div class="questionnaire-header">
+            <span class="section-subtitle-tag">📈 إطلاق وإدارة الحملات الإعلانية الممولة</span>
+            <h1 style="font-size: 2.1rem; font-weight: 900; margin: 10px 0; color:#FFF;">التسويق والإعلانات الممولة</h1>
+            
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <div style="color:var(--gold-accent); font-size:1.1rem;">★★★★★</div>
+              <span style="font-size:0.88rem; color:var(--text-muted); font-weight:700;">4.96 (59 تقييم مشتري موثق)</span>
+            </div>
+
+            <p style="font-size: 0.94rem; color: var(--text-light); line-height: 1.7; margin: 0;">
+              إطلاق حملات إعلانية مدفوعة ومحترفة على (سناب شات، تيك توك، انستقرام، ميتا، وجوجل) مع استهداف دقيق للشرائح الأكثر شراءً وتحقيق أعلى عائد استثمار (ROAS).
+            </p>
+          </div>
+
+          <!-- Section 1: أهداف الحملة والنشاط والميزانية -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🎯</span> 1. أهداف الحملة، النشاط والميزانية
+            </h3>
+
+            <!-- Field 1: هدف الحملة (Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎯 الهدف الأساسي من الحملة الإعلانية <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <select id="campaignGoalSelect" class="form-control">
+                <option value="مبيعات مباشرة (Purchases / E-commerce Sales)" selected>مبيعات مباشرة (Sales / Purchases)</option>
+                <option value="توليد عملاء محتملين (Leads Generation)">توليد عملاء محتملين (Leads)</option>
+                <option value="محادثات واتساب مباشرة (WhatsApp Messages)">محادثات واتساب مباشرة (WhatsApp)</option>
+                <option value="تحميل وتثبيت التطبيقات (App Installs)">تحميل وتثبيت التطبيقات (App Installs)</option>
+                <option value="شهرة وانتشار العلامة (Brand Awareness)">شهرة وانتشار العلامة (Awareness)</option>
+                <option value="زيارات للموقع أو الفرع (Traffic / Store Visits)">زيارات للموقع أو الفرع (Traffic)</option>
+                <option value="أخرى">أخرى</option>
+              </select>
+            </div>
+
+            <!-- Field 2: المنتج / الخدمة (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🛍️ المنتج أو الخدمة المراد الإعلان عنها <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="adProductDescInput" class="form-control" rows="2" placeholder="اكتب اسم المنتج/الخدمة، أبرز المميزات ونقاط القوة التنافسية..."></textarea>
+            </div>
+
+            <!-- Field 10: الميزانية الإعلانية (Currency + Number - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💵 الميزانية الإعلانية المقترحة للمنصات <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div style="display:flex; gap:10px;">
+                <input type="number" id="adBudgetAmountInput" class="form-control" placeholder="مثال: 3000" value="2500" style="flex:2;">
+                <select id="adBudgetCurrencySelect" class="form-control" style="flex:1;">
+                  <option value="SAR (ريال سعودي)" selected>SAR (ر.س)</option>
+                  <option value="AED (درهم إماراتي)">AED (د.إ)</option>
+                  <option value="USD (دولار)">USD ($)</option>
+                  <option value="KWD (دينار)">KWD (د.ك)</option>
+                  <option value="EGP (جنيه)">EGP (ج.م)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Field 11: مدة الحملة (Number / Date Range - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">⏱️ مدة تشغيل الحملة الإعلانية <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div style="display:flex; gap:10px; align-items:center;">
+                <input type="number" id="adDurationDaysInput" class="form-control" placeholder="عدد الأيام" value="14" min="3" max="180" style="flex:1;">
+                <span style="color:var(--text-muted); font-size:0.88rem; font-weight:700;">أيام عمل</span>
+                <select id="campaignTypePackageSelect" class="form-control" onchange="handleCampaignPackageChange(this)" style="flex:2;">
+                  <option value="حملة منصة واحدة (750 ر.س)">إدارة حملة منصة واحدة (750 ر.س)</option>
+                  <option value="حملات شاملة متعددة المنصات (1,400 ر.س)">إدارة حملات متعددة المنصات (1,400 ر.س)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Field 3: رابط الموقع / المتجر (URL - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🌐 رابط الموقع أو المتجر المستهدف للإعلانات</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <input type="url" id="adLandingUrlInput" class="form-control" placeholder="https://yourstore.com/offer">
+            </div>
+
+            <!-- Field 4: حسابات السوشيال (Multiple URL - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📱 روابط حسابات السوشيال ميديا الحالية</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div id="adSocialUrlsContainer" class="url-repeater-container">
+                <div class="url-repeater-row">
+                  <input type="url" class="form-control dynamic-url-input" placeholder="https://instagram.com/yourbrand">
+                  <button type="button" class="btn-remove-url" onclick="this.parentElement.remove()" title="حذف">✕</button>
+                </div>
+              </div>
+              <button type="button" class="btn-add-url" onclick="addUrlRow('adSocialUrlsContainer', 'https://...')">
+                ➕ إضافة رابط حساب آخر
+              </button>
+            </div>
+          </div>
+
+          <!-- Section 2: الاستهداف الجغرافي والجمهور والشرائح -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🌍</span> 2. الاستهداف الجغرافي والجمهور
+            </h3>
+
+            <!-- Field 5: الجمهور المستهدف (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">👥 وصف واهتمامات الجمهور المستهدف <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="adAudienceDescInput" class="form-control" rows="2" placeholder="الاهتمامات، السلوك الشرائي، المشاكل التي يحلها المنتج لجمهورك..."></textarea>
+            </div>
+
+            <!-- Field 6: الدول (Multi Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🌍 الدول المستهدفة بالإعلانات <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="adTargetCountriesHidden" value='["المملكة العربية السعودية","الإمارات العربية المتحدة"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn active" data-value="المملكة العربية السعودية" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇸🇦 السعودية
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="الإمارات العربية المتحدة" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇦🇪 الإمارات
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="الكويت" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇰🇼 الكويت
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="قطر" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇶🇦 قطر
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="البحرين" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇧🇭 البحرين
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="سلطنة عمان" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇴🇲 عمان
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="مصر" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇪🇬 مصر
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="الأردن" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> 🇯🇴 الأردن
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="دول الخليج كافة" onclick="toggleMultiChip(this, 'adTargetCountriesHidden')">
+                  <span class="chip-check-icon">✓</span> دول الخليج كافة
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 7: المدن (Text / Multi Select - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🏙️ مدن محددة للاستهداف</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <input type="text" id="adCitiesInput" class="form-control" placeholder="مثال: الرياض، جدة، الدمام، دبي، أبوظبي، الكويت... أو اتركها لكافة المدن">
+            </div>
+
+            <!-- Field 8: الفئة العمرية (Range / Brackets - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎂 الفئات العمرية المستهدفة</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <input type="hidden" id="adAgeBracketsHidden" value='["25 - 34 سنة","35 - 44 سنة"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn" data-value="18 - 24 سنة" onclick="toggleMultiChip(this, 'adAgeBracketsHidden')">
+                  <span class="chip-check-icon">✓</span> 18 - 24 سنة
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="25 - 34 سنة" onclick="toggleMultiChip(this, 'adAgeBracketsHidden')">
+                  <span class="chip-check-icon">✓</span> 25 - 34 سنة
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="35 - 44 سنة" onclick="toggleMultiChip(this, 'adAgeBracketsHidden')">
+                  <span class="chip-check-icon">✓</span> 35 - 44 سنة
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="45 - 54 سنة" onclick="toggleMultiChip(this, 'adAgeBracketsHidden')">
+                  <span class="chip-check-icon">✓</span> 45 - 54 سنة
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="55+ سنة" onclick="toggleMultiChip(this, 'adAgeBracketsHidden')">
+                  <span class="chip-check-icon">✓</span> 55+ سنة
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 9: النوع (Select - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🚻 الجنس / النوع المستهدف</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <select id="adGenderSelect" class="form-control">
+                <option value="الجميع (رجال وسيدات)" selected>الجميع (رجال وسيدات)</option>
+                <option value="رجال فقط">رجال فقط (Men Only)</option>
+                <option value="سيدات فقط">سيدات فقط (Women Only)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Section 3: العروض والمواد الإعلانية والتاريخ السابق -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🎨</span> 3. العروض، المواد الإعلانية وسجل الإعلانات
+            </h3>
+
+            <!-- Field 12: العرض (Long Text - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎁 تفاصيل العرض الترويجي والخصم</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <textarea id="adPromoOfferInput" class="form-control" rows="2" placeholder="اكتب العرض الجذاب (مثال: خصم 30%، اشتري 1 واحصل على 1 مجاناً، شحن مجاني)..."></textarea>
+            </div>
+
+            <!-- Field 13: السعر (Number - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🏷️ سعر المنتج في الإعلان (إن وجد)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <input type="number" id="adPriceNumberInput" class="form-control" placeholder="مثال: 199">
+            </div>
+
+            <!-- Field 16: هل تحتاج Creatives؟ (No / Yes - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎨 هل تحتاج تصاميم وفيديوهات إعلانية (Creatives) من فريقنا؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="needCreativesHidden" value="yes">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="toggleSwitchGroup(this, 'yes', 'needCreativesHidden')">نعم (صمموا لي المواد الإعلانية)</button>
+                <button type="button" class="switch-toggle-btn" onclick="toggleSwitchGroup(this, 'no', 'needCreativesHidden')">لا (المواد الإعلانية جاهزة لدي)</button>
+              </div>
+            </div>
+
+            <!-- Field 14: الصور الإعلانية (Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📸 رفع صور وتصاميم الإعلانات الجاهزة</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('adImagesInput').click()">
+                <div class="upload-icon-circle">🖼️</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع تصاميم البوستات والبانرات الإعلانية</div>
+                <input type="file" id="adImagesInput" style="display:none;" multiple accept="image/*,.zip" onchange="handleEnhancedFileUpload(this, 'adImagesFileList')">
+                <div id="adImagesFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 15: الفيديوهات (Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎥 رفع فيديوهات وريلز الإعلانات</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('adVideosUploadInput').click()">
+                <div class="upload-icon-circle">🎬</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع الفيديوهات الإعلانية (MP4 / MOV / Drive Link)</div>
+                <input type="file" id="adVideosUploadInput" style="display:none;" multiple accept="video/*,.zip" onchange="handleEnhancedFileUpload(this, 'adVideosUploadFileList')">
+                <div id="adVideosUploadFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 17 & 18 & 19: هل سبق تشغيل إعلانات؟ + المنصات السابقة + النتائج السابقة -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📊 هل سبق لك تشغيل إعلانات ممولة من قبل؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="hasRunAdsBeforeHidden" value="no">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="toggleSwitchGroup(this, 'no', 'hasRunAdsBeforeHidden', 'prevAdsDetailsWrapper', 'yes')">لا (أول تجربة إعلانية)</button>
+                <button type="button" class="switch-toggle-btn" onclick="toggleSwitchGroup(this, 'yes', 'hasRunAdsBeforeHidden', 'prevAdsDetailsWrapper', 'yes')">نعم (لدي حملات سابقة)</button>
+              </div>
+
+              <!-- Conditional: المنصات السابقة والنتائج (شرطي عند نعم) -->
+              <div id="prevAdsDetailsWrapper" class="conditional-field-wrapper">
+                <div class="form-field-group">
+                  <div class="field-label-row">
+                    <label class="field-title">📱 المنصات السابقة التي أعلنت عليها <span style="color:#FBBF24;">*</span></label>
+                    <span class="field-req-badge badge-conditional">شرطي</span>
+                  </div>
+                  <input type="hidden" id="prevPlatformsHidden" value='["سناب شات (Snapchat)","انستقرام (Instagram)"]'>
+                  <div class="multi-select-chip-group">
+                    <button type="button" class="multi-chip-btn active" data-value="سناب شات (Snapchat)" onclick="toggleMultiChip(this, 'prevPlatformsHidden')">
+                      <span class="chip-check-icon">✓</span> Snapchat
+                    </button>
+                    <button type="button" class="multi-chip-btn active" data-value="انستقرام (Instagram)" onclick="toggleMultiChip(this, 'prevPlatformsHidden')">
+                      <span class="chip-check-icon">✓</span> Instagram
+                    </button>
+                    <button type="button" class="multi-chip-btn" data-value="تيك توك (TikTok)" onclick="toggleMultiChip(this, 'prevPlatformsHidden')">
+                      <span class="chip-check-icon">✓</span> TikTok
+                    </button>
+                    <button type="button" class="multi-chip-btn" data-value="إعلانات جوجل (Google Ads)" onclick="toggleMultiChip(this, 'prevPlatformsHidden')">
+                      <span class="chip-check-icon">✓</span> Google Ads
+                    </button>
+                    <button type="button" class="multi-chip-btn" data-value="فيسبوك (Facebook Ads)" onclick="toggleMultiChip(this, 'prevPlatformsHidden')">
+                      <span class="chip-check-icon">✓</span> Facebook
+                    </button>
+                    <button type="button" class="multi-chip-btn" data-value="إكس / تويتر (X Ads)" onclick="toggleMultiChip(this, 'prevPlatformsHidden')">
+                      <span class="chip-check-icon">✓</span> Twitter / X
+                    </button>
+                    <button type="button" class="multi-chip-btn" data-value="لينكد إن (LinkedIn Ads)" onclick="toggleMultiChip(this, 'prevPlatformsHidden')">
+                      <span class="chip-check-icon">✓</span> LinkedIn
+                    </button>
+                  </div>
+                </div>
+
+                <div class="form-field-group">
+                  <div class="field-label-row">
+                    <label class="field-title">📈 نتائج وتحديات الحملات السابقة <span style="color:#FBBF24;">*</span></label>
+                    <span class="field-req-badge badge-conditional">شرطي</span>
+                  </div>
+                  <textarea id="prevAdsResultsInput" class="form-control" rows="2" placeholder="اكتب تكلفة النقرة/التحويل التي حققتها، وما هي التحديات التي واجهتك..."></textarea>
+                  <div class="upload-box-enhanced" style="margin-top:8px;" onclick="document.getElementById('prevReportsFileInput').click()">
+                    <div style="font-size:0.84rem; font-weight:700; color:var(--text-light);">أو ارفع تقارير الأداء السابقة (PDF / Excel / Images)</div>
+                    <input type="file" id="prevReportsFileInput" style="display:none;" multiple accept=".pdf,.xlsx,.csv,image/*" onchange="handleEnhancedFileUpload(this, 'prevReportsFileList')">
+                    <div id="prevReportsFileList" class="upload-file-list"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Field 20: المنافسون (Multiple URL - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🔍 روابط المنافسين أو إعلانات تعجبك</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div id="competitorUrlsContainer" class="url-repeater-container">
+                <div class="url-repeater-row">
+                  <input type="url" class="form-control dynamic-url-input" placeholder="https://competitor.com أو حساب منافس">
+                  <button type="button" class="btn-remove-url" onclick="this.parentElement.remove()" title="حذف">✕</button>
+                </div>
+              </div>
+              <button type="button" class="btn-add-url" onclick="addUrlRow('competitorUrlsContainer', 'https://...')">
+                ➕ إضافة رابط منافس آخر
+              </button>
+            </div>
+          </div>
+
+          <!-- Total Bar -->
+          <div class="detail-total-bar">
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted);">سعر إدارة وإطلاق الحملة:</div>
+              <div id="pageTotalDisplay" style="font-size:1.7rem; font-weight:900; color:var(--cyan-accent);">750 ر.س</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="stepper-box">
+                <button type="button" onclick="changePageQty(-1)">-</button>
+                <span id="pageQtyDisplay">1</span>
+                <button type="button" onclick="changePageQty(1)">+</button>
+              </div>
+
+              <button class="btn-checkout" onclick="submitDigitalMarketingOrder()" style="margin:0; padding:14px 28px;">
+                🛒 إضافة إلى السلة وإتمام الطلب
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="service-page-poster-box">
+            <img src="assets/cobalt_marketing_cover_1787773021459.jpg" alt="Digital Marketing Poster" class="service-page-poster-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>🛒 سلة الخدمات الرقمية</h3>
+      <button onclick="closeCartDrawer()" style="color: var(--text-muted); font-size: 1.4rem;">✕</button>
+    </div>
+    <div id="cartItemsContainer" class="cart-items-container"></div>
+    <div id="cartFooter" class="cart-footer" style="display:none;">
+      <div class="cart-total-line">
+        <span>الإجمالي النهائي:</span>
+        <span id="cartTotalValue" style="color: var(--cyan-accent);">0 ر.س</span>
+      </div>
+      <button onclick="openCheckoutModal()" class="btn-checkout">🔒 متابعة الشراء وإتمام الطلب</button>
+    </div>
+  </div>
+
+  <!-- Guarantees -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">🛡️ ضمانات الموثوقية</span>
+        <h2 class="section-main-title">ضمانات كوبالت لخدمات إدارة الحملات الإعلانية</h2>
+      </div>
+      <div class="guarantees-cards-grid">
+        <div class="guarantee-card">
+          <div class="guarantee-icon">📈</div>
+          <h3 class="guarantee-title">استهداف ذكي لتحقيق أعلى عائد</h3>
+          <p class="guarantee-desc">نعتمد على بكسل التتبع وشرائح الجمهور المخصص لخفض تكلفة الاكتساب وزيادة المبيعات.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">📊</div>
+          <h3 class="guarantee-title">تقارير أداء ومتابعة مستمرة</h3>
+          <p class="guarantee-desc">تقارير يومية ولوحة بيانات توضح عدد النقرات، المبيعات، ومعدل التحويل بدقة 100%.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">⚙️</div>
+          <h3 class="guarantee-title">تحسين الـ A/B Testing مستمر</h3>
+          <p class="guarantee-desc">اختبار عناوين وفيديوهات وتصاميم متعددة للوصول لأفضل تركيبة إعلانية تحقق الربح.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <a href="index.html" class="brand-logo" style="margin-bottom:18px; display:inline-block;">
+            <img src="assets/logo-cobalt-Be-YWUxa.png" alt="متجر كوبالت للخدمات الرقمية" class="brand-logo-img">
+          </a>
+          <h4 class="footer-col-title" style="margin-bottom:12px; display:block;">عن متجر كوبالت</h4>
+          <p class="footer-about-text">
+            المنصة الرقمية الأولى لطلب وتخصيص كافة الحلول البصرية، التسويقية، والبرمجية لشركتك بضغطة زر وبأعلى جودة تنفيذ.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">خدماتنا الرقمية (5)</h4>
+          <ul class="footer-links-list">
+            <li><a href="social-media-posts.html">السوشيال ميديا</a></li>
+            <li><a href="website-design.html">تصميم موقع إلكتروني</a></li>
+            <li><a href="ecommerce-store.html">المتجر الإلكتروني</a></li>
+            <li><a href="motion-graphics.html">موشن جرافيك / فيديو</a></li>
+            <li><a href="digital-marketing.html">التسويق والإعلانات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">روابط سريعة</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#catalogSection">كتالوج جميع الخدمات</a></li>
+            <li><a href="index.html#calculatorSection">حاسبة أسعار المشاريع</a></li>
+            <li><a href="index.html#bundlesSection">باقات التأسيس الشاملة</a></li>
+            <li><a href="index.html#portfolioSection">معرض نماذج الأعمال</a></li>
+            <li><a href="index.html#faqSection">الأسئلة الشائعة (FAQ)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">الدعم والضمانات</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#guaranteesSection">سياسة التعديلات والتعويض</a></li>
+            <li><a href="index.html#guaranteesSection">حقوق الملكية الفكرية 100%</a></li>
+            <li><a href="https://wa.me/966500000000" target="_blank">التواصل المباشر عبر الواتساب</a></li>
+          </ul>
+          <div class="footer-payment-methods">
+            <span class="pay-badge">مدى (Mada)</span>
+            <span class="pay-badge">Apple Pay</span>
+            <span class="pay-badge">Visa / MasterCard</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        جميع الحقوق محفوظة لـ متجر كوبالت للخدمات الرقمية والتسويقية © 2026
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    let selectedOptionBasePrice = 750;
+    let selectedOptionName = 'إدارة حملة منصة واحدة';
+    let pageQty = 1;
+
+    function handleCampaignPackageChange(selectElem) {
+      if (selectElem.value.includes('متعددة')) {
+        selectedOptionBasePrice = 1400;
+        selectedOptionName = 'إدارة حملات متعددة المنصات';
+      } else {
+        selectedOptionBasePrice = 750;
+        selectedOptionName = 'إدارة حملة منصة واحدة';
+      }
+      recalculatePageTotal();
+    }
+
+    function changePageQty(delta) {
+      pageQty = Math.max(1, pageQty + delta);
+      document.getElementById('pageQtyDisplay').innerText = pageQty;
+      recalculatePageTotal();
+    }
+
+    function recalculatePageTotal() {
+      document.getElementById('pageTotalDisplay').innerText = formatPrice(selectedOptionBasePrice * pageQty);
+    }
+
+    function submitDigitalMarketingOrder() {
+      const campaignGoal = document.getElementById('campaignGoalSelect').value;
+      const productDesc = document.getElementById('adProductDescInput').value.trim();
+      const budgetAmount = document.getElementById('adBudgetAmountInput').value;
+      const budgetCurrency = document.getElementById('adBudgetCurrencySelect').value;
+      const durationDays = document.getElementById('adDurationDaysInput').value;
+      const landingUrl = document.getElementById('adLandingUrlInput')?.value.trim() || '';
+      const audienceDesc = document.getElementById('adAudienceDescInput').value.trim();
+      const targetCountries = JSON.parse(document.getElementById('adTargetCountriesHidden').value || '[]');
+      const cities = document.getElementById('adCitiesInput').value.trim();
+      const ageBrackets = JSON.parse(document.getElementById('adAgeBracketsHidden').value || '[]');
+      const gender = document.getElementById('adGenderSelect').value;
+      const promoOffer = document.getElementById('adPromoOfferInput').value.trim();
+      const priceNumber = document.getElementById('adPriceNumberInput').value.trim();
+      const needCreatives = document.getElementById('needCreativesHidden').value;
+      const hasRunAdsBefore = document.getElementById('hasRunAdsBeforeHidden').value;
+      const prevPlatforms = JSON.parse(document.getElementById('prevPlatformsHidden').value || '[]');
+      const prevResults = document.getElementById('prevAdsResultsInput')?.value.trim() || '';
+
+      const socialUrls = getRepeaterUrls('adSocialUrlsContainer');
+      const competitorUrls = getRepeaterUrls('competitorUrlsContainer');
+      const adImages = getUploadedFileNames('adImagesFileList');
+      const adVideos = getUploadedFileNames('adVideosUploadFileList');
+      const prevReports = getUploadedFileNames('prevReportsFileList');
+
+      // Validation
+      if (!productDesc) {
+        showToast('⚠️ يرجى كتابة تفاصيل ومميزات المنتج أو الخدمة', 'danger');
+        document.getElementById('adProductDescInput').focus();
+        return;
+      }
+      if (!budgetAmount || parseInt(budgetAmount) < 100) {
+        showToast('⚠️ يرجى إدخال الميزانية الإعلانية المقترحة للمنصات', 'danger');
+        document.getElementById('adBudgetAmountInput').focus();
+        return;
+      }
+      if (!durationDays || parseInt(durationDays) < 1) {
+        showToast('⚠️ يرجى تحديد مدة الحملة بالأيام', 'danger');
+        document.getElementById('adDurationDaysInput').focus();
+        return;
+      }
+      if (!audienceDesc) {
+        showToast('⚠️ يرجى كتابة وصف الجمهور واهتماماته', 'danger');
+        document.getElementById('adAudienceDescInput').focus();
+        return;
+      }
+      if (!targetCountries.length) {
+        showToast('⚠️ يرجى تحديد الدول المستهدفة بالإعلانات', 'danger');
+        return;
+      }
+      if (hasRunAdsBefore === 'yes' && !prevPlatforms.length) {
+        showToast('⚠️ يرجى تحديد المنصات السابقة التي أعلنت عليها', 'danger');
+        return;
+      }
+
+      const allUploadedFiles = [...adImages, ...adVideos, ...prevReports];
+
+      const customDetails = {
+        'الخدمة': 'التسويق والإعلانات الممولة',
+        'هدف الحملة': campaignGoal,
+        'المنتج / الخدمة': productDesc,
+        'الميزانية الإعلانية': `${budgetAmount} ${budgetCurrency}`,
+        'مدة الحملة': `${durationDays} يوماً (${selectedOptionName})`,
+        'رابط الهبوط': landingUrl || 'غير محدد',
+        'وصف الجمهور المستهدف': audienceDesc,
+        'الدول المستهدفة': targetCountries.join(', '),
+        'المدن المستهدفة': cities || 'كافة المدن الرئيسية',
+        'الفئات العمرية': ageBrackets.join(', ') || 'الجميع',
+        'الجنس': gender,
+        'العرض الترويجي': promoOffer || 'لا يوجد عرض خاص',
+        'سعر المنتج المعلن': priceNumber ? `${priceNumber} ${budgetCurrency}` : 'غير محدد',
+        'طلب تصميم Creatives': needCreatives === 'yes' ? 'نعم (مطلوب من كوبالت)' : 'لا (جاهزة)',
+        'إعلانات سابقة': hasRunAdsBefore === 'yes' ? `نعم (منصات: ${prevPlatforms.join(', ')} | نتائج: ${prevResults})` : 'لا توجد سوابق إعلانية',
+        'حسابات السوشيال': socialUrls.join(' | ') || 'لا يوجد',
+        'المنافسون': competitorUrls.join(' | ') || 'لا يوجد',
+        'الملفات المرفقة': allUploadedFiles.join(', ') || 'لا يوجد'
+      };
+
+      const customNotes = `هدف الحملة: ${campaignGoal} | الميزانية: ${budgetAmount} ${budgetCurrency} | المدة: ${durationDays} يوم`;
+
+      addToCart(
+        'digital-marketing',
+        selectedOptionName,
+        [],
+        pageQty,
+        customNotes,
+        allUploadedFiles,
+        selectedOptionBasePrice,
+        customDetails
+      );
+    }
+  </script>
+</body>
+</html>

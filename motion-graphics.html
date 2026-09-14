@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فيديوهات الموشن جرافيك والمونتاج | متجر كوبالت</title>
+  <!-- Favicons & App Icons -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0052cc">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Glowing Orbs -->
+  <div class="ambient-glow-orb orb-1"></div>
+  <div class="ambient-glow-orb orb-2"></div>
+  <div class="ambient-glow-orb orb-3"></div>
+
+  <div class="top-bar">
+    <span class="top-bar-badge">عرض اليوم</span>
+    <span>🎁 كود الخصم: <strong style="color:var(--gold-accent);">COBALT20</strong> خصم 20% فوري عند إتمام الطلب!</span>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="brand-logo">
+          <img src="assets/logo-cobalt-Be-YWUxa.png" alt="كوبالت للخدمات الرقمية" class="brand-logo-img">
+        </a>
+
+        <ul class="header-nav-links">
+          <li><a href="index.html" class="header-nav-link">الرئيسية</a></li>
+          <li><a href="index.html#catalogSection" class="header-nav-link active">الخدمات</a></li>
+          <li><a href="index.html#calculatorSection" class="header-nav-link">حاسبة الأسعار</a></li>
+          <li><a href="index.html#bundlesSection" class="header-nav-link">الباقات</a></li>
+          <li><a href="index.html#portfolioSection" class="header-nav-link">معرض الأعمال</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button class="header-search-btn" onclick="openSearchModal()" title="بحث في الخدمات">🔍</button>
+
+          <div class="currency-selector" style="position:relative;">
+            <button id="currencyBtn" class="currency-btn" onclick="toggleCurrencyDropdown()">
+              🌐 <span id="currentCurrencyLabel">SAR (ر.س)</span> ▾
+            </button>
+            <div id="currencyDropdown" class="currency-dropdown">
+              <div class="currency-option" onclick="setCurrency('SAR')">🇸🇦 ريال سعودي (SAR)</div>
+              <div class="currency-option" onclick="setCurrency('USD')">🇺🇸 دولار أمريكي (USD)</div>
+              <div class="currency-option" onclick="setCurrency('AED')">🇦🇪 درهم إماراتي (AED)</div>
+              <div class="currency-option" onclick="setCurrency('EGP')">🇪🇬 جنيه مصري (EGP)</div>
+            </div>
+          </div>
+
+          <button class="cart-trigger-btn" onclick="openCartDrawer()">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-text">السلة</span>
+            <span id="cartBadgeCount" class="cart-badge" style="display:none;">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="search-modal-overlay">
+    <div class="search-modal-box">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+        <span style="color:#FFF; font-weight:800; font-size:1.1rem;">🔍 ابحث في متجر كوبالت الرقمي</span>
+        <button onclick="closeSearchModal()" style="color:var(--text-muted); font-size:1.4rem;">✕</button>
+      </div>
+      <input type="text" id="searchInput" class="search-modal-input" placeholder="اكتب اسم الخدمة (موشن، فيديو، إعلانات)...">
+      <div id="searchResultsPopup" class="search-results-popup" style="position:relative; top:10px;"></div>
+    </div>
+  </div>
+
+  <section class="section-padding reveal-fade-up" style="padding-top: 40px;">
+    <div class="container">
+      <div class="detail-breadcrumb" style="margin-bottom: 24px;">
+        <a href="index.html">الرئيسية</a> > <a href="index.html#catalogSection">الخدمات الرقمية</a> > <span style="color: var(--cyan-accent);">موشن جرافيك / فيديو (Motion Graphics & Video)</span>
+      </div>
+
+      <div class="service-page-grid">
+        <div class="questionnaire-card">
+          <div class="questionnaire-header">
+            <span class="section-subtitle-tag">🎬 إنتاج مرئي وإعلانات متحركة</span>
+            <h1 style="font-size: 2.1rem; font-weight: 900; margin: 10px 0; color:#FFF;">موشن جرافيك / فيديو إعلاني</h1>
+            
+            <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+              <div style="color:var(--gold-accent); font-size:1.1rem;">★★★★★</div>
+              <span style="font-size:0.88rem; color:var(--text-muted); font-weight:700;">4.94 (46 تقييم مشتري موثق)</span>
+            </div>
+
+            <p style="font-size: 0.94rem; color: var(--text-light); line-height: 1.7; margin: 0;">
+              إنتاج فيديو موشن جرافيك 2D/3D فخم يشمل كتابة السكربت الإعلاني المشوق، التعليق الصوتي الاحترافي باستوديو، ومؤثرات صوتية وبصرية تخطف الأنظار.
+            </p>
+          </div>
+
+          <!-- Section 1: الهدف والمنصات والمقاسات -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🎯</span> 1. أهداف الفيديو والمنصات والمقاسات
+            </h3>
+
+            <!-- Field 1: الهدف من الفيديو (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎯 الهدف الأساسي من الفيديو <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="videoGoalInput" class="form-control" rows="2" placeholder="مثال: إطلاق تطبيق جديد، شرح آلية عمل الخدمة، إعلان موسمي لزيادة المبيعات، توعية..."></textarea>
+            </div>
+
+            <!-- Field 2: المنتج / الخدمة (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🛍️ المنتج أو الخدمة المراد الإعلان عنها <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="videoProductInput" class="form-control" rows="2" placeholder="اكتب اسم وتفاصيل ومميزات المنتج/الخدمة الرئيسية..."></textarea>
+            </div>
+
+            <!-- Field 3: منصات النشر (Multi Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📱 منصات النشر المستهدفة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="videoPlatformsHidden" value='["انستقرام (Instagram)","سناب شات (Snapchat)","تيك توك (TikTok)"]'>
+              <div class="multi-select-chip-group">
+                <button type="button" class="multi-chip-btn active" data-value="انستقرام (Instagram)" onclick="toggleMultiChip(this, 'videoPlatformsHidden')">
+                  <span class="chip-check-icon">✓</span> انستقرام (Instagram)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="سناب شات (Snapchat)" onclick="toggleMultiChip(this, 'videoPlatformsHidden')">
+                  <span class="chip-check-icon">✓</span> سناب شات (Snapchat)
+                </button>
+                <button type="button" class="multi-chip-btn active" data-value="تيك توك (TikTok)" onclick="toggleMultiChip(this, 'videoPlatformsHidden')">
+                  <span class="chip-check-icon">✓</span> تيك توك (TikTok)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="يوتيوب (YouTube)" onclick="toggleMultiChip(this, 'videoPlatformsHidden')">
+                  <span class="chip-check-icon">✓</span> يوتيوب (YouTube)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="إكس / تويتر (X)" onclick="toggleMultiChip(this, 'videoPlatformsHidden')">
+                  <span class="chip-check-icon">✓</span> إكس (Twitter / X)
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="شاشات عرض ومؤتمرات" onclick="toggleMultiChip(this, 'videoPlatformsHidden')">
+                  <span class="chip-check-icon">✓</span> شاشات عرض ومؤتمرات
+                </button>
+                <button type="button" class="multi-chip-btn" data-value="تلفزيون (TV)" onclick="toggleMultiChip(this, 'videoPlatformsHidden')">
+                  <span class="chip-check-icon">✓</span> تلفزيون (TV)
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 4: المدة (Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">⏱️ مدة الفيديو المطلوبة <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div class="package-options-row">
+                <button type="button" class="package-option-btn" onclick="selectVideoDuration('sec_15', 550, '15 ثانية', this)">
+                  <span style="font-weight:800;">15 ثانية</span>
+                  <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">550 ر.س</span>
+                </button>
+                <button type="button" class="package-option-btn active" onclick="selectVideoDuration('sec_30', 850, '30 ثانية', this)">
+                  <span style="font-weight:800;">30 ثانية</span>
+                  <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">850 ر.س (الأكثر طلباً)</span>
+                </button>
+                <button type="button" class="package-option-btn" onclick="selectVideoDuration('sec_60', 1450, '60 ثانية', this)">
+                  <span style="font-weight:800;">60 ثانية</span>
+                  <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">1,450 ر.س</span>
+                </button>
+                <button type="button" class="package-option-btn" onclick="selectVideoDuration('sec_90', 1950, '90 ثانية / أخرى', this)">
+                  <span style="font-weight:800;">90 ثانية+</span>
+                  <span style="font-size:0.78rem; color:var(--cyan-accent); font-weight:800;">1,950 ر.س</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Field 5: المقاس (Select - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📐 أبعاد ومقاس الفيديو <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <select id="videoAspectRatioSelect" class="form-control">
+                <option value="9:16 (طولي - ستوريز وتيك توك وريلز)" selected>9:16 (طولي - ستوريز وتيك توك وريلز)</option>
+                <option value="16:9 (أفقي - يوتيوب وشاشات عرض)">16:9 (أفقي - يوتيوب وشاشات عرض)</option>
+                <option value="1:1 (مربع - انستقرام وبوستات)">1:1 (مربع - انستقرام وبوستات)</option>
+                <option value="أكثر من مقاس (متعدد الأحجام)">أكثر من مقاس (تسليم متعدد الأحجام)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Section 2: السيناريو والرسالة الأساسية -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>📝</span> 2. السيناريو والرسالة الأساسية
+            </h3>
+
+            <!-- Field 6, 7, 8: هل السيناريو جاهز؟ + رفع السيناريو أو طلب كتابته -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📜 هل السيناريو الإعلاني (Script) جاهز لديك؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="isScriptReadyHidden" value="no">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="handleScriptToggle(this, 'no')">لا (نحتاج كتابة سيناريو احترافي)</button>
+                <button type="button" class="switch-toggle-btn" onclick="handleScriptToggle(this, 'yes')">نعم (السيناريو جاهز لدي)</button>
+              </div>
+
+              <!-- Field 7: إدخال أو رفع السيناريو (شرطي عند نعم) -->
+              <div id="scriptUploadWrapper" class="conditional-field-wrapper">
+                <div class="field-label-row">
+                  <label class="field-title">✍️ نص أو ملف السيناريو الجاهز <span style="color:#FBBF24;">*</span></label>
+                  <span class="field-req-badge badge-conditional">شرطي</span>
+                </div>
+                <textarea id="scriptTextInput" class="form-control" rows="3" placeholder="الصق نص السيناريو أو المشاهد هنا..." style="margin-bottom:10px;"></textarea>
+                <div class="upload-box-enhanced" onclick="document.getElementById('scriptFileInput').click()">
+                  <div style="font-size:0.85rem; font-weight:700; color:var(--text-light);">أو ارفع ملف السيناريو (Word / PDF)</div>
+                  <input type="file" id="scriptFileInput" style="display:none;" accept=".doc,.docx,.pdf,.txt" onchange="handleEnhancedFileUpload(this, 'scriptFileList')">
+                  <div id="scriptFileList" class="upload-file-list"></div>
+                </div>
+              </div>
+
+              <!-- Field 8: هل تريد كتابة السيناريو؟ (شرطي عند لا) -->
+              <div id="needScriptWritingWrapper" class="conditional-field-wrapper active">
+                <div style="font-size:0.88rem; color:var(--cyan-accent); font-weight:700;">
+                  ✨ كتابة السيناريو الإعلاني الاحترافي مشمولة مجاناً ضمن باقتك من فريق كوبالت!
+                </div>
+              </div>
+            </div>
+
+            <!-- Field 13: الرسالة الأساسية (Long Text - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💡 الرسالة الأساسية (Key Message) <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <textarea id="keyMessageInput" class="form-control" rows="2" placeholder="ما هي الفكرة والرسالة الأهم التي تريد أن تترسخ في ذهن المشاهد بعد الفيديو؟..."></textarea>
+            </div>
+
+            <!-- Field 14: Call To Action (Text - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📢 الدعوة لاتخاذ إجراء (Call To Action - CTA)</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <input type="text" id="ctaInput" class="form-control" placeholder="مثال: اطلب الآن واستفد من الخصم، حمل التطبيق من الرابط...">
+            </div>
+          </div>
+
+          <!-- Section 3: التعليق الصوتي والوسائط -->
+          <div class="questionnaire-section-box">
+            <h3 style="font-size:1.05rem; color:var(--cyan-accent); font-weight:800; margin-bottom:16px; display:flex; align-items:center; gap:8px;">
+              <span>🎙️</span> 3. التعليق الصوتي (Voice Over) والملفات
+            </h3>
+
+            <!-- Field 15, 16, 17: Voice Over + لغة الصوت + نوع الصوت -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎙️ هل تريد تعليق صوتي استوديو (Voice Over)؟ <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <input type="hidden" id="hasVoiceOverHidden" value="yes">
+              <div class="switch-toggle-group">
+                <button type="button" class="switch-toggle-btn active" onclick="toggleSwitchGroup(this, 'yes', 'hasVoiceOverHidden', 'voiceOverDetailsWrapper', 'yes')">نعم (Yes)</button>
+                <button type="button" class="switch-toggle-btn" onclick="toggleSwitchGroup(this, 'no', 'hasVoiceOverHidden', 'voiceOverDetailsWrapper', 'yes')">لا (مؤثرات موسيقية فقط)</button>
+              </div>
+
+              <!-- Field 16 & 17: لغة الصوت ونوعه (شرطي عند نعم) -->
+              <div id="voiceOverDetailsWrapper" class="conditional-field-wrapper active">
+                <div class="form-field-group">
+                  <div class="field-label-row">
+                    <label class="field-title">🗣️ لغة ولهجة التعليق الصوتي <span style="color:#FBBF24;">*</span></label>
+                    <span class="field-req-badge badge-conditional">شرطي</span>
+                  </div>
+                  <select id="voiceLanguageSelect" class="form-control">
+                    <option value="عربية فصحى راقية">عربية فصحى راقية ورسمية (Standard Arabic)</option>
+                    <option value="لهجة سعودية خليجية" selected>لهجة سعودية خليجية جذابة (Saudi / Gulf)</option>
+                    <option value="لهجة مصرية حيوية">لهجة مصرية حيوية وتفاعلية (Egyptian)</option>
+                    <option value="لهجة شامية">لهجة شامية (Levantine)</option>
+                    <option value="إنجليزية أمريكية (US English)">إنجليزية أمريكية (US English)</option>
+                    <option value="إنجليزية بريطانية (UK English)">إنجليزية بريطانية (UK English)</option>
+                    <option value="أخرى">أخرى</option>
+                  </select>
+                </div>
+
+                <div class="form-field-group">
+                  <div class="field-label-row">
+                    <label class="field-title">👤 نبرة ونوع الصوت <span style="color:#FBBF24;">*</span></label>
+                    <span class="field-req-badge badge-conditional">شرطي</span>
+                  </div>
+                  <select id="voiceGenderSelect" class="form-control">
+                    <option value="صوت رجالي (Male Voice)">صوت رجالي فخم (Male Voice)</option>
+                    <option value="صوت نسائي (Female Voice)">صوت نسائي ناعم وواضح (Female Voice)</option>
+                    <option value="اترك الاختيار لفريق كوبالت" selected>اترك الاختيار لفريق كوبالت للأفضلية</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Field 9: الشعار (Upload - إجباري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🖼️ الشعار (Logo) بدقة فيكتور عالية <span style="color:#F87171;">*</span></label>
+                <span class="field-req-badge badge-required">إجباري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('videoLogoInput').click()">
+                <div class="upload-icon-circle">📂</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع ملف الشعار (AI, SVG, PNG شفاف, PDF)</div>
+                <input type="file" id="videoLogoInput" style="display:none;" accept="image/*,.ai,.svg,.pdf" onchange="handleEnhancedFileUpload(this, 'videoLogoFileList')">
+                <div id="videoLogoFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 10: الهوية (Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎨 ألوان وهوية العلامة التجارية</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('videoBrandInput').click()">
+                <div class="upload-icon-circle">📑</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع كود الألوان أو دليل الهوية (PDF / AI)</div>
+                <input type="file" id="videoBrandInput" style="display:none;" accept=".pdf,.ai,.zip,.png,.jpg" onchange="handleEnhancedFileUpload(this, 'videoBrandFileList')">
+                <div id="videoBrandFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 11: الصور (Multiple Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">📸 صور المنتج أو لقطات الشاشة للتطبيق</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('videoPhotosInput').click()">
+                <div class="upload-icon-circle">🖼️</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع لقطات الشاشة أو صور المنتج</div>
+                <input type="file" id="videoPhotosInput" style="display:none;" multiple accept="image/*,.zip" onchange="handleEnhancedFileUpload(this, 'videoPhotosFileList')">
+                <div id="videoPhotosFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 12: الفيديوهات (Multiple Upload - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">🎥 مقاطع خام أو تسجيلات شاشة للتطبيق</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div class="upload-box-enhanced" onclick="document.getElementById('videoRawInput').click()">
+                <div class="upload-icon-circle">🎬</div>
+                <div style="font-weight:800; font-size:0.92rem; color:#FFF;">ارفع مقاطع خام لتضمينها في المونتاج</div>
+                <input type="file" id="videoRawInput" style="display:none;" multiple accept="video/*,.zip" onchange="handleEnhancedFileUpload(this, 'videoRawFileList')">
+                <div id="videoRawFileList" class="upload-file-list"></div>
+              </div>
+            </div>
+
+            <!-- Field 18: فيديوهات مرجعية (Multiple URL - اختياري) -->
+            <div class="form-field-group">
+              <div class="field-label-row">
+                <label class="field-title">💡 فيديوهات مرجعية تفضل أسلوب تحريكها</label>
+                <span class="field-req-badge badge-optional">اختياري</span>
+              </div>
+              <div id="videoRefContainer" class="url-repeater-container">
+                <div class="url-repeater-row">
+                  <input type="url" class="form-control dynamic-url-input" placeholder="https://youtube.com/watch?v=... أو Vimeo">
+                  <button type="button" class="btn-remove-url" onclick="this.parentElement.remove()" title="حذف">✕</button>
+                </div>
+              </div>
+              <button type="button" class="btn-add-url" onclick="addUrlRow('videoRefContainer', 'https://...')">
+                ➕ إضافة رابط فيديو مرجعي آخر
+              </button>
+            </div>
+          </div>
+
+          <!-- Total Bar -->
+          <div class="detail-total-bar">
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted);">السعر الإجمالي للباقة:</div>
+              <div id="pageTotalDisplay" style="font-size:1.7rem; font-weight:900; color:var(--cyan-accent);">850 ر.س</div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="stepper-box">
+                <button type="button" onclick="changePageQty(-1)">-</button>
+                <span id="pageQtyDisplay">1</span>
+                <button type="button" onclick="changePageQty(1)">+</button>
+              </div>
+
+              <button class="btn-checkout" onclick="submitMotionGraphicsOrder()" style="margin:0; padding:14px 28px;">
+                🛒 إضافة إلى السلة وإتمام الطلب
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="service-page-poster-box">
+            <img src="assets/cobalt_marketing_cover_1787773021459.jpg" alt="Motion Graphics Poster" class="service-page-poster-img">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>🛒 سلة الخدمات الرقمية</h3>
+      <button onclick="closeCartDrawer()" style="color: var(--text-muted); font-size: 1.4rem;">✕</button>
+    </div>
+    <div id="cartItemsContainer" class="cart-items-container"></div>
+    <div id="cartFooter" class="cart-footer" style="display:none;">
+      <div class="cart-total-line">
+        <span>الإجمالي النهائي:</span>
+        <span id="cartTotalValue" style="color: var(--cyan-accent);">0 ر.س</span>
+      </div>
+      <button onclick="openCheckoutModal()" class="btn-checkout">🔒 متابعة الشراء وإتمام الطلب</button>
+    </div>
+  </div>
+
+  <!-- Guarantees -->
+  <section class="section-padding reveal-fade-up">
+    <div class="container">
+      <div class="section-header-center">
+        <span class="section-subtitle-tag">🛡️ ضمانات الموثوقية</span>
+        <h2 class="section-main-title">ضمانات كوبالت لخدمات الموشن جرافيك وإنتاج الفيديو</h2>
+      </div>
+      <div class="guarantees-cards-grid">
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🎬</div>
+          <h3 class="guarantee-title">ملكية الفيديو والمصادر 100%</h3>
+          <p class="guarantee-desc">تسليم الفيديو بدقة 4K / Full HD مع كامل ملفات المشروع الصوتية والبصرية وقوالب العمل.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🎙️</div>
+          <h3 class="guarantee-title">تعليق صوتي استوديو نقي</h3>
+          <p class="guarantee-desc">تسجيل عبر نخبة من أفضل المعلقين الصوتيين في الوطن العربي بأعلى نقاوة صوتية.</p>
+        </div>
+        <div class="guarantee-card">
+          <div class="guarantee-icon">🔄</div>
+          <h3 class="guarantee-title">تعديلات غير محدودة للمشاهد</h3>
+          <p class="guarantee-desc">تعديلات ومراجعات مجانية حتى الوصول لأعلى درجات الإبهار والجاذبية الإعلانية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col-brand">
+          <a href="index.html" class="brand-logo" style="margin-bottom:18px; display:inline-block;">
+            <img src="assets/logo-cobalt-Be-YWUxa.png" alt="متجر كوبالت للخدمات الرقمية" class="brand-logo-img">
+          </a>
+          <h4 class="footer-col-title" style="margin-bottom:12px; display:block;">عن متجر كوبالت</h4>
+          <p class="footer-about-text">
+            المنصة الرقمية الأولى لطلب وتخصيص كافة الحلول البصرية، التسويقية، والبرمجية لشركتك بضغطة زر وبأعلى جودة تنفيذ.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">خدماتنا الرقمية (5)</h4>
+          <ul class="footer-links-list">
+            <li><a href="social-media-posts.html">السوشيال ميديا</a></li>
+            <li><a href="website-design.html">تصميم موقع إلكتروني</a></li>
+            <li><a href="ecommerce-store.html">المتجر الإلكتروني</a></li>
+            <li><a href="motion-graphics.html">موشن جرافيك / فيديو</a></li>
+            <li><a href="digital-marketing.html">التسويق والإعلانات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">روابط سريعة</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#catalogSection">كتالوج جميع الخدمات</a></li>
+            <li><a href="index.html#calculatorSection">حاسبة أسعار المشاريع</a></li>
+            <li><a href="index.html#bundlesSection">باقات التأسيس الشاملة</a></li>
+            <li><a href="index.html#portfolioSection">معرض نماذج الأعمال</a></li>
+            <li><a href="index.html#faqSection">الأسئلة الشائعة (FAQ)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">الدعم والضمانات</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html#guaranteesSection">سياسة التعديلات والتعويض</a></li>
+            <li><a href="index.html#guaranteesSection">حقوق الملكية الفكرية 100%</a></li>
+            <li><a href="https://wa.me/966500000000" target="_blank">التواصل المباشر عبر الواتساب</a></li>
+          </ul>
+          <div class="footer-payment-methods">
+            <span class="pay-badge">مدى (Mada)</span>
+            <span class="pay-badge">Apple Pay</span>
+            <span class="pay-badge">Visa / MasterCard</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        جميع الحقوق محفوظة لـ متجر كوبالت للخدمات الرقمية والتسويقية © 2026
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    let selectedOptionBasePrice = 850;
+    let selectedOptionName = 'فيديو 30 ثانية';
+    let pageQty = 1;
+
+    function selectVideoDuration(typeId, basePrice, name, btn) {
+      document.querySelectorAll('.package-option-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      selectedOptionBasePrice = basePrice;
+      selectedOptionName = name;
+      recalculatePageTotal();
+    }
+
+    function handleScriptToggle(btnElem, value) {
+      const group = btnElem.parentElement;
+      group.querySelectorAll('.switch-toggle-btn').forEach(b => b.classList.remove('active'));
+      btnElem.classList.add('active');
+      document.getElementById('isScriptReadyHidden').value = value;
+      
+      const uploadWrap = document.getElementById('scriptUploadWrapper');
+      const needWrap = document.getElementById('needScriptWritingWrapper');
+
+      if (value === 'yes') {
+        uploadWrap.classList.add('active');
+        needWrap.classList.remove('active');
+      } else {
+        uploadWrap.classList.remove('active');
+        needWrap.classList.add('active');
+      }
+    }
+
+    function changePageQty(delta) {
+      pageQty = Math.max(1, pageQty + delta);
+      document.getElementById('pageQtyDisplay').innerText = pageQty;
+      recalculatePageTotal();
+    }
+
+    function recalculatePageTotal() {
+      document.getElementById('pageTotalDisplay').innerText = formatPrice(selectedOptionBasePrice * pageQty);
+    }
+
+    function submitMotionGraphicsOrder() {
+      const videoGoal = document.getElementById('videoGoalInput').value.trim();
+      const videoProduct = document.getElementById('videoProductInput').value.trim();
+      const platforms = JSON.parse(document.getElementById('videoPlatformsHidden').value || '[]');
+      const aspectRatio = document.getElementById('videoAspectRatioSelect').value;
+      const isScriptReady = document.getElementById('isScriptReadyHidden').value;
+      const scriptText = document.getElementById('scriptTextInput')?.value.trim() || '';
+      const keyMessage = document.getElementById('keyMessageInput').value.trim();
+      const cta = document.getElementById('ctaInput').value.trim();
+      const hasVoiceOver = document.getElementById('hasVoiceOverHidden').value;
+      const voiceLang = document.getElementById('voiceLanguageSelect')?.value || '';
+      const voiceGender = document.getElementById('voiceGenderSelect')?.value || '';
+
+      const logoFiles = getUploadedFileNames('videoLogoFileList');
+      const brandFiles = getUploadedFileNames('videoBrandFileList');
+      const photoFiles = getUploadedFileNames('videoPhotosFileList');
+      const rawFiles = getUploadedFileNames('videoRawFileList');
+      const scriptFiles = getUploadedFileNames('scriptFileList');
+      const refUrls = getRepeaterUrls('videoRefContainer');
+
+      // Validation
+      if (!videoGoal) {
+        showToast('⚠️ يرجى كتابة الهدف من الفيديو', 'danger');
+        document.getElementById('videoGoalInput').focus();
+        return;
+      }
+      if (!videoProduct) {
+        showToast('⚠️ يرجى كتابة تفاصيل المنتج / الخدمة', 'danger');
+        document.getElementById('videoProductInput').focus();
+        return;
+      }
+      if (!platforms.length) {
+        showToast('⚠️ يرجى تحديد منصات النشر المستهدفة', 'danger');
+        return;
+      }
+      if (isScriptReady === 'yes' && !scriptText && !scriptFiles.length) {
+        showToast('⚠️ يرجى إدخال نص السيناريو أو رفع الملف الخاص به', 'danger');
+        document.getElementById('scriptTextInput').focus();
+        return;
+      }
+      if (!keyMessage) {
+        showToast('⚠️ يرجى كتابة الرسالة الأساسية المراد إبرازها', 'danger');
+        document.getElementById('keyMessageInput').focus();
+        return;
+      }
+
+      const allUploadedFiles = [...logoFiles, ...brandFiles, ...photoFiles, ...rawFiles, ...scriptFiles];
+
+      const customDetails = {
+        'الخدمة': 'موشن جرافيك / فيديو إعلاني',
+        'الهدف من الفيديو': videoGoal,
+        'المنتج / الخدمة': videoProduct,
+        'منصات النشر': platforms.join(', '),
+        'المدة': selectedOptionName,
+        'المقاس': aspectRatio,
+        'حالة السيناريو': isScriptReady === 'yes' ? `جاهز (${scriptText ? 'نص مدخل' : ''} ${scriptFiles.join(', ')})` : 'مطلوب كتابته من كوبالت (مجاناً)',
+        'الرسالة الأساسية': keyMessage,
+        'الدعوة لإجراء CTA': cta || 'حسب رؤية فريق الإخراج',
+        'التعليق الصوتي Voice Over': hasVoiceOver === 'yes' ? `نعم (${voiceLang} - ${voiceGender})` : 'بدون تعليق صوتي',
+        'الشعار المرفوع': logoFiles.join(', ') || 'سيتم إرساله',
+        'الملفات المرفقة': allUploadedFiles.join(', ') || 'لا يوجد',
+        'الفيديوهات المرجعية': refUrls.join(' | ') || 'لا يوجد'
+      };
+
+      const customNotes = `مدة الفيديو: ${selectedOptionName} | المقاس: ${aspectRatio} | التعليق: ${hasVoiceOver === 'yes' ? voiceLang : 'بدون'}`;
+
+      addToCart(
+        'motion-graphics',
+        selectedOptionName,
+        [],
+        pageQty,
+        customNotes,
+        allUploadedFiles,
+        selectedOptionBasePrice,
+        customDetails
+      );
+    }
+  </script>
+</body>
+</html>
